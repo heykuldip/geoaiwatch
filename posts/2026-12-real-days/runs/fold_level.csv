@@ -1,0 +1,2107 @@
+aggregation,set,epoch,contrast,measure,fold,n_quarters,value
+quarter,all,20,h30 - baseline,miou,NW,84,0.007205179559156129
+quarter,all,20,h30 - baseline,miou,NE,84,-0.00205012549488161
+quarter,all,20,h30 - baseline,miou,SW,84,0.002400015117139132
+quarter,all,20,h30 - baseline,miou,SE,84,0.0022244562994962825
+quarter,all,20,h30 - baseline,iou:agriculture,NW,84,-0.0028132077486134667
+quarter,all,20,h30 - baseline,iou:agriculture,NE,84,-0.004870969868144755
+quarter,all,20,h30 - baseline,iou:agriculture,SW,84,0.011169072358094176
+quarter,all,20,h30 - baseline,iou:agriculture,SE,84,-0.00029359022917974884
+quarter,all,20,h30 - baseline,iou:forest_veg,NW,84,0.00453348606069706
+quarter,all,20,h30 - baseline,iou:forest_veg,NE,84,0.0016218864473571213
+quarter,all,20,h30 - baseline,iou:forest_veg,SW,84,-0.0016195241949879275
+quarter,all,20,h30 - baseline,iou:forest_veg,SE,84,0.0070552182704790856
+quarter,all,20,h30 - baseline,iou:impervious,NW,84,0.01538408190992615
+quarter,all,20,h30 - baseline,iou:impervious,NE,84,0.010021784613609665
+quarter,all,20,h30 - baseline,iou:impervious,SW,84,0.005987977789623587
+quarter,all,20,h30 - baseline,iou:impervious,SE,84,0.0027065075918305073
+quarter,all,20,h30 - baseline,iou:soil,NW,84,0.00455337745373101
+quarter,all,20,h30 - baseline,iou:soil,NE,84,-0.0017611077287780603
+quarter,all,20,h30 - baseline,iou:soil,SW,84,-0.009960977227286068
+quarter,all,20,h30 - baseline,iou:soil,SE,84,0.00045906053334677263
+quarter,all,20,h30 - baseline,iou:water,NW,84,0.014368160120039905
+quarter,all,20,h30 - baseline,iou:water,NE,84,-0.015262220938452017
+quarter,all,20,h30 - baseline,iou:water,SW,84,0.00642352686025191
+quarter,all,20,h30 - baseline,iou:water,SE,84,0.001195085331004799
+quarter,all,20,h30 - baseline,rate:agriculture_to_forest_veg,NW,84,0.0038836464051148992
+quarter,all,20,h30 - baseline,rate:agriculture_to_forest_veg,NE,84,-0.0068419065119774795
+quarter,all,20,h30 - baseline,rate:agriculture_to_forest_veg,SW,84,-0.02229671721926139
+quarter,all,20,h30 - baseline,rate:agriculture_to_forest_veg,SE,84,0.0044820073848499875
+quarter,all,20,h30 - baseline,rate:forest_veg_to_agriculture,NW,84,0.0021477687366244806
+quarter,all,20,h30 - baseline,rate:forest_veg_to_agriculture,NE,84,0.008992445987231732
+quarter,all,20,h30 - baseline,rate:forest_veg_to_agriculture,SW,84,0.017945611532735044
+quarter,all,20,h30 - baseline,rate:forest_veg_to_agriculture,SE,84,-0.01207884321645706
+quarter,all,20,h60 - baseline,miou,NW,84,0.007765097705484371
+quarter,all,20,h60 - baseline,miou,NE,84,0.009214800383981741
+quarter,all,20,h60 - baseline,miou,SW,84,-0.00534239483233382
+quarter,all,20,h60 - baseline,miou,SE,84,0.014067097445243357
+quarter,all,20,h60 - baseline,iou:agriculture,NW,84,0.01073938794931936
+quarter,all,20,h60 - baseline,iou:agriculture,NE,84,0.025119352885508466
+quarter,all,20,h60 - baseline,iou:agriculture,SW,84,-0.007181822511730075
+quarter,all,20,h60 - baseline,iou:agriculture,SE,84,0.018274404616654454
+quarter,all,20,h60 - baseline,iou:forest_veg,NW,84,0.014319163220626435
+quarter,all,20,h60 - baseline,iou:forest_veg,NE,84,0.0032672587192772353
+quarter,all,20,h60 - baseline,iou:forest_veg,SW,84,-0.0198330556063125
+quarter,all,20,h60 - baseline,iou:forest_veg,SE,84,0.02292575409869872
+quarter,all,20,h60 - baseline,iou:impervious,NW,84,0.005933999201204321
+quarter,all,20,h60 - baseline,iou:impervious,NE,84,0.014289517250786296
+quarter,all,20,h60 - baseline,iou:impervious,SW,84,-0.011150352340731574
+quarter,all,20,h60 - baseline,iou:impervious,SE,84,0.01216067010648416
+quarter,all,20,h60 - baseline,iou:soil,NW,84,0.007888380591605714
+quarter,all,20,h60 - baseline,iou:soil,NE,84,0.00325313332872162
+quarter,all,20,h60 - baseline,iou:soil,SW,84,0.0024961784887423716
+quarter,all,20,h60 - baseline,iou:soil,SE,84,0.0043921406629818536
+quarter,all,20,h60 - baseline,iou:water,NW,84,-5.5442435334013916e-05
+quarter,all,20,h60 - baseline,iou:water,NE,84,0.0001447397356150585
+quarter,all,20,h60 - baseline,iou:water,SW,84,0.008957077808362694
+quarter,all,20,h60 - baseline,iou:water,SE,84,0.012582517741397625
+quarter,all,20,h60 - baseline,rate:agriculture_to_forest_veg,NW,84,0.009807022146754744
+quarter,all,20,h60 - baseline,rate:agriculture_to_forest_veg,NE,84,-0.013467803354105946
+quarter,all,20,h60 - baseline,rate:agriculture_to_forest_veg,SW,84,-0.007350427458650418
+quarter,all,20,h60 - baseline,rate:agriculture_to_forest_veg,SE,84,-0.010616762716384478
+quarter,all,20,h60 - baseline,rate:forest_veg_to_agriculture,NW,84,-0.008413819494360928
+quarter,all,20,h60 - baseline,rate:forest_veg_to_agriculture,NE,84,0.004987740782629216
+quarter,all,20,h60 - baseline,rate:forest_veg_to_agriculture,SW,84,0.04441256208137696
+quarter,all,20,h60 - baseline,rate:forest_veg_to_agriculture,SE,84,-0.019903894118794837
+quarter,all,20,h90 - baseline,miou,NW,84,0.016746110236615756
+quarter,all,20,h90 - baseline,miou,NE,84,0.012845512167576739
+quarter,all,20,h90 - baseline,miou,SW,84,0.008066711517499192
+quarter,all,20,h90 - baseline,miou,SE,84,0.02638277658105239
+quarter,all,20,h90 - baseline,iou:agriculture,NW,84,0.02128720107415196
+quarter,all,20,h90 - baseline,iou:agriculture,NE,84,0.040204640014585805
+quarter,all,20,h90 - baseline,iou:agriculture,SW,84,0.0009348370632907756
+quarter,all,20,h90 - baseline,iou:agriculture,SE,84,0.04445511401667114
+quarter,all,20,h90 - baseline,iou:forest_veg,NW,84,0.019817193105290697
+quarter,all,20,h90 - baseline,iou:forest_veg,NE,84,0.011739525325447057
+quarter,all,20,h90 - baseline,iou:forest_veg,SW,84,0.0030465991053130292
+quarter,all,20,h90 - baseline,iou:forest_veg,SE,84,0.020289678937931304
+quarter,all,20,h90 - baseline,iou:impervious,NW,84,0.015872017579923046
+quarter,all,20,h90 - baseline,iou:impervious,NE,84,0.0021850784585269074
+quarter,all,20,h90 - baseline,iou:impervious,SW,84,0.008304199861863919
+quarter,all,20,h90 - baseline,iou:impervious,SE,84,0.029356711367937067
+quarter,all,20,h90 - baseline,iou:soil,NW,84,0.00767596505483048
+quarter,all,20,h90 - baseline,iou:soil,NE,84,0.007393904660187233
+quarter,all,20,h90 - baseline,iou:soil,SW,84,0.00496360137532006
+quarter,all,20,h90 - baseline,iou:soil,SE,84,0.0073789890946474685
+quarter,all,20,h90 - baseline,iou:water,NW,84,0.019078174368882567
+quarter,all,20,h90 - baseline,iou:water,NE,84,0.002704412379136698
+quarter,all,20,h90 - baseline,iou:water,SW,84,0.023084320181708202
+quarter,all,20,h90 - baseline,iou:water,SE,84,0.03043338948807504
+quarter,all,20,h90 - baseline,rate:agriculture_to_forest_veg,NW,84,-0.022733091558698366
+quarter,all,20,h90 - baseline,rate:agriculture_to_forest_veg,NE,84,-0.018802201221685605
+quarter,all,20,h90 - baseline,rate:agriculture_to_forest_veg,SW,84,0.012952623494178358
+quarter,all,20,h90 - baseline,rate:agriculture_to_forest_veg,SE,84,-0.04972038364522503
+quarter,all,20,h90 - baseline,rate:forest_veg_to_agriculture,NW,84,-0.00988351709324172
+quarter,all,20,h90 - baseline,rate:forest_veg_to_agriculture,NE,84,0.00025672561442751827
+quarter,all,20,h90 - baseline,rate:forest_veg_to_agriculture,SW,84,0.020111306090409172
+quarter,all,20,h90 - baseline,rate:forest_veg_to_agriculture,SE,84,0.017389656083414383
+quarter,all,20,h60 - h30,miou,NW,84,0.0005599181463282403
+quarter,all,20,h60 - h30,miou,NE,84,0.01126492587886335
+quarter,all,20,h60 - h30,miou,SW,84,-0.007742409949472949
+quarter,all,20,h60 - h30,miou,SE,84,0.011842641145747077
+quarter,all,20,h60 - h30,iou:agriculture,NW,84,0.013552595697932832
+quarter,all,20,h60 - h30,iou:agriculture,NE,84,0.02999032275365321
+quarter,all,20,h60 - h30,iou:agriculture,SW,84,-0.01835089486982425
+quarter,all,20,h60 - h30,iou:agriculture,SE,84,0.018567994845834206
+quarter,all,20,h60 - h30,iou:forest_veg,NW,84,0.009785677159929366
+quarter,all,20,h60 - h30,iou:forest_veg,NE,84,0.0016453722719201144
+quarter,all,20,h60 - h30,iou:forest_veg,SW,84,-0.018213531411324563
+quarter,all,20,h60 - h30,iou:forest_veg,SE,84,0.015870535828219647
+quarter,all,20,h60 - h30,iou:impervious,NW,84,-0.009450082708721826
+quarter,all,20,h60 - h30,iou:impervious,NE,84,0.0042677326371766315
+quarter,all,20,h60 - h30,iou:impervious,SW,84,-0.017138330130355154
+quarter,all,20,h60 - h30,iou:impervious,SE,84,0.00945416251465365
+quarter,all,20,h60 - h30,iou:soil,NW,84,0.003335003137874703
+quarter,all,20,h60 - h30,iou:soil,NE,84,0.00501424105749968
+quarter,all,20,h60 - h30,iou:soil,SW,84,0.012457155716028437
+quarter,all,20,h60 - h30,iou:soil,SE,84,0.003933080129635079
+quarter,all,20,h60 - h30,iou:water,NW,84,-0.014423602555373914
+quarter,all,20,h60 - h30,iou:water,NE,84,0.015406960674067074
+quarter,all,20,h60 - h30,iou:water,SW,84,0.0025335509481107846
+quarter,all,20,h60 - h30,iou:water,SE,84,0.01138743241039283
+quarter,all,20,h60 - h30,rate:agriculture_to_forest_veg,NW,84,0.005923375741639838
+quarter,all,20,h60 - h30,rate:agriculture_to_forest_veg,NE,84,-0.006625896842128473
+quarter,all,20,h60 - h30,rate:agriculture_to_forest_veg,SW,84,0.01494628976061098
+quarter,all,20,h60 - h30,rate:agriculture_to_forest_veg,SE,84,-0.015098770101234458
+quarter,all,20,h60 - h30,rate:forest_veg_to_agriculture,NW,84,-0.010561588230985412
+quarter,all,20,h60 - h30,rate:forest_veg_to_agriculture,NE,84,-0.004004705204602522
+quarter,all,20,h60 - h30,rate:forest_veg_to_agriculture,SW,84,0.02646695054864191
+quarter,all,20,h60 - h30,rate:forest_veg_to_agriculture,SE,84,-0.007825050902337784
+quarter,all,20,h90 - h60,miou,NW,84,0.008981012531131387
+quarter,all,20,h90 - h60,miou,NE,84,0.0036307117835950053
+quarter,all,20,h90 - h60,miou,SW,84,0.013409106349833019
+quarter,all,20,h90 - h60,miou,SE,84,0.012315679135809035
+quarter,all,20,h90 - h60,iou:agriculture,NW,84,0.010547813124832606
+quarter,all,20,h90 - h60,iou:agriculture,NE,84,0.015085287129077352
+quarter,all,20,h90 - h60,iou:agriculture,SW,84,0.008116659575020852
+quarter,all,20,h90 - h60,iou:agriculture,SE,84,0.026180709400016693
+quarter,all,20,h90 - h60,iou:forest_veg,NW,84,0.00549802988466427
+quarter,all,20,h90 - h60,iou:forest_veg,NE,84,0.008472266606169822
+quarter,all,20,h90 - h60,iou:forest_veg,SW,84,0.022879654711625525
+quarter,all,20,h90 - h60,iou:forest_veg,SE,84,-0.0026360751607674296
+quarter,all,20,h90 - h60,iou:impervious,NW,84,0.009938018378718725
+quarter,all,20,h90 - h60,iou:impervious,NE,84,-0.012104438792259389
+quarter,all,20,h90 - h60,iou:impervious,SW,84,0.0194545522025955
+quarter,all,20,h90 - h60,iou:impervious,SE,84,0.01719604126145291
+quarter,all,20,h90 - h60,iou:soil,NW,84,-0.0002124155367752328
+quarter,all,20,h90 - h60,iou:soil,NE,84,0.004140771331465614
+quarter,all,20,h90 - h60,iou:soil,SW,84,0.002467422886577689
+quarter,all,20,h90 - h60,iou:soil,SE,84,0.002986848431665607
+quarter,all,20,h90 - h60,iou:water,NW,84,0.01913361680421658
+quarter,all,20,h90 - h60,iou:water,NE,84,0.0025596726435216425
+quarter,all,20,h90 - h60,iou:water,SW,84,0.01412724237334551
+quarter,all,20,h90 - h60,iou:water,SE,84,0.017850871746677408
+quarter,all,20,h90 - h60,rate:agriculture_to_forest_veg,NW,84,-0.0325401137054531
+quarter,all,20,h90 - h60,rate:agriculture_to_forest_veg,NE,84,-0.005334397867579651
+quarter,all,20,h90 - h60,rate:agriculture_to_forest_veg,SW,84,0.020303050952828774
+quarter,all,20,h90 - h60,rate:agriculture_to_forest_veg,SE,84,-0.03910362092884055
+quarter,all,20,h90 - h60,rate:forest_veg_to_agriculture,NW,84,-0.00146969759888079
+quarter,all,20,h90 - h60,rate:forest_veg_to_agriculture,NE,84,-0.004731015168201696
+quarter,all,20,h90 - h60,rate:forest_veg_to_agriculture,SW,84,-0.02430125599096778
+quarter,all,20,h90 - h60,rate:forest_veg_to_agriculture,SE,84,0.03729355020220922
+quarter,all,20,baseline,rate:agriculture_to_forest_veg,NW,84,0.3021639030052078
+quarter,all,20,baseline,rate:agriculture_to_forest_veg,NE,84,0.25107153390891135
+quarter,all,20,baseline,rate:agriculture_to_forest_veg,SW,84,0.356614839782504
+quarter,all,20,baseline,rate:agriculture_to_forest_veg,SE,84,0.2184855300021546
+quarter,all,20,baseline,rate:forest_veg_to_agriculture,NW,84,0.145308768275969
+quarter,all,20,baseline,rate:forest_veg_to_agriculture,NE,84,0.15662112027276126
+quarter,all,20,baseline,rate:forest_veg_to_agriculture,SW,84,0.0783905802536639
+quarter,all,20,baseline,rate:forest_veg_to_agriculture,SE,84,0.1653559408026628
+quarter,all,20,h30,rate:agriculture_to_forest_veg,NW,84,0.3060475494103225
+quarter,all,20,h30,rate:agriculture_to_forest_veg,NE,84,0.24422962739693396
+quarter,all,20,h30,rate:agriculture_to_forest_veg,SW,84,0.33431812256324267
+quarter,all,20,h30,rate:agriculture_to_forest_veg,SE,84,0.22296753738700448
+quarter,all,20,h30,rate:forest_veg_to_agriculture,NW,84,0.14745653701259348
+quarter,all,20,h30,rate:forest_veg_to_agriculture,NE,84,0.165613566259993
+quarter,all,20,h30,rate:forest_veg_to_agriculture,SW,84,0.09633619178639895
+quarter,all,20,h30,rate:forest_veg_to_agriculture,SE,84,0.15327709758620578
+quarter,all,20,h60,rate:agriculture_to_forest_veg,NW,84,0.3119709251519622
+quarter,all,20,h60,rate:agriculture_to_forest_veg,NE,84,0.23760373055480533
+quarter,all,20,h60,rate:agriculture_to_forest_veg,SW,84,0.3492644123238535
+quarter,all,20,h60,rate:agriculture_to_forest_veg,SE,84,0.20786876728577008
+quarter,all,20,h60,rate:forest_veg_to_agriculture,NW,84,0.13689494878160807
+quarter,all,20,h60,rate:forest_veg_to_agriculture,NE,84,0.1616088610553905
+quarter,all,20,h60,rate:forest_veg_to_agriculture,SW,84,0.1228031423350409
+quarter,all,20,h60,rate:forest_veg_to_agriculture,SE,84,0.145452046683868
+quarter,all,20,h90,rate:agriculture_to_forest_veg,NW,84,0.27943081144650933
+quarter,all,20,h90,rate:agriculture_to_forest_veg,NE,84,0.23226933268722583
+quarter,all,20,h90,rate:agriculture_to_forest_veg,SW,84,0.3695674632766825
+quarter,all,20,h90,rate:agriculture_to_forest_veg,SE,84,0.16876514635692952
+quarter,all,20,h90,rate:forest_veg_to_agriculture,NW,84,0.13542525118272727
+quarter,all,20,h90,rate:forest_veg_to_agriculture,NE,84,0.15687784588718878
+quarter,all,20,h90,rate:forest_veg_to_agriculture,SW,84,0.0985018863440731
+quarter,all,20,h90,rate:forest_veg_to_agriculture,SE,84,0.18274559688607722
+quarter,all,40,h30 - baseline,miou,NW,84,0.004208745229516362
+quarter,all,40,h30 - baseline,miou,NE,84,0.0081264877928362
+quarter,all,40,h30 - baseline,miou,SW,84,0.005957498198360382
+quarter,all,40,h30 - baseline,miou,SE,84,-0.00679444520978443
+quarter,all,40,h30 - baseline,iou:agriculture,NW,84,0.009273680199662508
+quarter,all,40,h30 - baseline,iou:agriculture,NE,84,0.02316617446933258
+quarter,all,40,h30 - baseline,iou:agriculture,SW,84,0.016116181743850794
+quarter,all,40,h30 - baseline,iou:agriculture,SE,84,-0.012760742040217285
+quarter,all,40,h30 - baseline,iou:forest_veg,NW,84,0.01125054395338231
+quarter,all,40,h30 - baseline,iou:forest_veg,NE,84,0.005439185425807716
+quarter,all,40,h30 - baseline,iou:forest_veg,SW,84,0.008941015459637843
+quarter,all,40,h30 - baseline,iou:forest_veg,SE,84,-0.0018857619960845017
+quarter,all,40,h30 - baseline,iou:impervious,NW,84,-0.007346486585038319
+quarter,all,40,h30 - baseline,iou:impervious,NE,84,0.0014509432359954204
+quarter,all,40,h30 - baseline,iou:impervious,SW,84,-0.004027444502260061
+quarter,all,40,h30 - baseline,iou:impervious,SE,84,-0.01386681138004617
+quarter,all,40,h30 - baseline,iou:soil,NW,84,0.006490577468437268
+quarter,all,40,h30 - baseline,iou:soil,NE,84,0.0019206927621835356
+quarter,all,40,h30 - baseline,iou:soil,SW,84,-0.0017129591423094375
+quarter,all,40,h30 - baseline,iou:soil,SE,84,0.004708740190279016
+quarter,all,40,h30 - baseline,iou:water,NW,84,0.0013754111111380456
+quarter,all,40,h30 - baseline,iou:water,NE,84,0.00865544307086174
+quarter,all,40,h30 - baseline,iou:water,SW,84,0.010470697432882781
+quarter,all,40,h30 - baseline,iou:water,SE,84,-0.010167650822853199
+quarter,all,40,h30 - baseline,rate:agriculture_to_forest_veg,NW,84,-0.010714098556791125
+quarter,all,40,h30 - baseline,rate:agriculture_to_forest_veg,NE,84,-0.006876728714948104
+quarter,all,40,h30 - baseline,rate:agriculture_to_forest_veg,SW,84,-0.005605964203404283
+quarter,all,40,h30 - baseline,rate:agriculture_to_forest_veg,SE,84,0.02564069440471302
+quarter,all,40,h30 - baseline,rate:forest_veg_to_agriculture,NW,84,-0.010586568314109344
+quarter,all,40,h30 - baseline,rate:forest_veg_to_agriculture,NE,84,0.0060057200930756375
+quarter,all,40,h30 - baseline,rate:forest_veg_to_agriculture,SW,84,-0.01121201399192276
+quarter,all,40,h30 - baseline,rate:forest_veg_to_agriculture,SE,84,-0.0096824799509134
+quarter,all,40,h60 - baseline,miou,NW,84,0.0038881449904376634
+quarter,all,40,h60 - baseline,miou,NE,84,0.013098639896445295
+quarter,all,40,h60 - baseline,miou,SW,84,0.00847123649305675
+quarter,all,40,h60 - baseline,miou,SE,84,0.012954997676545075
+quarter,all,40,h60 - baseline,iou:agriculture,NW,84,0.01490686245637409
+quarter,all,40,h60 - baseline,iou:agriculture,NE,84,0.03209375753785476
+quarter,all,40,h60 - baseline,iou:agriculture,SW,84,0.011091699165002713
+quarter,all,40,h60 - baseline,iou:agriculture,SE,84,0.014547424886778728
+quarter,all,40,h60 - baseline,iou:forest_veg,NW,84,0.009972368118217513
+quarter,all,40,h60 - baseline,iou:forest_veg,NE,84,0.005444721250475773
+quarter,all,40,h60 - baseline,iou:forest_veg,SW,84,0.008345076355295258
+quarter,all,40,h60 - baseline,iou:forest_veg,SE,84,0.014754599324997439
+quarter,all,40,h60 - baseline,iou:impervious,NW,84,-0.008745762725346181
+quarter,all,40,h60 - baseline,iou:impervious,NE,84,0.014329478562022975
+quarter,all,40,h60 - baseline,iou:impervious,SW,84,0.011471609286712219
+quarter,all,40,h60 - baseline,iou:impervious,SE,84,0.025507651416897804
+quarter,all,40,h60 - baseline,iou:soil,NW,84,0.0017914632134725602
+quarter,all,40,h60 - baseline,iou:soil,NE,84,0.004193439254838207
+quarter,all,40,h60 - baseline,iou:soil,SW,84,-0.0037624417895187547
+quarter,all,40,h60 - baseline,iou:soil,SE,84,-0.005242448574001016
+quarter,all,40,h60 - baseline,iou:water,NW,84,0.0015157938894703568
+quarter,all,40,h60 - baseline,iou:water,NE,84,0.009431802877034764
+quarter,all,40,h60 - baseline,iou:water,SW,84,0.015210239447792344
+quarter,all,40,h60 - baseline,iou:water,SE,84,0.015207761328052426
+quarter,all,40,h60 - baseline,rate:agriculture_to_forest_veg,NW,84,-0.019675845270494836
+quarter,all,40,h60 - baseline,rate:agriculture_to_forest_veg,NE,84,-0.0011986040421179175
+quarter,all,40,h60 - baseline,rate:agriculture_to_forest_veg,SW,84,0.0039385606638477665
+quarter,all,40,h60 - baseline,rate:agriculture_to_forest_veg,SE,84,0.01222223975303484
+quarter,all,40,h60 - baseline,rate:forest_veg_to_agriculture,NW,84,-0.00952053144646616
+quarter,all,40,h60 - baseline,rate:forest_veg_to_agriculture,NE,84,0.005203533864195452
+quarter,all,40,h60 - baseline,rate:forest_veg_to_agriculture,SW,84,-0.0025817919316396824
+quarter,all,40,h60 - baseline,rate:forest_veg_to_agriculture,SE,84,-0.015615575763174476
+quarter,all,40,h90 - baseline,miou,NW,84,0.01642117092969888
+quarter,all,40,h90 - baseline,miou,NE,84,0.014839910866322728
+quarter,all,40,h90 - baseline,miou,SW,84,0.014544410295781981
+quarter,all,40,h90 - baseline,miou,SE,84,0.02683349400033871
+quarter,all,40,h90 - baseline,iou:agriculture,NW,84,0.034640269924505106
+quarter,all,40,h90 - baseline,iou:agriculture,NE,84,0.03636609910674168
+quarter,all,40,h90 - baseline,iou:agriculture,SW,84,0.01756807031087175
+quarter,all,40,h90 - baseline,iou:agriculture,SE,84,0.05835378305541943
+quarter,all,40,h90 - baseline,iou:forest_veg,NW,84,0.02165076560975666
+quarter,all,40,h90 - baseline,iou:forest_veg,NE,84,0.015055063094509324
+quarter,all,40,h90 - baseline,iou:forest_veg,SW,84,0.007862095487656874
+quarter,all,40,h90 - baseline,iou:forest_veg,SE,84,0.028746286535139474
+quarter,all,40,h90 - baseline,iou:impervious,NW,84,-0.009479135924728507
+quarter,all,40,h90 - baseline,iou:impervious,NE,84,0.0011643169180442343
+quarter,all,40,h90 - baseline,iou:impervious,SW,84,0.02017162846729301
+quarter,all,40,h90 - baseline,iou:impervious,SE,84,0.014650887979323042
+quarter,all,40,h90 - baseline,iou:soil,NW,84,0.01912867078563018
+quarter,all,40,h90 - baseline,iou:soil,NE,84,0.006281050082138674
+quarter,all,40,h90 - baseline,iou:soil,SW,84,0.004939528977968441
+quarter,all,40,h90 - baseline,iou:soil,SE,84,0.012303681366668193
+quarter,all,40,h90 - baseline,iou:water,NW,84,0.01616528425333095
+quarter,all,40,h90 - baseline,iou:water,NE,84,0.015333025130179727
+quarter,all,40,h90 - baseline,iou:water,SW,84,0.022180728235119844
+quarter,all,40,h90 - baseline,iou:water,SE,84,0.020112831065143482
+quarter,all,40,h90 - baseline,rate:agriculture_to_forest_veg,NW,84,-0.03707890049856137
+quarter,all,40,h90 - baseline,rate:agriculture_to_forest_veg,NE,84,-0.011515738302846393
+quarter,all,40,h90 - baseline,rate:agriculture_to_forest_veg,SW,84,0.0038072434386381164
+quarter,all,40,h90 - baseline,rate:agriculture_to_forest_veg,SE,84,-0.023330609393807843
+quarter,all,40,h90 - baseline,rate:forest_veg_to_agriculture,NW,84,-0.015094288122079268
+quarter,all,40,h90 - baseline,rate:forest_veg_to_agriculture,NE,84,-0.00793278085960716
+quarter,all,40,h90 - baseline,rate:forest_veg_to_agriculture,SW,84,0.009461150600463713
+quarter,all,40,h90 - baseline,rate:forest_veg_to_agriculture,SE,84,-0.010318566315205268
+quarter,all,40,h60 - h30,miou,NW,84,-0.00032060023907869937
+quarter,all,40,h60 - h30,miou,NE,84,0.0049721521036090914
+quarter,all,40,h60 - h30,miou,SW,84,0.0025137382946963656
+quarter,all,40,h60 - h30,miou,SE,84,0.0197494428863295
+quarter,all,40,h60 - h30,iou:agriculture,NW,84,0.005633182256711579
+quarter,all,40,h60 - h30,iou:agriculture,NE,84,0.008927583068522187
+quarter,all,40,h60 - h30,iou:agriculture,SW,84,-0.005024482578848082
+quarter,all,40,h60 - h30,iou:agriculture,SE,84,0.027308166926996023
+quarter,all,40,h60 - h30,iou:forest_veg,NW,84,-0.0012781758351647968
+quarter,all,40,h60 - h30,iou:forest_veg,NE,84,5.535824668065695e-06
+quarter,all,40,h60 - h30,iou:forest_veg,SW,84,-0.0005959391043425901
+quarter,all,40,h60 - h30,iou:forest_veg,SE,84,0.016640361321081945
+quarter,all,40,h60 - h30,iou:impervious,NW,84,-0.001399276140307867
+quarter,all,40,h60 - h30,iou:impervious,NE,84,0.012878535326027559
+quarter,all,40,h60 - h30,iou:impervious,SW,84,0.015499053788972277
+quarter,all,40,h60 - h30,iou:impervious,SE,84,0.039374462796943975
+quarter,all,40,h60 - h30,iou:soil,NW,84,-0.004699114254964707
+quarter,all,40,h60 - h30,iou:soil,NE,84,0.002272746492654675
+quarter,all,40,h60 - h30,iou:soil,SW,84,-0.0020494826472093174
+quarter,all,40,h60 - h30,iou:soil,SE,84,-0.009951188764280033
+quarter,all,40,h60 - h30,iou:water,NW,84,0.0001403827783323098
+quarter,all,40,h60 - h30,iou:water,NE,84,0.0007763598061730274
+quarter,all,40,h60 - h30,iou:water,SW,84,0.004739542014909569
+quarter,all,40,h60 - h30,iou:water,SE,84,0.02537541215090563
+quarter,all,40,h60 - h30,rate:agriculture_to_forest_veg,NW,84,-0.008961746713703709
+quarter,all,40,h60 - h30,rate:agriculture_to_forest_veg,NE,84,0.005678124672830186
+quarter,all,40,h60 - h30,rate:agriculture_to_forest_veg,SW,84,0.009544524867252052
+quarter,all,40,h60 - h30,rate:agriculture_to_forest_veg,SE,84,-0.01341845465167819
+quarter,all,40,h60 - h30,rate:forest_veg_to_agriculture,NW,84,0.001066036867643184
+quarter,all,40,h60 - h30,rate:forest_veg_to_agriculture,NE,84,-0.0008021862288801864
+quarter,all,40,h60 - h30,rate:forest_veg_to_agriculture,SW,84,0.008630222060283074
+quarter,all,40,h60 - h30,rate:forest_veg_to_agriculture,SE,84,-0.005933095812261068
+quarter,all,40,h90 - h60,miou,NW,84,0.012533025939261214
+quarter,all,40,h90 - h60,miou,NE,84,0.001741270969877434
+quarter,all,40,h90 - h60,miou,SW,84,0.00607317380272524
+quarter,all,40,h90 - h60,miou,SE,84,0.01387849632379364
+quarter,all,40,h90 - h60,iou:agriculture,NW,84,0.019733407468131008
+quarter,all,40,h90 - h60,iou:agriculture,NE,84,0.004272341568886929
+quarter,all,40,h90 - h60,iou:agriculture,SW,84,0.006476371145869037
+quarter,all,40,h90 - h60,iou:agriculture,SE,84,0.0438063581686407
+quarter,all,40,h90 - h60,iou:forest_veg,NW,84,0.011678397491539151
+quarter,all,40,h90 - h60,iou:forest_veg,NE,84,0.009610341844033548
+quarter,all,40,h90 - h60,iou:forest_veg,SW,84,-0.00048298086763837796
+quarter,all,40,h90 - h60,iou:forest_veg,SE,84,0.013991687210142037
+quarter,all,40,h90 - h60,iou:impervious,NW,84,-0.0007333731993823309
+quarter,all,40,h90 - h60,iou:impervious,NE,84,-0.013165161643978743
+quarter,all,40,h90 - h60,iou:impervious,SW,84,0.008700019180580781
+quarter,all,40,h90 - h60,iou:impervious,SE,84,-0.01085676343757476
+quarter,all,40,h90 - h60,iou:soil,NW,84,0.01733720757215762
+quarter,all,40,h90 - h60,iou:soil,NE,84,0.002087610827300463
+quarter,all,40,h90 - h60,iou:soil,SW,84,0.008701970767487202
+quarter,all,40,h90 - h60,iou:soil,SE,84,0.017546129940669203
+quarter,all,40,h90 - h60,iou:water,NW,84,0.0146494903638606
+quarter,all,40,h90 - h60,iou:water,NE,84,0.005901222253144958
+quarter,all,40,h90 - h60,iou:water,SW,84,0.006970488787327499
+quarter,all,40,h90 - h60,iou:water,SE,84,0.00490506973709106
+quarter,all,40,h90 - h60,rate:agriculture_to_forest_veg,NW,84,-0.017403055228066528
+quarter,all,40,h90 - h60,rate:agriculture_to_forest_veg,NE,84,-0.010317134260728476
+quarter,all,40,h90 - h60,rate:agriculture_to_forest_veg,SW,84,-0.00013131722520964674
+quarter,all,40,h90 - h60,rate:agriculture_to_forest_veg,SE,84,-0.035552849146842674
+quarter,all,40,h90 - h60,rate:forest_veg_to_agriculture,NW,84,-0.005573756675613113
+quarter,all,40,h90 - h60,rate:forest_veg_to_agriculture,NE,84,-0.013136314723802615
+quarter,all,40,h90 - h60,rate:forest_veg_to_agriculture,SW,84,0.012042942532103397
+quarter,all,40,h90 - h60,rate:forest_veg_to_agriculture,SE,84,0.005297009447969202
+quarter,all,40,baseline,rate:agriculture_to_forest_veg,NW,84,0.29176746353955785
+quarter,all,40,baseline,rate:agriculture_to_forest_veg,NE,84,0.2665453941034801
+quarter,all,40,baseline,rate:agriculture_to_forest_veg,SW,84,0.37348913645383697
+quarter,all,40,baseline,rate:agriculture_to_forest_veg,SE,84,0.2122518992896406
+quarter,all,40,baseline,rate:forest_veg_to_agriculture,NW,84,0.14438710114525438
+quarter,all,40,baseline,rate:forest_veg_to_agriculture,NE,84,0.14043796553150784
+quarter,all,40,baseline,rate:forest_veg_to_agriculture,SW,84,0.0668027550590284
+quarter,all,40,baseline,rate:forest_veg_to_agriculture,SE,84,0.14723604761707704
+quarter,all,40,h30,rate:agriculture_to_forest_veg,NW,84,0.28105336498276684
+quarter,all,40,h30,rate:agriculture_to_forest_veg,NE,84,0.25966866538853184
+quarter,all,40,h30,rate:agriculture_to_forest_veg,SW,84,0.3678831722504324
+quarter,all,40,h30,rate:agriculture_to_forest_veg,SE,84,0.2378925936943539
+quarter,all,40,h30,rate:forest_veg_to_agriculture,NW,84,0.13380053283114512
+quarter,all,40,h30,rate:forest_veg_to_agriculture,NE,84,0.14644368562458351
+quarter,all,40,h30,rate:forest_veg_to_agriculture,SW,84,0.05559074106710563
+quarter,all,40,h30,rate:forest_veg_to_agriculture,SE,84,0.13755356766616367
+quarter,all,40,h60,rate:agriculture_to_forest_veg,NW,84,0.27209161826906314
+quarter,all,40,h60,rate:agriculture_to_forest_veg,NE,84,0.26534679006136197
+quarter,all,40,h60,rate:agriculture_to_forest_veg,SW,84,0.3774276971176845
+quarter,all,40,h60,rate:agriculture_to_forest_veg,SE,84,0.22447413904267557
+quarter,all,40,h60,rate:forest_veg_to_agriculture,NW,84,0.13486656969878827
+quarter,all,40,h60,rate:forest_veg_to_agriculture,NE,84,0.1456414993957033
+quarter,all,40,h60,rate:forest_veg_to_agriculture,SW,84,0.0642209631273887
+quarter,all,40,h60,rate:forest_veg_to_agriculture,SE,84,0.1316204718539026
+quarter,all,40,h90,rate:agriculture_to_forest_veg,NW,84,0.25468856304099663
+quarter,all,40,h90,rate:agriculture_to_forest_veg,NE,84,0.25502965580063364
+quarter,all,40,h90,rate:agriculture_to_forest_veg,SW,84,0.37729637989247483
+quarter,all,40,h90,rate:agriculture_to_forest_veg,SE,84,0.18892128989583298
+quarter,all,40,h90,rate:forest_veg_to_agriculture,NW,84,0.1292928130231752
+quarter,all,40,h90,rate:forest_veg_to_agriculture,NE,84,0.13250518467190073
+quarter,all,40,h90,rate:forest_veg_to_agriculture,SW,84,0.0762639056594921
+quarter,all,40,h90,rate:forest_veg_to_agriculture,SE,84,0.1369174813018718
+quarter,all,80,h30 - baseline,miou,NW,84,0.010337899108580125
+quarter,all,80,h30 - baseline,miou,NE,84,0.002492257817913563
+quarter,all,80,h30 - baseline,miou,SW,84,0.004368850770990448
+quarter,all,80,h30 - baseline,miou,SE,84,0.0020061682373860596
+quarter,all,80,h30 - baseline,iou:agriculture,NW,84,0.027232267271637623
+quarter,all,80,h30 - baseline,iou:agriculture,NE,84,-0.002802605493517457
+quarter,all,80,h30 - baseline,iou:agriculture,SW,84,-0.0006434674727746585
+quarter,all,80,h30 - baseline,iou:agriculture,SE,84,0.00883464319049532
+quarter,all,80,h30 - baseline,iou:forest_veg,NW,84,0.00245073245180428
+quarter,all,80,h30 - baseline,iou:forest_veg,NE,84,0.008073483480307075
+quarter,all,80,h30 - baseline,iou:forest_veg,SW,84,0.006767664770528624
+quarter,all,80,h30 - baseline,iou:forest_veg,SE,84,0.001665870474008007
+quarter,all,80,h30 - baseline,iou:impervious,NW,84,-0.004228485409785389
+quarter,all,80,h30 - baseline,iou:impervious,NE,84,-0.0025198781588483296
+quarter,all,80,h30 - baseline,iou:impervious,SW,84,-0.0059689405999906586
+quarter,all,80,h30 - baseline,iou:impervious,SE,84,0.005386558626155308
+quarter,all,80,h30 - baseline,iou:soil,NW,84,0.009156521873880271
+quarter,all,80,h30 - baseline,iou:soil,NE,84,0.0013517206249495355
+quarter,all,80,h30 - baseline,iou:soil,SW,84,0.004060801752775156
+quarter,all,80,h30 - baseline,iou:soil,SE,84,0.00662627034444633
+quarter,all,80,h30 - baseline,iou:water,NW,84,0.01707845935536385
+quarter,all,80,h30 - baseline,iou:water,NE,84,0.008358568636676975
+quarter,all,80,h30 - baseline,iou:water,SW,84,0.017628195404413766
+quarter,all,80,h30 - baseline,iou:water,SE,84,-0.01248250144817467
+quarter,all,80,h30 - baseline,rate:agriculture_to_forest_veg,NW,84,-0.008206292218040062
+quarter,all,80,h30 - baseline,rate:agriculture_to_forest_veg,NE,84,0.02439512192066768
+quarter,all,80,h30 - baseline,rate:agriculture_to_forest_veg,SW,84,0.009593967596054192
+quarter,all,80,h30 - baseline,rate:agriculture_to_forest_veg,SE,84,-0.0024273701838673123
+quarter,all,80,h30 - baseline,rate:forest_veg_to_agriculture,NW,84,0.003324382482087516
+quarter,all,80,h30 - baseline,rate:forest_veg_to_agriculture,NE,84,-0.010392282030051658
+quarter,all,80,h30 - baseline,rate:forest_veg_to_agriculture,SW,84,-0.00363732213718922
+quarter,all,80,h30 - baseline,rate:forest_veg_to_agriculture,SE,84,0.004889477020922715
+quarter,all,80,h60 - baseline,miou,NW,84,0.017798922177689837
+quarter,all,80,h60 - baseline,miou,NE,84,0.0043389083696798985
+quarter,all,80,h60 - baseline,miou,SW,84,0.01412444864556313
+quarter,all,80,h60 - baseline,miou,SE,84,0.004253170096845525
+quarter,all,80,h60 - baseline,iou:agriculture,NW,84,0.039158591189825356
+quarter,all,80,h60 - baseline,iou:agriculture,NE,84,-0.007776840697576488
+quarter,all,80,h60 - baseline,iou:agriculture,SW,84,0.030804104713871912
+quarter,all,80,h60 - baseline,iou:agriculture,SE,84,0.007155758711521813
+quarter,all,80,h60 - baseline,iou:forest_veg,NW,84,0.0082935991357781
+quarter,all,80,h60 - baseline,iou:forest_veg,NE,84,0.009908397003731084
+quarter,all,80,h60 - baseline,iou:forest_veg,SW,84,0.0028006190802150367
+quarter,all,80,h60 - baseline,iou:forest_veg,SE,84,0.004061891967245561
+quarter,all,80,h60 - baseline,iou:impervious,NW,84,0.012251122012887219
+quarter,all,80,h60 - baseline,iou:impervious,NE,84,0.007865353407421135
+quarter,all,80,h60 - baseline,iou:impervious,SW,84,0.001382099480727617
+quarter,all,80,h60 - baseline,iou:impervious,SE,84,0.0014712857638356173
+quarter,all,80,h60 - baseline,iou:soil,NW,84,0.005482211793114607
+quarter,all,80,h60 - baseline,iou:soil,NE,84,0.002354072200317589
+quarter,all,80,h60 - baseline,iou:soil,SW,84,0.010014794958692428
+quarter,all,80,h60 - baseline,iou:soil,SE,84,0.0058544934474063035
+quarter,all,80,h60 - baseline,iou:water,NW,84,0.023809086756843914
+quarter,all,80,h60 - baseline,iou:water,NE,84,0.009343559934506196
+quarter,all,80,h60 - baseline,iou:water,SW,84,0.025620624994308658
+quarter,all,80,h60 - baseline,iou:water,SE,84,0.002722420594218319
+quarter,all,80,h60 - baseline,rate:agriculture_to_forest_veg,NW,84,-0.037031645156981756
+quarter,all,80,h60 - baseline,rate:agriculture_to_forest_veg,NE,84,0.05028060221128824
+quarter,all,80,h60 - baseline,rate:agriculture_to_forest_veg,SW,84,-0.018159378016475033
+quarter,all,80,h60 - baseline,rate:agriculture_to_forest_veg,SE,84,0.009833252708806466
+quarter,all,80,h60 - baseline,rate:forest_veg_to_agriculture,NW,84,-0.0022670611598014485
+quarter,all,80,h60 - baseline,rate:forest_veg_to_agriculture,NE,84,-0.01999451267184792
+quarter,all,80,h60 - baseline,rate:forest_veg_to_agriculture,SW,84,0.018003379826509652
+quarter,all,80,h60 - baseline,rate:forest_veg_to_agriculture,SE,84,-0.002953992181410585
+quarter,all,80,h90 - baseline,miou,NW,84,0.02474754789081017
+quarter,all,80,h90 - baseline,miou,NE,84,0.023418453687146613
+quarter,all,80,h90 - baseline,miou,SW,84,0.024343522628801826
+quarter,all,80,h90 - baseline,miou,SE,84,0.02205313213854431
+quarter,all,80,h90 - baseline,iou:agriculture,NW,84,0.04560635714130419
+quarter,all,80,h90 - baseline,iou:agriculture,NE,84,0.053960756522423214
+quarter,all,80,h90 - baseline,iou:agriculture,SW,84,0.045004383419765474
+quarter,all,80,h90 - baseline,iou:agriculture,SE,84,0.03984992061655425
+quarter,all,80,h90 - baseline,iou:forest_veg,NW,84,0.01810952714158387
+quarter,all,80,h90 - baseline,iou:forest_veg,NE,84,0.01997612930844585
+quarter,all,80,h90 - baseline,iou:forest_veg,SW,84,0.02184279120675125
+quarter,all,80,h90 - baseline,iou:forest_veg,SE,84,0.02569967204677088
+quarter,all,80,h90 - baseline,iou:impervious,NW,84,0.016862009857939564
+quarter,all,80,h90 - baseline,iou:impervious,NE,84,0.01873309219445118
+quarter,all,80,h90 - baseline,iou:impervious,SW,84,0.004061010655611348
+quarter,all,80,h90 - baseline,iou:impervious,SE,84,0.01306490862643651
+quarter,all,80,h90 - baseline,iou:soil,NW,84,0.01831408219956735
+quarter,all,80,h90 - baseline,iou:soil,NE,84,0.008238474433603241
+quarter,all,80,h90 - baseline,iou:soil,SW,84,0.010455911201900299
+quarter,all,80,h90 - baseline,iou:soil,SE,84,0.016430655480220834
+quarter,all,80,h90 - baseline,iou:water,NW,84,0.02484576311365588
+quarter,all,80,h90 - baseline,iou:water,NE,84,0.01618381597680952
+quarter,all,80,h90 - baseline,iou:water,SW,84,0.040353516659980826
+quarter,all,80,h90 - baseline,iou:water,SE,84,0.015220503922739109
+quarter,all,80,h90 - baseline,rate:agriculture_to_forest_veg,NW,84,-0.027816281950842996
+quarter,all,80,h90 - baseline,rate:agriculture_to_forest_veg,NE,84,0.010225611072103099
+quarter,all,80,h90 - baseline,rate:agriculture_to_forest_veg,SW,84,-0.01198547237745308
+quarter,all,80,h90 - baseline,rate:agriculture_to_forest_veg,SE,84,-0.010753938922634803
+quarter,all,80,h90 - baseline,rate:forest_veg_to_agriculture,NW,84,-0.006593338068950992
+quarter,all,80,h90 - baseline,rate:forest_veg_to_agriculture,NE,84,-0.019360609332404213
+quarter,all,80,h90 - baseline,rate:forest_veg_to_agriculture,SW,84,-0.010096798733126314
+quarter,all,80,h90 - baseline,rate:forest_veg_to_agriculture,SE,84,-0.00026108440033269735
+quarter,all,80,h60 - h30,miou,NW,84,0.0074610230691097195
+quarter,all,80,h60 - h30,miou,NE,84,0.0018466505517663353
+quarter,all,80,h60 - h30,miou,SW,84,0.009755597874572678
+quarter,all,80,h60 - h30,miou,SE,84,0.002247001859459464
+quarter,all,80,h60 - h30,iou:agriculture,NW,84,0.011926323918187761
+quarter,all,80,h60 - h30,iou:agriculture,NE,84,-0.004974235204059034
+quarter,all,80,h60 - h30,iou:agriculture,SW,84,0.031447572186646566
+quarter,all,80,h60 - h30,iou:agriculture,SE,84,-0.0016788844789735052
+quarter,all,80,h60 - h30,iou:forest_veg,NW,84,0.005842866683973818
+quarter,all,80,h60 - h30,iou:forest_veg,NE,84,0.0018349135234240104
+quarter,all,80,h60 - h30,iou:forest_veg,SW,84,-0.003967045690313591
+quarter,all,80,h60 - h30,iou:forest_veg,SE,84,0.002396021493237551
+quarter,all,80,h60 - h30,iou:impervious,NW,84,0.016479607422672602
+quarter,all,80,h60 - h30,iou:impervious,NE,84,0.010385231566269465
+quarter,all,80,h60 - h30,iou:impervious,SW,84,0.007351040080718274
+quarter,all,80,h60 - h30,iou:impervious,SE,84,-0.003915272862319688
+quarter,all,80,h60 - h30,iou:soil,NW,84,-0.003674310080765662
+quarter,all,80,h60 - h30,iou:soil,NE,84,0.001002351575368054
+quarter,all,80,h60 - h30,iou:soil,SW,84,0.00595399320591727
+quarter,all,80,h60 - h30,iou:soil,SE,84,-0.000771776897040028
+quarter,all,80,h60 - h30,iou:water,NW,84,0.00673062740148007
+quarter,all,80,h60 - h30,iou:water,NE,84,0.0009849912978292167
+quarter,all,80,h60 - h30,iou:water,SW,84,0.007992429589894887
+quarter,all,80,h60 - h30,iou:water,SE,84,0.015204922042392991
+quarter,all,80,h60 - h30,rate:agriculture_to_forest_veg,NW,84,-0.02882535293894172
+quarter,all,80,h60 - h30,rate:agriculture_to_forest_veg,NE,84,0.02588548029062057
+quarter,all,80,h60 - h30,rate:agriculture_to_forest_veg,SW,84,-0.02775334561252923
+quarter,all,80,h60 - h30,rate:agriculture_to_forest_veg,SE,84,0.012260622892673788
+quarter,all,80,h60 - h30,rate:forest_veg_to_agriculture,NW,84,-0.005591443641888964
+quarter,all,80,h60 - h30,rate:forest_veg_to_agriculture,NE,84,-0.009602230641796267
+quarter,all,80,h60 - h30,rate:forest_veg_to_agriculture,SW,84,0.021640701963698872
+quarter,all,80,h60 - h30,rate:forest_veg_to_agriculture,SE,84,-0.007843469202333298
+quarter,all,80,h90 - h60,miou,NW,84,0.0069486257131203336
+quarter,all,80,h90 - h60,miou,NE,84,0.019079545317466702
+quarter,all,80,h90 - h60,miou,SW,84,0.010219073983238704
+quarter,all,80,h90 - h60,miou,SE,84,0.017799962041698786
+quarter,all,80,h90 - h60,iou:agriculture,NW,84,0.006447765951478817
+quarter,all,80,h90 - h60,iou:agriculture,NE,84,0.06173759721999971
+quarter,all,80,h90 - h60,iou:agriculture,SW,84,0.014200278705893545
+quarter,all,80,h90 - h60,iou:agriculture,SE,84,0.03269416190503246
+quarter,all,80,h90 - h60,iou:forest_veg,NW,84,0.009815928005805772
+quarter,all,80,h90 - h60,iou:forest_veg,NE,84,0.010067732304714765
+quarter,all,80,h90 - h60,iou:forest_veg,SW,84,0.019042172126536222
+quarter,all,80,h90 - h60,iou:forest_veg,SE,84,0.02163778007952533
+quarter,all,80,h90 - h60,iou:impervious,NW,84,0.0046108878450523486
+quarter,all,80,h90 - h60,iou:impervious,NE,84,0.010867738787030049
+quarter,all,80,h90 - h60,iou:impervious,SW,84,0.0026789111748837307
+quarter,all,80,h90 - h60,iou:impervious,SE,84,0.011593622862600886
+quarter,all,80,h90 - h60,iou:soil,NW,84,0.012831870406452742
+quarter,all,80,h90 - h60,iou:soil,NE,84,0.005884402233285651
+quarter,all,80,h90 - h60,iou:soil,SW,84,0.0004411162432078719
+quarter,all,80,h90 - h60,iou:soil,SE,84,0.010576162032814534
+quarter,all,80,h90 - h60,iou:water,NW,84,0.0010366763568119652
+quarter,all,80,h90 - h60,iou:water,NE,84,0.006840256042303327
+quarter,all,80,h90 - h60,iou:water,SW,84,0.014732891665672163
+quarter,all,80,h90 - h60,iou:water,SE,84,0.012498083328520796
+quarter,all,80,h90 - h60,rate:agriculture_to_forest_veg,NW,84,0.009215363206138782
+quarter,all,80,h90 - h60,rate:agriculture_to_forest_veg,NE,84,-0.04005499113918515
+quarter,all,80,h90 - h60,rate:agriculture_to_forest_veg,SW,84,0.006173905639021954
+quarter,all,80,h90 - h60,rate:agriculture_to_forest_veg,SE,84,-0.02058719163144128
+quarter,all,80,h90 - h60,rate:forest_veg_to_agriculture,NW,84,-0.004326276909149544
+quarter,all,80,h90 - h60,rate:forest_veg_to_agriculture,NE,84,0.0006339033394437173
+quarter,all,80,h90 - h60,rate:forest_veg_to_agriculture,SW,84,-0.028100178559635973
+quarter,all,80,h90 - h60,rate:forest_veg_to_agriculture,SE,84,0.002692907781077889
+quarter,all,80,baseline,rate:agriculture_to_forest_veg,NW,84,0.3118334550062155
+quarter,all,80,baseline,rate:agriculture_to_forest_veg,NE,84,0.24843151646404113
+quarter,all,80,baseline,rate:agriculture_to_forest_veg,SW,84,0.3864396160656957
+quarter,all,80,baseline,rate:agriculture_to_forest_veg,SE,84,0.197014544590966
+quarter,all,80,baseline,rate:forest_veg_to_agriculture,NW,84,0.14464492231994108
+quarter,all,80,baseline,rate:forest_veg_to_agriculture,NE,84,0.15111103412009833
+quarter,all,80,baseline,rate:forest_veg_to_agriculture,SW,84,0.0813054057497398
+quarter,all,80,baseline,rate:forest_veg_to_agriculture,SE,84,0.14128351910129264
+quarter,all,80,h30,rate:agriculture_to_forest_veg,NW,84,0.3036271627881755
+quarter,all,80,h30,rate:agriculture_to_forest_veg,NE,84,0.27282663838470883
+quarter,all,80,h30,rate:agriculture_to_forest_veg,SW,84,0.39603358366174984
+quarter,all,80,h30,rate:agriculture_to_forest_veg,SE,84,0.19458717440709858
+quarter,all,80,h30,rate:forest_veg_to_agriculture,NW,84,0.1479693048020286
+quarter,all,80,h30,rate:forest_veg_to_agriculture,NE,84,0.14071875209004672
+quarter,all,80,h30,rate:forest_veg_to_agriculture,SW,84,0.07766808361255055
+quarter,all,80,h30,rate:forest_veg_to_agriculture,SE,84,0.14617299612221538
+quarter,all,80,h60,rate:agriculture_to_forest_veg,NW,84,0.2748018098492337
+quarter,all,80,h60,rate:agriculture_to_forest_veg,NE,84,0.2987121186753293
+quarter,all,80,h60,rate:agriculture_to_forest_veg,SW,84,0.36828023804922055
+quarter,all,80,h60,rate:agriculture_to_forest_veg,SE,84,0.20684779729977243
+quarter,all,80,h60,rate:forest_veg_to_agriculture,NW,84,0.14237786116013962
+quarter,all,80,h60,rate:forest_veg_to_agriculture,NE,84,0.13111652144825042
+quarter,all,80,h60,rate:forest_veg_to_agriculture,SW,84,0.0993087855762494
+quarter,all,80,h60,rate:forest_veg_to_agriculture,SE,84,0.13832952691988212
+quarter,all,80,h90,rate:agriculture_to_forest_veg,NW,84,0.2840171730553724
+quarter,all,80,h90,rate:agriculture_to_forest_veg,NE,84,0.25865712753614434
+quarter,all,80,h90,rate:agriculture_to_forest_veg,SW,84,0.3744541436882425
+quarter,all,80,h90,rate:agriculture_to_forest_veg,SE,84,0.1862606056683311
+quarter,all,80,h90,rate:forest_veg_to_agriculture,NW,84,0.13805158425099012
+quarter,all,80,h90,rate:forest_veg_to_agriculture,NE,84,0.13175042478769416
+quarter,all,80,h90,rate:forest_veg_to_agriculture,SW,84,0.07120860701661348
+quarter,all,80,h90,rate:forest_veg_to_agriculture,SE,84,0.14102243470095996
+quarter,all,120,h30 - baseline,miou,NW,84,0.008854862324981795
+quarter,all,120,h30 - baseline,miou,NE,84,0.004587671513398596
+quarter,all,120,h30 - baseline,miou,SW,84,0.005257790393515971
+quarter,all,120,h30 - baseline,miou,SE,84,0.006016277264908347
+quarter,all,120,h30 - baseline,iou:agriculture,NW,84,0.023366256643569498
+quarter,all,120,h30 - baseline,iou:agriculture,NE,84,0.010982640270870064
+quarter,all,120,h30 - baseline,iou:agriculture,SW,84,0.013049739312733196
+quarter,all,120,h30 - baseline,iou:agriculture,SE,84,0.013199169829106364
+quarter,all,120,h30 - baseline,iou:forest_veg,NW,84,0.0016076354997838378
+quarter,all,120,h30 - baseline,iou:forest_veg,NE,84,0.0028361317941682776
+quarter,all,120,h30 - baseline,iou:forest_veg,SW,84,0.009725646388892431
+quarter,all,120,h30 - baseline,iou:forest_veg,SE,84,0.005712861429209878
+quarter,all,120,h30 - baseline,iou:impervious,NW,84,0.004590686878101831
+quarter,all,120,h30 - baseline,iou:impervious,NE,84,-0.009767125272733573
+quarter,all,120,h30 - baseline,iou:impervious,SW,84,-0.003310425160163121
+quarter,all,120,h30 - baseline,iou:impervious,SE,84,0.0023073394099837807
+quarter,all,120,h30 - baseline,iou:soil,NW,84,0.002042130324422659
+quarter,all,120,h30 - baseline,iou:soil,NE,84,0.014126415770463726
+quarter,all,120,h30 - baseline,iou:soil,SW,84,-0.004455643631457336
+quarter,all,120,h30 - baseline,iou:soil,SE,84,0.010979228000222668
+quarter,all,120,h30 - baseline,iou:water,NW,84,0.012667602279031171
+quarter,all,120,h30 - baseline,iou:water,NE,84,0.0047602950042245
+quarter,all,120,h30 - baseline,iou:water,SW,84,0.011279635057574676
+quarter,all,120,h30 - baseline,iou:water,SE,84,-0.0021172123439809403
+quarter,all,120,h30 - baseline,rate:agriculture_to_forest_veg,NW,84,-0.021743439046148554
+quarter,all,120,h30 - baseline,rate:agriculture_to_forest_veg,NE,84,0.009792310856535693
+quarter,all,120,h30 - baseline,rate:agriculture_to_forest_veg,SW,84,-0.022480731728720598
+quarter,all,120,h30 - baseline,rate:agriculture_to_forest_veg,SE,84,0.00015342799495135135
+quarter,all,120,h30 - baseline,rate:forest_veg_to_agriculture,NW,84,0.005189077840021781
+quarter,all,120,h30 - baseline,rate:forest_veg_to_agriculture,NE,84,-0.007958471759836785
+quarter,all,120,h30 - baseline,rate:forest_veg_to_agriculture,SW,84,-0.0162335967934378
+quarter,all,120,h30 - baseline,rate:forest_veg_to_agriculture,SE,84,-0.007948869262106336
+quarter,all,120,h60 - baseline,miou,NW,84,0.01934038398964792
+quarter,all,120,h60 - baseline,miou,NE,84,0.018562075496199884
+quarter,all,120,h60 - baseline,miou,SW,84,0.02001402968718407
+quarter,all,120,h60 - baseline,miou,SE,84,0.0020640447928571143
+quarter,all,120,h60 - baseline,iou:agriculture,NW,84,0.023880946118376344
+quarter,all,120,h60 - baseline,iou:agriculture,NE,84,0.04375600704162942
+quarter,all,120,h60 - baseline,iou:agriculture,SW,84,0.06040978558340198
+quarter,all,120,h60 - baseline,iou:agriculture,SE,84,-0.004674881334844095
+quarter,all,120,h60 - baseline,iou:forest_veg,NW,84,0.007983222050368674
+quarter,all,120,h60 - baseline,iou:forest_veg,NE,84,0.014046037715184227
+quarter,all,120,h60 - baseline,iou:forest_veg,SW,84,0.014772965278032322
+quarter,all,120,h60 - baseline,iou:forest_veg,SE,84,0.010767802366642851
+quarter,all,120,h60 - baseline,iou:impervious,NW,84,0.008136938395263728
+quarter,all,120,h60 - baseline,iou:impervious,NE,84,0.00313779709060684
+quarter,all,120,h60 - baseline,iou:impervious,SW,84,-0.004470440329911624
+quarter,all,120,h60 - baseline,iou:impervious,SE,84,-0.009254863094349952
+quarter,all,120,h60 - baseline,iou:soil,NW,84,0.00942368458472234
+quarter,all,120,h60 - baseline,iou:soil,NE,84,0.01584048716366518
+quarter,all,120,h60 - baseline,iou:soil,SW,84,0.010064090664356318
+quarter,all,120,h60 - baseline,iou:soil,SE,84,0.008111111355872417
+quarter,all,120,h60 - baseline,iou:water,NW,84,0.04727712879950855
+quarter,all,120,h60 - baseline,iou:water,NE,84,0.016030048469913766
+quarter,all,120,h60 - baseline,iou:water,SW,84,0.019293747240041285
+quarter,all,120,h60 - baseline,iou:water,SE,84,0.0053710546709643476
+quarter,all,120,h60 - baseline,rate:agriculture_to_forest_veg,NW,84,-0.03316959295938742
+quarter,all,120,h60 - baseline,rate:agriculture_to_forest_veg,NE,84,-0.007797800038924019
+quarter,all,120,h60 - baseline,rate:agriculture_to_forest_veg,SW,84,-0.05405932149111643
+quarter,all,120,h60 - baseline,rate:agriculture_to_forest_veg,SE,84,-0.0036522065859302087
+quarter,all,120,h60 - baseline,rate:forest_veg_to_agriculture,NW,84,0.007631991868455521
+quarter,all,120,h60 - baseline,rate:forest_veg_to_agriculture,NE,84,-0.013512723821825893
+quarter,all,120,h60 - baseline,rate:forest_veg_to_agriculture,SW,84,0.011633774936827991
+quarter,all,120,h60 - baseline,rate:forest_veg_to_agriculture,SE,84,-0.013980783957430904
+quarter,all,120,h90 - baseline,miou,NW,84,0.011298292074208774
+quarter,all,120,h90 - baseline,miou,NE,84,0.028293131473779532
+quarter,all,120,h90 - baseline,miou,SW,84,0.021977237105999227
+quarter,all,120,h90 - baseline,miou,SE,84,0.023520951672924957
+quarter,all,120,h90 - baseline,iou:agriculture,NW,84,0.003678045856084587
+quarter,all,120,h90 - baseline,iou:agriculture,NE,84,0.06542768318750453
+quarter,all,120,h90 - baseline,iou:agriculture,SW,84,0.05220068853128427
+quarter,all,120,h90 - baseline,iou:agriculture,SE,84,0.030574816605331116
+quarter,all,120,h90 - baseline,iou:forest_veg,NW,84,0.00885956666393165
+quarter,all,120,h90 - baseline,iou:forest_veg,NE,84,0.0248605313723844
+quarter,all,120,h90 - baseline,iou:forest_veg,SW,84,0.013341662938215707
+quarter,all,120,h90 - baseline,iou:forest_veg,SE,84,0.02858609345210532
+quarter,all,120,h90 - baseline,iou:impervious,NW,84,0.013414361613518737
+quarter,all,120,h90 - baseline,iou:impervious,NE,84,0.004941396639869031
+quarter,all,120,h90 - baseline,iou:impervious,SW,84,0.0019569131635143915
+quarter,all,120,h90 - baseline,iou:impervious,SE,84,0.015908556207326712
+quarter,all,120,h90 - baseline,iou:soil,NW,84,0.009004752168210157
+quarter,all,120,h90 - baseline,iou:soil,NE,84,0.02126763089667466
+quarter,all,120,h90 - baseline,iou:soil,SW,84,0.011786809781948824
+quarter,all,120,h90 - baseline,iou:soil,SE,84,0.0157434457244626
+quarter,all,120,h90 - baseline,iou:water,NW,84,0.02153473406929873
+quarter,all,120,h90 - baseline,iou:water,NE,84,0.024968415272465065
+quarter,all,120,h90 - baseline,iou:water,SW,84,0.03060011111503295
+quarter,all,120,h90 - baseline,iou:water,SE,84,0.026791846375399005
+quarter,all,120,h90 - baseline,rate:agriculture_to_forest_veg,NW,84,-0.019796454646045403
+quarter,all,120,h90 - baseline,rate:agriculture_to_forest_veg,NE,84,-0.015363710819774471
+quarter,all,120,h90 - baseline,rate:agriculture_to_forest_veg,SW,84,-0.0266130304298456
+quarter,all,120,h90 - baseline,rate:agriculture_to_forest_veg,SE,84,-0.016194474822949563
+quarter,all,120,h90 - baseline,rate:forest_veg_to_agriculture,NW,84,-0.008818117646839594
+quarter,all,120,h90 - baseline,rate:forest_veg_to_agriculture,NE,84,-0.02158613353768626
+quarter,all,120,h90 - baseline,rate:forest_veg_to_agriculture,SW,84,-0.002032792545087439
+quarter,all,120,h90 - baseline,rate:forest_veg_to_agriculture,SE,84,-0.010155664298992681
+quarter,all,120,h60 - h30,miou,NW,84,0.010485521664666127
+quarter,all,120,h60 - h30,miou,NE,84,0.01397440398280129
+quarter,all,120,h60 - h30,miou,SW,84,0.014756239293668089
+quarter,all,120,h60 - h30,miou,SE,84,-0.003952232472051235
+quarter,all,120,h60 - h30,iou:agriculture,NW,84,0.0005146894748068508
+quarter,all,120,h60 - h30,iou:agriculture,NE,84,0.03277336677075935
+quarter,all,120,h60 - h30,iou:agriculture,SW,84,0.0473600462706688
+quarter,all,120,h60 - h30,iou:agriculture,SE,84,-0.01787405116395046
+quarter,all,120,h60 - h30,iou:forest_veg,NW,84,0.006375586550584834
+quarter,all,120,h60 - h30,iou:forest_veg,NE,84,0.011209905921015948
+quarter,all,120,h60 - h30,iou:forest_veg,SW,84,0.005047318889139897
+quarter,all,120,h60 - h30,iou:forest_veg,SE,84,0.0050549409374329776
+quarter,all,120,h60 - h30,iou:impervious,NW,84,0.003546251517161897
+quarter,all,120,h60 - h30,iou:impervious,NE,84,0.012904922363340418
+quarter,all,120,h60 - h30,iou:impervious,SW,84,-0.0011600151697485049
+quarter,all,120,h60 - h30,iou:impervious,SE,84,-0.011562202504333732
+quarter,all,120,h60 - h30,iou:soil,NW,84,0.007381554260299679
+quarter,all,120,h60 - h30,iou:soil,NE,84,0.0017140713932014544
+quarter,all,120,h60 - h30,iou:soil,SW,84,0.014519734295813658
+quarter,all,120,h60 - h30,iou:soil,SE,84,-0.0028681166443502494
+quarter,all,120,h60 - h30,iou:water,NW,84,0.03460952652047737
+quarter,all,120,h60 - h30,iou:water,NE,84,0.011269753465689267
+quarter,all,120,h60 - h30,iou:water,SW,84,0.008014112182466619
+quarter,all,120,h60 - h30,iou:water,SE,84,0.007488267014945283
+quarter,all,120,h60 - h30,rate:agriculture_to_forest_veg,NW,84,-0.011426153913238871
+quarter,all,120,h60 - h30,rate:agriculture_to_forest_veg,NE,84,-0.017590110895459705
+quarter,all,120,h60 - h30,rate:agriculture_to_forest_veg,SW,84,-0.03157858976239582
+quarter,all,120,h60 - h30,rate:agriculture_to_forest_veg,SE,84,-0.0038056345808815633
+quarter,all,120,h60 - h30,rate:forest_veg_to_agriculture,NW,84,0.0024429140284337406
+quarter,all,120,h60 - h30,rate:forest_veg_to_agriculture,NE,84,-0.00555425206198911
+quarter,all,120,h60 - h30,rate:forest_veg_to_agriculture,SW,84,0.027867371730265787
+quarter,all,120,h60 - h30,rate:forest_veg_to_agriculture,SE,84,-0.00603191469532456
+quarter,all,120,h90 - h60,miou,NW,84,-0.00804209191543915
+quarter,all,120,h90 - h60,miou,NE,84,0.009731055977579653
+quarter,all,120,h90 - h60,miou,SW,84,0.00196320741881516
+quarter,all,120,h90 - h60,miou,SE,84,0.021456906880067843
+quarter,all,120,h90 - h60,iou:agriculture,NW,84,-0.020202900262291754
+quarter,all,120,h90 - h60,iou:agriculture,NE,84,0.021671676145875108
+quarter,all,120,h90 - h60,iou:agriculture,SW,84,-0.008209097052117734
+quarter,all,120,h90 - h60,iou:agriculture,SE,84,0.035249697940175226
+quarter,all,120,h90 - h60,iou:forest_veg,NW,84,0.0008763446135629767
+quarter,all,120,h90 - h60,iou:forest_veg,NE,84,0.010814493657200178
+quarter,all,120,h90 - h60,iou:forest_veg,SW,84,-0.0014313023398166312
+quarter,all,120,h90 - h60,iou:forest_veg,SE,84,0.017818291085462474
+quarter,all,120,h90 - h60,iou:impervious,NW,84,0.005277423218255015
+quarter,all,120,h90 - h60,iou:impervious,NE,84,0.0018035995492621916
+quarter,all,120,h90 - h60,iou:impervious,SW,84,0.006427353493426014
+quarter,all,120,h90 - h60,iou:impervious,SE,84,0.025163419301676666
+quarter,all,120,h90 - h60,iou:soil,NW,84,-0.0004189324165121794
+quarter,all,120,h90 - h60,iou:soil,NE,84,0.005427143733009475
+quarter,all,120,h90 - h60,iou:soil,SW,84,0.0017227191175925058
+quarter,all,120,h90 - h60,iou:soil,SE,84,0.007632334368590185
+quarter,all,120,h90 - h60,iou:water,NW,84,-0.025742394730209815
+quarter,all,120,h90 - h60,iou:water,NE,84,0.008938366802551287
+quarter,all,120,h90 - h60,iou:water,SW,84,0.011306363874991662
+quarter,all,120,h90 - h60,iou:water,SE,84,0.02142079170443466
+quarter,all,120,h90 - h60,rate:agriculture_to_forest_veg,NW,84,0.013373138313342029
+quarter,all,120,h90 - h60,rate:agriculture_to_forest_veg,NE,84,-0.0075659107808504385
+quarter,all,120,h90 - h60,rate:agriculture_to_forest_veg,SW,84,0.027446291061270802
+quarter,all,120,h90 - h60,rate:agriculture_to_forest_veg,SE,84,-0.01254226823701935
+quarter,all,120,h90 - h60,rate:forest_veg_to_agriculture,NW,84,-0.016450109515295123
+quarter,all,120,h90 - h60,rate:forest_veg_to_agriculture,NE,84,-0.008073409715860366
+quarter,all,120,h90 - h60,rate:forest_veg_to_agriculture,SW,84,-0.013666567481915429
+quarter,all,120,h90 - h60,rate:forest_veg_to_agriculture,SE,84,0.0038251196584382185
+quarter,all,120,baseline,rate:agriculture_to_forest_veg,NW,84,0.33830018433192843
+quarter,all,120,baseline,rate:agriculture_to_forest_veg,NE,84,0.29408740547297535
+quarter,all,120,baseline,rate:agriculture_to_forest_veg,SW,84,0.41859389113035983
+quarter,all,120,baseline,rate:agriculture_to_forest_veg,SE,84,0.23250693581512505
+quarter,all,120,baseline,rate:forest_veg_to_agriculture,NW,84,0.1409189574347288
+quarter,all,120,baseline,rate:forest_veg_to_agriculture,NE,84,0.1541365688283293
+quarter,all,120,baseline,rate:forest_veg_to_agriculture,SW,84,0.06832281873326339
+quarter,all,120,baseline,rate:forest_veg_to_agriculture,SE,84,0.1284691950828597
+quarter,all,120,h30,rate:agriculture_to_forest_veg,NW,84,0.31655674528577976
+quarter,all,120,h30,rate:agriculture_to_forest_veg,NE,84,0.30387971632951105
+quarter,all,120,h30,rate:agriculture_to_forest_veg,SW,84,0.39611315940163955
+quarter,all,120,h30,rate:agriculture_to_forest_veg,SE,84,0.23266036381007638
+quarter,all,120,h30,rate:forest_veg_to_agriculture,NW,84,0.14610803527475053
+quarter,all,120,h30,rate:forest_veg_to_agriculture,NE,84,0.1461780970684925
+quarter,all,120,h30,rate:forest_veg_to_agriculture,SW,84,0.05208922193982558
+quarter,all,120,h30,rate:forest_veg_to_agriculture,SE,84,0.12052032582075332
+quarter,all,120,h60,rate:agriculture_to_forest_veg,NW,84,0.30513059137254117
+quarter,all,120,h60,rate:agriculture_to_forest_veg,NE,84,0.28628960543405124
+quarter,all,120,h60,rate:agriculture_to_forest_veg,SW,84,0.3645345696392436
+quarter,all,120,h60,rate:agriculture_to_forest_veg,SE,84,0.22885472922919478
+quarter,all,120,h60,rate:forest_veg_to_agriculture,NW,84,0.14855094930318433
+quarter,all,120,h60,rate:forest_veg_to_agriculture,NE,84,0.14062384500650346
+quarter,all,120,h60,rate:forest_veg_to_agriculture,SW,84,0.07995659367009139
+quarter,all,120,h60,rate:forest_veg_to_agriculture,SE,84,0.11448841112542875
+quarter,all,120,h90,rate:agriculture_to_forest_veg,NW,84,0.31850372968588314
+quarter,all,120,h90,rate:agriculture_to_forest_veg,NE,84,0.27872369465320107
+quarter,all,120,h90,rate:agriculture_to_forest_veg,SW,84,0.39198086070051424
+quarter,all,120,h90,rate:agriculture_to_forest_veg,SE,84,0.21631246099217552
+quarter,all,120,h90,rate:forest_veg_to_agriculture,NW,84,0.1321008397878891
+quarter,all,120,h90,rate:forest_veg_to_agriculture,NE,84,0.13255043529064303
+quarter,all,120,h90,rate:forest_veg_to_agriculture,SW,84,0.06629002618817596
+quarter,all,120,h90,rate:forest_veg_to_agriculture,SE,84,0.118313530783867
+quarter,covered_all,20,h30 - baseline,miou,NW,69,0.008339711058070172
+quarter,covered_all,20,h30 - baseline,miou,NE,72,-0.0027488187330553192
+quarter,covered_all,20,h30 - baseline,miou,SW,57,0.00015206010489789102
+quarter,covered_all,20,h30 - baseline,miou,SE,71,0.001879670373122843
+quarter,covered_all,20,h30 - baseline,iou:agriculture,NW,69,-0.0026683907530513575
+quarter,covered_all,20,h30 - baseline,iou:agriculture,NE,72,-0.007504612024209153
+quarter,covered_all,20,h30 - baseline,iou:agriculture,SW,57,0.005210750257889418
+quarter,covered_all,20,h30 - baseline,iou:agriculture,SE,71,-0.001887637485663059
+quarter,covered_all,20,h30 - baseline,iou:forest_veg,NW,69,0.005296502936209733
+quarter,covered_all,20,h30 - baseline,iou:forest_veg,NE,72,0.0014607097060555959
+quarter,covered_all,20,h30 - baseline,iou:forest_veg,SW,57,-0.003913478101768932
+quarter,covered_all,20,h30 - baseline,iou:forest_veg,SE,71,0.007790806351158664
+quarter,covered_all,20,h30 - baseline,iou:impervious,NW,69,0.016140744486343565
+quarter,covered_all,20,h30 - baseline,iou:impervious,NE,72,0.012392612420012165
+quarter,covered_all,20,h30 - baseline,iou:impervious,SW,57,0.008379891752667293
+quarter,covered_all,20,h30 - baseline,iou:impervious,SE,71,0.0029165959706980993
+quarter,covered_all,20,h30 - baseline,iou:soil,NW,69,0.004761570061930943
+quarter,covered_all,20,h30 - baseline,iou:soil,NE,72,-0.002226438349224263
+quarter,covered_all,20,h30 - baseline,iou:soil,SW,57,-0.01471990505046809
+quarter,covered_all,20,h30 - baseline,iou:soil,SE,71,-0.000876457048442395
+quarter,covered_all,20,h30 - baseline,iou:water,NW,69,0.01816812855891797
+quarter,covered_all,20,h30 - baseline,iou:water,NE,72,-0.017866365417910948
+quarter,covered_all,20,h30 - baseline,iou:water,SW,57,0.005803041666169802
+quarter,covered_all,20,h30 - baseline,iou:water,SE,71,0.0014550440778629092
+quarter,covered_all,20,h30 - baseline,rate:agriculture_to_forest_veg,NW,69,0.0004038646825160889
+quarter,covered_all,20,h30 - baseline,rate:agriculture_to_forest_veg,NE,72,-0.004900316468602688
+quarter,covered_all,20,h30 - baseline,rate:agriculture_to_forest_veg,SW,57,-0.0248385238411228
+quarter,covered_all,20,h30 - baseline,rate:agriculture_to_forest_veg,SE,71,0.004325876219490529
+quarter,covered_all,20,h30 - baseline,rate:forest_veg_to_agriculture,NW,69,0.0029317448429709483
+quarter,covered_all,20,h30 - baseline,rate:forest_veg_to_agriculture,NE,72,0.010236596340482866
+quarter,covered_all,20,h30 - baseline,rate:forest_veg_to_agriculture,SW,57,0.019972065877061396
+quarter,covered_all,20,h30 - baseline,rate:forest_veg_to_agriculture,SE,71,-0.011890506476059574
+quarter,covered_all,20,h60 - baseline,miou,NW,69,0.009005799282512019
+quarter,covered_all,20,h60 - baseline,miou,NE,72,0.01106458028064541
+quarter,covered_all,20,h60 - baseline,miou,SW,57,-0.007302423668948532
+quarter,covered_all,20,h60 - baseline,miou,SE,71,0.014813931928488084
+quarter,covered_all,20,h60 - baseline,iou:agriculture,NW,69,0.011626546380680865
+quarter,covered_all,20,h60 - baseline,iou:agriculture,NE,72,0.027441789326265707
+quarter,covered_all,20,h60 - baseline,iou:agriculture,SW,57,-0.013273055701292353
+quarter,covered_all,20,h60 - baseline,iou:agriculture,SE,71,0.01685898788627963
+quarter,covered_all,20,h60 - baseline,iou:forest_veg,NW,69,0.01660104567330936
+quarter,covered_all,20,h60 - baseline,iou:forest_veg,NE,72,0.004753208972901347
+quarter,covered_all,20,h60 - baseline,iou:forest_veg,SW,57,-0.030207456302235144
+quarter,covered_all,20,h60 - baseline,iou:forest_veg,SE,71,0.02369693557544438
+quarter,covered_all,20,h60 - baseline,iou:impervious,NW,69,0.00614377734238087
+quarter,covered_all,20,h60 - baseline,iou:impervious,NE,72,0.01727165750109423
+quarter,covered_all,20,h60 - baseline,iou:impervious,SW,57,-0.006431723136930581
+quarter,covered_all,20,h60 - baseline,iou:impervious,SE,71,0.014144110217759354
+quarter,covered_all,20,h60 - baseline,iou:soil,NW,69,0.0080930765821824
+quarter,covered_all,20,h60 - baseline,iou:soil,NE,72,0.0038350118620126194
+quarter,covered_all,20,h60 - baseline,iou:soil,SW,57,-8.538385242643881e-05
+quarter,covered_all,20,h60 - baseline,iou:soil,SE,71,0.003054032536578324
+quarter,covered_all,20,h60 - baseline,iou:water,NW,69,0.002564550434006563
+quarter,covered_all,20,h60 - baseline,iou:water,NE,72,0.0020212337409531104
+quarter,covered_all,20,h60 - baseline,iou:water,SW,57,0.013485500648141894
+quarter,covered_all,20,h60 - baseline,iou:water,SE,71,0.016315593426378734
+quarter,covered_all,20,h60 - baseline,rate:agriculture_to_forest_veg,NW,69,0.010479261811572405
+quarter,covered_all,20,h60 - baseline,rate:agriculture_to_forest_veg,NE,72,-0.014495246506114183
+quarter,covered_all,20,h60 - baseline,rate:agriculture_to_forest_veg,SW,57,-0.015183918020944306
+quarter,covered_all,20,h60 - baseline,rate:agriculture_to_forest_veg,SE,71,-0.006165771727870531
+quarter,covered_all,20,h60 - baseline,rate:forest_veg_to_agriculture,NW,69,-0.010018941789678612
+quarter,covered_all,20,h60 - baseline,rate:forest_veg_to_agriculture,NE,72,0.004900582864776976
+quarter,covered_all,20,h60 - baseline,rate:forest_veg_to_agriculture,SW,57,0.05714958055481033
+quarter,covered_all,20,h60 - baseline,rate:forest_veg_to_agriculture,SE,71,-0.021411943163961278
+quarter,covered_all,20,h90 - baseline,miou,NW,69,0.019120770478792563
+quarter,covered_all,20,h90 - baseline,miou,NE,72,0.013969292451397684
+quarter,covered_all,20,h90 - baseline,miou,SW,57,0.005520256705746485
+quarter,covered_all,20,h90 - baseline,miou,SE,71,0.02700267287482524
+quarter,covered_all,20,h90 - baseline,iou:agriculture,NW,69,0.023335013639257985
+quarter,covered_all,20,h90 - baseline,iou:agriculture,NE,72,0.042064722402109005
+quarter,covered_all,20,h90 - baseline,iou:agriculture,SW,57,-0.003403445326413225
+quarter,covered_all,20,h90 - baseline,iou:agriculture,SE,71,0.042804397010071764
+quarter,covered_all,20,h90 - baseline,iou:forest_veg,NW,69,0.021184386655273935
+quarter,covered_all,20,h90 - baseline,iou:forest_veg,NE,72,0.01317336197085806
+quarter,covered_all,20,h90 - baseline,iou:forest_veg,SW,57,-0.00507179299574278
+quarter,covered_all,20,h90 - baseline,iou:forest_veg,SE,71,0.01823467376993198
+quarter,covered_all,20,h90 - baseline,iou:impervious,NW,69,0.018517988163695046
+quarter,covered_all,20,h90 - baseline,iou:impervious,NE,72,0.004750069459455512
+quarter,covered_all,20,h90 - baseline,iou:impervious,SW,57,0.007809748719847501
+quarter,covered_all,20,h90 - baseline,iou:impervious,SE,71,0.03196767434514963
+quarter,covered_all,20,h90 - baseline,iou:soil,NW,69,0.008279776246243747
+quarter,covered_all,20,h90 - baseline,iou:soil,NE,72,0.0074693285778499735
+quarter,covered_all,20,h90 - baseline,iou:soil,SW,57,0.0037174027907668715
+quarter,covered_all,20,h90 - baseline,iou:soil,SE,71,0.005279186829697277
+quarter,covered_all,20,h90 - baseline,iou:water,NW,69,0.02428668768949208
+quarter,covered_all,20,h90 - baseline,iou:water,NE,72,0.0023889798467158613
+quarter,covered_all,20,h90 - baseline,iou:water,SW,57,0.02454937034027408
+quarter,covered_all,20,h90 - baseline,iou:water,SE,71,0.03672743241927553
+quarter,covered_all,20,h90 - baseline,rate:agriculture_to_forest_veg,NW,69,-0.027365747438580147
+quarter,covered_all,20,h90 - baseline,rate:agriculture_to_forest_veg,NE,72,-0.019457240415047403
+quarter,covered_all,20,h90 - baseline,rate:agriculture_to_forest_veg,SW,57,0.0016507266120080301
+quarter,covered_all,20,h90 - baseline,rate:agriculture_to_forest_veg,SE,71,-0.04712508856504045
+quarter,covered_all,20,h90 - baseline,rate:forest_veg_to_agriculture,NW,69,-0.011281170110102897
+quarter,covered_all,20,h90 - baseline,rate:forest_veg_to_agriculture,NE,72,-0.0009421413246584413
+quarter,covered_all,20,h90 - baseline,rate:forest_veg_to_agriculture,SW,57,0.027074408309516615
+quarter,covered_all,20,h90 - baseline,rate:forest_veg_to_agriculture,SE,71,0.01907830058502819
+quarter,covered_all,20,h60 - h30,miou,NW,69,0.0006660882244418452
+quarter,covered_all,20,h60 - h30,miou,NE,72,0.013813399013700732
+quarter,covered_all,20,h60 - h30,miou,SW,57,-0.007454483773846424
+quarter,covered_all,20,h60 - h30,miou,SE,71,0.012934261555365237
+quarter,covered_all,20,h60 - h30,iou:agriculture,NW,69,0.014294937133732215
+quarter,covered_all,20,h60 - h30,iou:agriculture,NE,72,0.03494640135047484
+quarter,covered_all,20,h60 - h30,iou:agriculture,SW,57,-0.018483805959181775
+quarter,covered_all,20,h60 - h30,iou:agriculture,SE,71,0.018746625371942688
+quarter,covered_all,20,h60 - h30,iou:forest_veg,NW,69,0.011304542737099625
+quarter,covered_all,20,h60 - h30,iou:forest_veg,NE,72,0.0032924992668457494
+quarter,covered_all,20,h60 - h30,iou:forest_veg,SW,57,-0.026293978200466205
+quarter,covered_all,20,h60 - h30,iou:forest_veg,SE,71,0.015906129224285727
+quarter,covered_all,20,h60 - h30,iou:impervious,NW,69,-0.009996967143962698
+quarter,covered_all,20,h60 - h30,iou:impervious,NE,72,0.0048790450810820675
+quarter,covered_all,20,h60 - h30,iou:impervious,SW,57,-0.014811614889597874
+quarter,covered_all,20,h60 - h30,iou:impervious,SE,71,0.011227514247061254
+quarter,covered_all,20,h60 - h30,iou:soil,NW,69,0.003331506520251453
+quarter,covered_all,20,h60 - h30,iou:soil,NE,72,0.0060614502112368825
+quarter,covered_all,20,h60 - h30,iou:soil,SW,57,0.014634521198041647
+quarter,covered_all,20,h60 - h30,iou:soil,SE,71,0.00393048958502072
+quarter,covered_all,20,h60 - h30,iou:water,NW,69,-0.015603578124911404
+quarter,covered_all,20,h60 - h30,iou:water,NE,72,0.01988759915886406
+quarter,covered_all,20,h60 - h30,iou:water,SW,57,0.0076824589819720936
+quarter,covered_all,20,h60 - h30,iou:water,SE,71,0.01486054934851583
+quarter,covered_all,20,h60 - h30,rate:agriculture_to_forest_veg,NW,69,0.010075397129056324
+quarter,covered_all,20,h60 - h30,rate:agriculture_to_forest_veg,NE,72,-0.009594930037511499
+quarter,covered_all,20,h60 - h30,rate:agriculture_to_forest_veg,SW,57,0.009654605820178498
+quarter,covered_all,20,h60 - h30,rate:agriculture_to_forest_veg,SE,71,-0.010491647947361063
+quarter,covered_all,20,h60 - h30,rate:forest_veg_to_agriculture,NW,69,-0.01295068663264956
+quarter,covered_all,20,h60 - h30,rate:forest_veg_to_agriculture,NE,72,-0.005336013475705895
+quarter,covered_all,20,h60 - h30,rate:forest_veg_to_agriculture,SW,57,0.03717751467774893
+quarter,covered_all,20,h60 - h30,rate:forest_veg_to_agriculture,SE,71,-0.009521436687901716
+quarter,covered_all,20,h90 - h60,miou,NW,69,0.010114971196280544
+quarter,covered_all,20,h90 - h60,miou,NE,72,0.0029047121707522785
+quarter,covered_all,20,h90 - h60,miou,SW,57,0.01282268037469501
+quarter,covered_all,20,h90 - h60,miou,SE,71,0.012188740946337146
+quarter,covered_all,20,h90 - h60,iou:agriculture,NW,69,0.011708467258577125
+quarter,covered_all,20,h90 - h60,iou:agriculture,NE,72,0.014622933075843308
+quarter,covered_all,20,h90 - h60,iou:agriculture,SW,57,0.009869610374879137
+quarter,covered_all,20,h90 - h60,iou:agriculture,SE,71,0.025945409123792135
+quarter,covered_all,20,h90 - h60,iou:forest_veg,NW,69,0.0045833409819645825
+quarter,covered_all,20,h90 - h60,iou:forest_veg,NE,72,0.00842015299795671
+quarter,covered_all,20,h90 - h60,iou:forest_veg,SW,57,0.02513566330649237
+quarter,covered_all,20,h90 - h60,iou:forest_veg,SE,71,-0.00546226180551242
+quarter,covered_all,20,h90 - h60,iou:impervious,NW,69,0.012374210821314173
+quarter,covered_all,20,h90 - h60,iou:impervious,NE,72,-0.012521588041638717
+quarter,covered_all,20,h90 - h60,iou:impervious,SW,57,0.014241471856778085
+quarter,covered_all,20,h90 - h60,iou:impervious,SE,71,0.017823564127390275
+quarter,covered_all,20,h90 - h60,iou:soil,NW,69,0.0001866996640613503
+quarter,covered_all,20,h90 - h60,iou:soil,NE,72,0.0036343167158373532
+quarter,covered_all,20,h90 - h60,iou:soil,SW,57,0.0038027866431933097
+quarter,covered_all,20,h90 - h60,iou:soil,SE,71,0.0022251542931189523
+quarter,covered_all,20,h90 - h60,iou:water,NW,69,0.02172213725548552
+quarter,covered_all,20,h90 - h60,iou:water,NE,72,0.00036774610576275376
+quarter,covered_all,20,h90 - h60,iou:water,SW,57,0.011063869692132182
+quarter,covered_all,20,h90 - h60,iou:water,SE,71,0.020411838992896784
+quarter,covered_all,20,h90 - h60,rate:agriculture_to_forest_veg,NW,69,-0.037845009250152536
+quarter,covered_all,20,h90 - h60,rate:agriculture_to_forest_veg,NE,72,-0.004961993908933218
+quarter,covered_all,20,h90 - h60,rate:agriculture_to_forest_veg,SW,57,0.016834644632952332
+quarter,covered_all,20,h90 - h60,rate:agriculture_to_forest_veg,SE,71,-0.04095931683716991
+quarter,covered_all,20,h90 - h60,rate:forest_veg_to_agriculture,NW,69,-0.0012622283204242872
+quarter,covered_all,20,h90 - h60,rate:forest_veg_to_agriculture,NE,72,-0.005842724189435418
+quarter,covered_all,20,h90 - h60,rate:forest_veg_to_agriculture,SW,57,-0.030075172245293713
+quarter,covered_all,20,h90 - h60,rate:forest_veg_to_agriculture,SE,71,0.04049024374898948
+quarter,covered_all,20,baseline,rate:agriculture_to_forest_veg,NW,69,0.26558973191200896
+quarter,covered_all,20,baseline,rate:agriculture_to_forest_veg,NE,72,0.2205047329929473
+quarter,covered_all,20,baseline,rate:agriculture_to_forest_veg,SW,57,0.29753229165486006
+quarter,covered_all,20,baseline,rate:agriculture_to_forest_veg,SE,71,0.20204274615626983
+quarter,covered_all,20,baseline,rate:forest_veg_to_agriculture,NW,69,0.14660953588853293
+quarter,covered_all,20,baseline,rate:forest_veg_to_agriculture,NE,72,0.17593150933271734
+quarter,covered_all,20,baseline,rate:forest_veg_to_agriculture,SW,57,0.09286959285615266
+quarter,covered_all,20,baseline,rate:forest_veg_to_agriculture,SE,71,0.17301526958309482
+quarter,covered_all,20,h30,rate:agriculture_to_forest_veg,NW,69,0.265993596594525
+quarter,covered_all,20,h30,rate:agriculture_to_forest_veg,NE,72,0.21560441652434462
+quarter,covered_all,20,h30,rate:agriculture_to_forest_veg,SW,57,0.27269376781373716
+quarter,covered_all,20,h30,rate:agriculture_to_forest_veg,SE,71,0.20636862237576037
+quarter,covered_all,20,h30,rate:forest_veg_to_agriculture,NW,69,0.14954128073150394
+quarter,covered_all,20,h30,rate:forest_veg_to_agriculture,NE,72,0.18616810567320022
+quarter,covered_all,20,h30,rate:forest_veg_to_agriculture,SW,57,0.11284165873321403
+quarter,covered_all,20,h30,rate:forest_veg_to_agriculture,SE,71,0.1611247631070353
+quarter,covered_all,20,h60,rate:agriculture_to_forest_veg,NW,69,0.27606899372358135
+quarter,covered_all,20,h60,rate:agriculture_to_forest_veg,NE,72,0.20600948648683312
+quarter,covered_all,20,h60,rate:agriculture_to_forest_veg,SW,57,0.2823483736339157
+quarter,covered_all,20,h60,rate:agriculture_to_forest_veg,SE,71,0.19587697442839924
+quarter,covered_all,20,h60,rate:forest_veg_to_agriculture,NW,69,0.13659059409885438
+quarter,covered_all,20,h60,rate:forest_veg_to_agriculture,NE,72,0.18083209219749433
+quarter,covered_all,20,h60,rate:forest_veg_to_agriculture,SW,57,0.15001917341096307
+quarter,covered_all,20,h60,rate:forest_veg_to_agriculture,SE,71,0.15160332641913357
+quarter,covered_all,20,h90,rate:agriculture_to_forest_veg,NW,69,0.23822398447342882
+quarter,covered_all,20,h90,rate:agriculture_to_forest_veg,NE,72,0.20104749257789992
+quarter,covered_all,20,h90,rate:agriculture_to_forest_veg,SW,57,0.299183018266868
+quarter,covered_all,20,h90,rate:agriculture_to_forest_veg,SE,71,0.1549176575912293
+quarter,covered_all,20,h90,rate:forest_veg_to_agriculture,NW,69,0.13532836577843008
+quarter,covered_all,20,h90,rate:forest_veg_to_agriculture,NE,72,0.1749893680080589
+quarter,covered_all,20,h90,rate:forest_veg_to_agriculture,SW,57,0.11994400116566928
+quarter,covered_all,20,h90,rate:forest_veg_to_agriculture,SE,71,0.19209357016812303
+quarter,covered_all,40,h30 - baseline,miou,NW,69,0.004814223025176005
+quarter,covered_all,40,h30 - baseline,miou,NE,72,0.008350669685983206
+quarter,covered_all,40,h30 - baseline,miou,SW,57,0.003394955907391659
+quarter,covered_all,40,h30 - baseline,miou,SE,71,-0.005719555735585267
+quarter,covered_all,40,h30 - baseline,iou:agriculture,NW,69,0.006749380118823204
+quarter,covered_all,40,h30 - baseline,iou:agriculture,NE,72,0.021919314963369615
+quarter,covered_all,40,h30 - baseline,iou:agriculture,SW,57,0.0036728314101511735
+quarter,covered_all,40,h30 - baseline,iou:agriculture,SE,71,-0.010338291954559223
+quarter,covered_all,40,h30 - baseline,iou:forest_veg,NW,69,0.012642145087632686
+quarter,covered_all,40,h30 - baseline,iou:forest_veg,NE,72,0.0052264234739621395
+quarter,covered_all,40,h30 - baseline,iou:forest_veg,SW,57,0.011919639804545877
+quarter,covered_all,40,h30 - baseline,iou:forest_veg,SE,71,0.003050985554411013
+quarter,covered_all,40,h30 - baseline,iou:impervious,NW,69,-0.007634670140840049
+quarter,covered_all,40,h30 - baseline,iou:impervious,NE,72,0.002476780952744221
+quarter,covered_all,40,h30 - baseline,iou:impervious,SW,57,-0.003684721738469983
+quarter,covered_all,40,h30 - baseline,iou:impervious,SE,71,-0.012986085887267493
+quarter,covered_all,40,h30 - baseline,iou:soil,NW,69,0.0077866035058041716
+quarter,covered_all,40,h30 - baseline,iou:soil,NE,72,0.0015283165123417205
+quarter,covered_all,40,h30 - baseline,iou:soil,SW,57,-0.0012551759023508207
+quarter,covered_all,40,h30 - baseline,iou:soil,SE,71,0.002906549704919821
+quarter,covered_all,40,h30 - baseline,iou:water,NW,69,0.00452765655446002
+quarter,covered_all,40,h30 - baseline,iou:water,NE,72,0.010602512527498323
+quarter,covered_all,40,h30 - baseline,iou:water,SW,57,0.006322205963082046
+quarter,covered_all,40,h30 - baseline,iou:water,SE,71,-0.011230936095430452
+quarter,covered_all,40,h30 - baseline,rate:agriculture_to_forest_veg,NW,69,-0.008675374144651797
+quarter,covered_all,40,h30 - baseline,rate:agriculture_to_forest_veg,NE,72,-0.007808701874974788
+quarter,covered_all,40,h30 - baseline,rate:agriculture_to_forest_veg,SW,57,0.007806417767922125
+quarter,covered_all,40,h30 - baseline,rate:agriculture_to_forest_veg,SE,71,0.02130124804285362
+quarter,covered_all,40,h30 - baseline,rate:forest_veg_to_agriculture,NW,69,-0.010794357541399964
+quarter,covered_all,40,h30 - baseline,rate:forest_veg_to_agriculture,NE,72,0.007051751213392963
+quarter,covered_all,40,h30 - baseline,rate:forest_veg_to_agriculture,SW,57,-0.020092576617314117
+quarter,covered_all,40,h30 - baseline,rate:forest_veg_to_agriculture,SE,71,-0.009970020846161887
+quarter,covered_all,40,h60 - baseline,miou,NW,69,0.005033701294233326
+quarter,covered_all,40,h60 - baseline,miou,NE,72,0.014788893291156615
+quarter,covered_all,40,h60 - baseline,miou,SW,57,0.005906106138679505
+quarter,covered_all,40,h60 - baseline,miou,SE,71,0.014485167522059961
+quarter,covered_all,40,h60 - baseline,iou:agriculture,NW,69,0.01395622017463127
+quarter,covered_all,40,h60 - baseline,iou:agriculture,NE,72,0.03519932936701899
+quarter,covered_all,40,h60 - baseline,iou:agriculture,SW,57,-0.0033219565955058534
+quarter,covered_all,40,h60 - baseline,iou:agriculture,SE,71,0.017338883899658902
+quarter,covered_all,40,h60 - baseline,iou:forest_veg,NW,69,0.013004783343753563
+quarter,covered_all,40,h60 - baseline,iou:forest_veg,NE,72,0.0056187816650243695
+quarter,covered_all,40,h60 - baseline,iou:forest_veg,SW,57,0.01034712454039622
+quarter,covered_all,40,h60 - baseline,iou:forest_veg,SE,71,0.01762650752339207
+quarter,covered_all,40,h60 - baseline,iou:impervious,NW,69,-0.00817204482801675
+quarter,covered_all,40,h60 - baseline,iou:impervious,NE,72,0.015505882475428393
+quarter,covered_all,40,h60 - baseline,iou:impervious,SW,57,0.015002557636089982
+quarter,covered_all,40,h60 - baseline,iou:impervious,SE,71,0.02643411029764215
+quarter,covered_all,40,h60 - baseline,iou:soil,NW,69,0.0030932463477583694
+quarter,covered_all,40,h60 - baseline,iou:soil,NE,72,0.005040349278686142
+quarter,covered_all,40,h60 - baseline,iou:soil,SW,57,-0.0048827160273625944
+quarter,covered_all,40,h60 - baseline,iou:soil,SE,71,-0.007261771245596626
+quarter,covered_all,40,h60 - baseline,iou:water,NW,69,0.0032863014330402032
+quarter,covered_all,40,h60 - baseline,iou:water,NE,72,0.012580123669625198
+quarter,covered_all,40,h60 - baseline,iou:water,SW,57,0.012385521139779811
+quarter,covered_all,40,h60 - baseline,iou:water,SE,71,0.018288107135203336
+quarter,covered_all,40,h60 - baseline,rate:agriculture_to_forest_veg,NW,69,-0.016077359756022317
+quarter,covered_all,40,h60 - baseline,rate:agriculture_to_forest_veg,NE,72,-0.0045325155596448044
+quarter,covered_all,40,h60 - baseline,rate:agriculture_to_forest_veg,SW,57,0.01919174744291527
+quarter,covered_all,40,h60 - baseline,rate:agriculture_to_forest_veg,SE,71,0.011148528253850083
+quarter,covered_all,40,h60 - baseline,rate:forest_veg_to_agriculture,NW,69,-0.011027662062586397
+quarter,covered_all,40,h60 - baseline,rate:forest_veg_to_agriculture,NE,72,0.006855856543471201
+quarter,covered_all,40,h60 - baseline,rate:forest_veg_to_agriculture,SW,57,-0.009479388916179362
+quarter,covered_all,40,h60 - baseline,rate:forest_veg_to_agriculture,SE,71,-0.014939992143245014
+quarter,covered_all,40,h90 - baseline,miou,NW,69,0.018770815322338135
+quarter,covered_all,40,h90 - baseline,miou,NE,72,0.016220542932983483
+quarter,covered_all,40,h90 - baseline,miou,SW,57,0.01246753380544512
+quarter,covered_all,40,h90 - baseline,miou,SE,71,0.028932589698228744
+quarter,covered_all,40,h90 - baseline,iou:agriculture,NW,69,0.033229257934013615
+quarter,covered_all,40,h90 - baseline,iou:agriculture,NE,72,0.037904899241386944
+quarter,covered_all,40,h90 - baseline,iou:agriculture,SW,57,0.009272805347453185
+quarter,covered_all,40,h90 - baseline,iou:agriculture,SE,71,0.06357522120965661
+quarter,covered_all,40,h90 - baseline,iou:forest_veg,NW,69,0.023621956819654445
+quarter,covered_all,40,h90 - baseline,iou:forest_veg,NE,72,0.0162935967785392
+quarter,covered_all,40,h90 - baseline,iou:forest_veg,SW,57,0.005133133414454639
+quarter,covered_all,40,h90 - baseline,iou:forest_veg,SE,71,0.031280764457787526
+quarter,covered_all,40,h90 - baseline,iou:impervious,NW,69,-0.007058022843431015
+quarter,covered_all,40,h90 - baseline,iou:impervious,NE,72,0.0026740192054715266
+quarter,covered_all,40,h90 - baseline,iou:impervious,SW,57,0.018835185035735627
+quarter,covered_all,40,h90 - baseline,iou:impervious,SE,71,0.01563084613030406
+quarter,covered_all,40,h90 - baseline,iou:soil,NW,69,0.02039078240748221
+quarter,covered_all,40,h90 - baseline,iou:soil,NE,72,0.006791367243620719
+quarter,covered_all,40,h90 - baseline,iou:soil,SW,57,0.003077888871416955
+quarter,covered_all,40,h90 - baseline,iou:soil,SE,71,0.010465722973378166
+quarter,covered_all,40,h90 - baseline,iou:water,NW,69,0.023670102293971373
+quarter,covered_all,40,h90 - baseline,iou:water,NE,72,0.017438832195899007
+quarter,covered_all,40,h90 - baseline,iou:water,SW,57,0.026018656358165197
+quarter,covered_all,40,h90 - baseline,iou:water,SE,71,0.023710393720017372
+quarter,covered_all,40,h90 - baseline,rate:agriculture_to_forest_veg,NW,69,-0.02992784085719553
+quarter,covered_all,40,h90 - baseline,rate:agriculture_to_forest_veg,NE,72,-0.016083585211262033
+quarter,covered_all,40,h90 - baseline,rate:agriculture_to_forest_veg,SW,57,0.002944139883425706
+quarter,covered_all,40,h90 - baseline,rate:agriculture_to_forest_veg,SE,71,-0.02569148132943537
+quarter,covered_all,40,h90 - baseline,rate:forest_veg_to_agriculture,NW,69,-0.01704692797761295
+quarter,covered_all,40,h90 - baseline,rate:forest_veg_to_agriculture,NE,72,-0.008298212850900348
+quarter,covered_all,40,h90 - baseline,rate:forest_veg_to_agriculture,SW,57,0.008558056159177459
+quarter,covered_all,40,h90 - baseline,rate:forest_veg_to_agriculture,SE,71,-0.010666845650118382
+quarter,covered_all,40,h60 - h30,miou,NW,69,0.00021947826905732332
+quarter,covered_all,40,h60 - h30,miou,NE,72,0.006438223605173409
+quarter,covered_all,40,h60 - h30,miou,SW,57,0.0025111502312878476
+quarter,covered_all,40,h60 - h30,miou,SE,71,0.020204723257645236
+quarter,covered_all,40,h60 - h30,iou:agriculture,NW,69,0.0072068400558080595
+quarter,covered_all,40,h60 - h30,iou:agriculture,NE,72,0.013280014403649383
+quarter,covered_all,40,h60 - h30,iou:agriculture,SW,57,-0.006994788005657025
+quarter,covered_all,40,h60 - h30,iou:agriculture,SE,71,0.02767717585421812
+quarter,covered_all,40,h60 - h30,iou:forest_veg,NW,69,0.000362638256120871
+quarter,covered_all,40,h60 - h30,iou:forest_veg,NE,72,0.0003923581910622301
+quarter,covered_all,40,h60 - h30,iou:forest_veg,SW,57,-0.0015725152641496622
+quarter,covered_all,40,h60 - h30,iou:forest_veg,SE,71,0.014575521968981056
+quarter,covered_all,40,h60 - h30,iou:impervious,NW,69,-0.0005373746871767019
+quarter,covered_all,40,h60 - h30,iou:impervious,NE,72,0.01302910152268418
+quarter,covered_all,40,h60 - h30,iou:impervious,SW,57,0.018687279374559964
+quarter,covered_all,40,h60 - h30,iou:impervious,SE,71,0.03942019618490966
+quarter,covered_all,40,h60 - h30,iou:soil,NW,69,-0.004693357158045805
+quarter,covered_all,40,h60 - h30,iou:soil,NE,72,0.0035120327663444246
+quarter,covered_all,40,h60 - h30,iou:soil,SW,57,-0.0036275401250117738
+quarter,covered_all,40,h60 - h30,iou:soil,SE,71,-0.010168320950516443
+quarter,covered_all,40,h60 - h30,iou:water,NW,69,-0.0012413551214198132
+quarter,covered_all,40,h60 - h30,iou:water,NE,72,0.0019776111421268756
+quarter,covered_all,40,h60 - h30,iou:water,SW,57,0.006063315176697767
+quarter,covered_all,40,h60 - h30,iou:water,SE,71,0.029519043230633795
+quarter,covered_all,40,h60 - h30,rate:agriculture_to_forest_veg,NW,69,-0.007401985611370529
+quarter,covered_all,40,h60 - h30,rate:agriculture_to_forest_veg,NE,72,0.0032761863153299873
+quarter,covered_all,40,h60 - h30,rate:agriculture_to_forest_veg,SW,57,0.011385329674993144
+quarter,covered_all,40,h60 - h30,rate:agriculture_to_forest_veg,SE,71,-0.010152719789003535
+quarter,covered_all,40,h60 - h30,rate:forest_veg_to_agriculture,NW,69,-0.0002333045211864345
+quarter,covered_all,40,h60 - h30,rate:forest_veg_to_agriculture,NE,72,-0.00019589466992176425
+quarter,covered_all,40,h60 - h30,rate:forest_veg_to_agriculture,SW,57,0.010613187701134758
+quarter,covered_all,40,h60 - h30,rate:forest_veg_to_agriculture,SE,71,-0.0049699712970831264
+quarter,covered_all,40,h90 - h60,miou,NW,69,0.013737114028104805
+quarter,covered_all,40,h90 - h60,miou,NE,72,0.001431649641826863
+quarter,covered_all,40,h90 - h60,miou,SW,57,0.006561427666765612
+quarter,covered_all,40,h90 - h60,miou,SE,71,0.01444742217616878
+quarter,covered_all,40,h90 - h60,iou:agriculture,NW,69,0.01927303775938237
+quarter,covered_all,40,h90 - h60,iou:agriculture,NE,72,0.002705569874367937
+quarter,covered_all,40,h90 - h60,iou:agriculture,SW,57,0.012594761942959028
+quarter,covered_all,40,h90 - h60,iou:agriculture,SE,71,0.04623633730999772
+quarter,covered_all,40,h90 - h60,iou:forest_veg,NW,69,0.010617173475900878
+quarter,covered_all,40,h90 - h60,iou:forest_veg,NE,72,0.010674815113514828
+quarter,covered_all,40,h90 - h60,iou:forest_veg,SW,57,-0.00521399112594158
+quarter,covered_all,40,h90 - h60,iou:forest_veg,SE,71,0.013654256934395457
+quarter,covered_all,40,h90 - h60,iou:impervious,NW,69,0.0011140219845857376
+quarter,covered_all,40,h90 - h60,iou:impervious,NE,72,-0.01283186326995687
+quarter,covered_all,40,h90 - h60,iou:impervious,SW,57,0.0038326273996456407
+quarter,covered_all,40,h90 - h60,iou:impervious,SE,71,-0.010803264167338098
+quarter,covered_all,40,h90 - h60,iou:soil,NW,69,0.017297536059723846
+quarter,covered_all,40,h90 - h60,iou:soil,NE,72,0.0017510179649345764
+quarter,covered_all,40,h90 - h60,iou:soil,SW,57,0.007960604898779554
+quarter,covered_all,40,h90 - h60,iou:soil,SE,71,0.017727494218974797
+quarter,covered_all,40,h90 - h60,iou:water,NW,69,0.020383800860931174
+quarter,covered_all,40,h90 - h60,iou:water,NE,72,0.00485870852627381
+quarter,covered_all,40,h90 - h60,iou:water,SW,57,0.013633135218385382
+quarter,covered_all,40,h90 - h60,iou:water,SE,71,0.005422286584814041
+quarter,covered_all,40,h90 - h60,rate:agriculture_to_forest_veg,NW,69,-0.013850481101173213
+quarter,covered_all,40,h90 - h60,rate:agriculture_to_forest_veg,NE,72,-0.01155106965161723
+quarter,covered_all,40,h90 - h60,rate:agriculture_to_forest_veg,SW,57,-0.016247607559489556
+quarter,covered_all,40,h90 - h60,rate:agriculture_to_forest_veg,SE,71,-0.03684000958328545
+quarter,covered_all,40,h90 - h60,rate:forest_veg_to_agriculture,NW,69,-0.006019265915026551
+quarter,covered_all,40,h90 - h60,rate:forest_veg_to_agriculture,NE,72,-0.015154069394371548
+quarter,covered_all,40,h90 - h60,rate:forest_veg_to_agriculture,SW,57,0.018037445075356814
+quarter,covered_all,40,h90 - h60,rate:forest_veg_to_agriculture,SE,71,0.004273146493126631
+quarter,covered_all,40,baseline,rate:agriculture_to_forest_veg,NW,69,0.25216555177976846
+quarter,covered_all,40,baseline,rate:agriculture_to_forest_veg,NE,72,0.23841563579001857
+quarter,covered_all,40,baseline,rate:agriculture_to_forest_veg,SW,57,0.2999259032684301
+quarter,covered_all,40,baseline,rate:agriculture_to_forest_veg,SE,71,0.19942488187321472
+quarter,covered_all,40,baseline,rate:forest_veg_to_agriculture,NW,69,0.14672206791500209
+quarter,covered_all,40,baseline,rate:forest_veg_to_agriculture,NE,72,0.1579317073122797
+quarter,covered_all,40,baseline,rate:forest_veg_to_agriculture,SW,57,0.08801434095160161
+quarter,covered_all,40,baseline,rate:forest_veg_to_agriculture,SE,71,0.1524875738652106
+quarter,covered_all,40,h30,rate:agriculture_to_forest_veg,NW,69,0.24349017763511663
+quarter,covered_all,40,h30,rate:agriculture_to_forest_veg,NE,72,0.23060693391504378
+quarter,covered_all,40,h30,rate:agriculture_to_forest_veg,SW,57,0.3077323210363523
+quarter,covered_all,40,h30,rate:agriculture_to_forest_veg,SE,71,0.2207261299160685
+quarter,covered_all,40,h30,rate:forest_veg_to_agriculture,NW,69,0.13592771037360218
+quarter,covered_all,40,h30,rate:forest_veg_to_agriculture,NE,72,0.16498345852567273
+quarter,covered_all,40,h30,rate:forest_veg_to_agriculture,SW,57,0.06792176433428751
+quarter,covered_all,40,h30,rate:forest_veg_to_agriculture,SE,71,0.1425175530190488
+quarter,covered_all,40,h60,rate:agriculture_to_forest_veg,NW,69,0.2360881920237461
+quarter,covered_all,40,h60,rate:agriculture_to_forest_veg,NE,72,0.23388312023037383
+quarter,covered_all,40,h60,rate:agriculture_to_forest_veg,SW,57,0.3191176507113453
+quarter,covered_all,40,h60,rate:agriculture_to_forest_veg,SE,71,0.2105734101270649
+quarter,covered_all,40,h60,rate:forest_veg_to_agriculture,NW,69,0.1356944058524157
+quarter,covered_all,40,h60,rate:forest_veg_to_agriculture,NE,72,0.16478756385575088
+quarter,covered_all,40,h60,rate:forest_veg_to_agriculture,SW,57,0.07853495203542224
+quarter,covered_all,40,h60,rate:forest_veg_to_agriculture,SE,71,0.13754758172196563
+quarter,covered_all,40,h90,rate:agriculture_to_forest_veg,NW,69,0.22223771092257297
+quarter,covered_all,40,h90,rate:agriculture_to_forest_veg,NE,72,0.2223320505787565
+quarter,covered_all,40,h90,rate:agriculture_to_forest_veg,SW,57,0.30287004315185584
+quarter,covered_all,40,h90,rate:agriculture_to_forest_veg,SE,71,0.17373340054377945
+quarter,covered_all,40,h90,rate:forest_veg_to_agriculture,NW,69,0.1296751399373892
+quarter,covered_all,40,h90,rate:forest_veg_to_agriculture,NE,72,0.1496334944613794
+quarter,covered_all,40,h90,rate:forest_veg_to_agriculture,SW,57,0.09657239711077907
+quarter,covered_all,40,h90,rate:forest_veg_to_agriculture,SE,71,0.14182072821509226
+quarter,covered_all,80,h30 - baseline,miou,NW,69,0.011624528346726325
+quarter,covered_all,80,h30 - baseline,miou,NE,72,0.002964174989824941
+quarter,covered_all,80,h30 - baseline,miou,SW,57,0.005239972747209482
+quarter,covered_all,80,h30 - baseline,miou,SE,71,0.0030422230323718163
+quarter,covered_all,80,h30 - baseline,iou:agriculture,NW,69,0.027298523569481228
+quarter,covered_all,80,h30 - baseline,iou:agriculture,NE,72,-0.004136528471516865
+quarter,covered_all,80,h30 - baseline,iou:agriculture,SW,57,0.0007090643342624055
+quarter,covered_all,80,h30 - baseline,iou:agriculture,SE,71,0.013149784529095963
+quarter,covered_all,80,h30 - baseline,iou:forest_veg,NW,69,0.0036795935864544424
+quarter,covered_all,80,h30 - baseline,iou:forest_veg,NE,72,0.009964293145252948
+quarter,covered_all,80,h30 - baseline,iou:forest_veg,SW,57,0.010388608808827061
+quarter,covered_all,80,h30 - baseline,iou:forest_veg,SE,71,0.0025435701124675385
+quarter,covered_all,80,h30 - baseline,iou:impervious,NW,69,-0.003429898870208939
+quarter,covered_all,80,h30 - baseline,iou:impervious,NE,72,-0.0014531436954800534
+quarter,covered_all,80,h30 - baseline,iou:impervious,SW,57,-0.004943282309302894
+quarter,covered_all,80,h30 - baseline,iou:impervious,SE,71,0.006977800147292377
+quarter,covered_all,80,h30 - baseline,iou:soil,NW,69,0.009475967306839648
+quarter,covered_all,80,h30 - baseline,iou:soil,NE,72,0.0015244425126910714
+quarter,covered_all,80,h30 - baseline,iou:soil,SW,57,0.004889992357229835
+quarter,covered_all,80,h30 - baseline,iou:soil,SE,71,0.008053280246753398
+quarter,covered_all,80,h30 - baseline,iou:water,NW,69,0.021098456141065258
+quarter,covered_all,80,h30 - baseline,iou:water,NE,72,0.008921811458177591
+quarter,covered_all,80,h30 - baseline,iou:water,SW,57,0.015155480545031007
+quarter,covered_all,80,h30 - baseline,iou:water,SE,71,-0.01551331987375019
+quarter,covered_all,80,h30 - baseline,rate:agriculture_to_forest_veg,NW,69,-0.002934606264491625
+quarter,covered_all,80,h30 - baseline,rate:agriculture_to_forest_veg,NE,72,0.022518065978010024
+quarter,covered_all,80,h30 - baseline,rate:agriculture_to_forest_veg,SW,57,0.011846072275503505
+quarter,covered_all,80,h30 - baseline,rate:agriculture_to_forest_veg,SE,71,-0.00612498294710103
+quarter,covered_all,80,h30 - baseline,rate:forest_veg_to_agriculture,NW,69,0.004234516667129772
+quarter,covered_all,80,h30 - baseline,rate:forest_veg_to_agriculture,NE,72,-0.011964183039734812
+quarter,covered_all,80,h30 - baseline,rate:forest_veg_to_agriculture,SW,57,-0.010085613948046955
+quarter,covered_all,80,h30 - baseline,rate:forest_veg_to_agriculture,SE,71,0.007780457025822867
+quarter,covered_all,80,h60 - baseline,miou,NW,69,0.018655678057296902
+quarter,covered_all,80,h60 - baseline,miou,NE,72,0.006538768729161538
+quarter,covered_all,80,h60 - baseline,miou,SW,57,0.01361142795225758
+quarter,covered_all,80,h60 - baseline,miou,SE,71,0.006232352364040078
+quarter,covered_all,80,h60 - baseline,iou:agriculture,NW,69,0.03754283528751567
+quarter,covered_all,80,h60 - baseline,iou:agriculture,NE,72,-0.0032083204577243087
+quarter,covered_all,80,h60 - baseline,iou:agriculture,SW,57,0.024979684630422157
+quarter,covered_all,80,h60 - baseline,iou:agriculture,SE,71,0.012918924136667778
+quarter,covered_all,80,h60 - baseline,iou:forest_veg,NW,69,0.009905400099363457
+quarter,covered_all,80,h60 - baseline,iou:forest_veg,NE,72,0.01206617659287119
+quarter,covered_all,80,h60 - baseline,iou:forest_veg,SW,57,0.005666953000908357
+quarter,covered_all,80,h60 - baseline,iou:forest_veg,SE,71,0.006639496677670188
+quarter,covered_all,80,h60 - baseline,iou:impervious,NW,69,0.01305029661268336
+quarter,covered_all,80,h60 - baseline,iou:impervious,NE,72,0.00926986426481894
+quarter,covered_all,80,h60 - baseline,iou:impervious,SW,57,0.0024021953723823183
+quarter,covered_all,80,h60 - baseline,iou:impervious,SE,71,0.002486840434730673
+quarter,covered_all,80,h60 - baseline,iou:soil,NW,69,0.005268323611693744
+quarter,covered_all,80,h60 - baseline,iou:soil,NE,72,0.003106325367624908
+quarter,covered_all,80,h60 - baseline,iou:soil,SW,57,0.009945863446151178
+quarter,covered_all,80,h60 - baseline,iou:soil,SE,71,0.0063649195663317785
+quarter,covered_all,80,h60 - baseline,iou:water,NW,69,0.027511534675228308
+quarter,covered_all,80,h60 - baseline,iou:water,NE,72,0.011459797878216984
+quarter,covered_all,80,h60 - baseline,iou:water,SW,57,0.025062443311423897
+quarter,covered_all,80,h60 - baseline,iou:water,SE,71,0.0027515810047999754
+quarter,covered_all,80,h60 - baseline,rate:agriculture_to_forest_veg,NW,69,-0.03320981078110027
+quarter,covered_all,80,h60 - baseline,rate:agriculture_to_forest_veg,NE,72,0.04386329443180316
+quarter,covered_all,80,h60 - baseline,rate:agriculture_to_forest_veg,SW,57,-0.008999083350558199
+quarter,covered_all,80,h60 - baseline,rate:agriculture_to_forest_veg,SE,71,0.005030814680114244
+quarter,covered_all,80,h60 - baseline,rate:forest_veg_to_agriculture,NW,69,-0.0014119572667765764
+quarter,covered_all,80,h60 - baseline,rate:forest_veg_to_agriculture,NE,72,-0.02066051427035807
+quarter,covered_all,80,h60 - baseline,rate:forest_veg_to_agriculture,SW,57,0.01855428100656664
+quarter,covered_all,80,h60 - baseline,rate:forest_veg_to_agriculture,SE,71,-0.0002531128086620005
+quarter,covered_all,80,h90 - baseline,miou,NW,69,0.02664465637147492
+quarter,covered_all,80,h90 - baseline,miou,NE,72,0.025989181348382052
+quarter,covered_all,80,h90 - baseline,miou,SW,57,0.02494193182652551
+quarter,covered_all,80,h90 - baseline,miou,SE,71,0.023251487270382214
+quarter,covered_all,80,h90 - baseline,iou:agriculture,NW,69,0.0458119991418586
+quarter,covered_all,80,h90 - baseline,iou:agriculture,NE,72,0.06010282381545037
+quarter,covered_all,80,h90 - baseline,iou:agriculture,SW,57,0.04819417939544942
+quarter,covered_all,80,h90 - baseline,iou:agriculture,SE,71,0.04346897952237436
+quarter,covered_all,80,h90 - baseline,iou:forest_veg,NW,69,0.019741096655968522
+quarter,covered_all,80,h90 - baseline,iou:forest_veg,NE,72,0.021860275108432164
+quarter,covered_all,80,h90 - baseline,iou:forest_veg,SW,57,0.021396556911790366
+quarter,covered_all,80,h90 - baseline,iou:forest_veg,SE,71,0.02656460558684942
+quarter,covered_all,80,h90 - baseline,iou:impervious,NW,69,0.01847167710827905
+quarter,covered_all,80,h90 - baseline,iou:impervious,NE,72,0.020246617273524104
+quarter,covered_all,80,h90 - baseline,iou:impervious,SW,57,0.004836165152073003
+quarter,covered_all,80,h90 - baseline,iou:impervious,SE,71,0.013249861336330621
+quarter,covered_all,80,h90 - baseline,iou:soil,NW,69,0.018880125247452598
+quarter,covered_all,80,h90 - baseline,iou:soil,NE,72,0.009099066252505434
+quarter,covered_all,80,h90 - baseline,iou:soil,SW,57,0.009498799405074603
+quarter,covered_all,80,h90 - baseline,iou:soil,SE,71,0.01606065146031146
+quarter,covered_all,80,h90 - baseline,iou:water,NW,69,0.03031838370381585
+quarter,covered_all,80,h90 - baseline,iou:water,NE,72,0.01863712429199814
+quarter,covered_all,80,h90 - baseline,iou:water,SW,57,0.04078395826824021
+quarter,covered_all,80,h90 - baseline,iou:water,SE,71,0.016913338446045225
+quarter,covered_all,80,h90 - baseline,rate:agriculture_to_forest_veg,NW,69,-0.020757203997948167
+quarter,covered_all,80,h90 - baseline,rate:agriculture_to_forest_veg,NE,72,0.00472521320186548
+quarter,covered_all,80,h90 - baseline,rate:agriculture_to_forest_veg,SW,57,-0.024354226314021742
+quarter,covered_all,80,h90 - baseline,rate:agriculture_to_forest_veg,SE,71,-0.01253344935582063
+quarter,covered_all,80,h90 - baseline,rate:forest_veg_to_agriculture,NW,69,-0.006242488830781559
+quarter,covered_all,80,h90 - baseline,rate:forest_veg_to_agriculture,NE,72,-0.021029854791154514
+quarter,covered_all,80,h90 - baseline,rate:forest_veg_to_agriculture,SW,57,-0.013280391214506006
+quarter,covered_all,80,h90 - baseline,rate:forest_veg_to_agriculture,SE,71,0.001449522446481253
+quarter,covered_all,80,h60 - h30,miou,NW,69,0.007031149710570578
+quarter,covered_all,80,h60 - h30,miou,NE,72,0.0035745937393365976
+quarter,covered_all,80,h60 - h30,miou,SW,57,0.008371455205048103
+quarter,covered_all,80,h60 - h30,miou,SE,71,0.00319012933166826
+quarter,covered_all,80,h60 - h30,iou:agriculture,NW,69,0.010244311718034426
+quarter,covered_all,80,h60 - h30,iou:agriculture,NE,72,0.0009282080137925557
+quarter,covered_all,80,h60 - h30,iou:agriculture,SW,57,0.02427062029615977
+quarter,covered_all,80,h60 - h30,iou:agriculture,SE,71,-0.00023086039242818372
+quarter,covered_all,80,h60 - h30,iou:forest_veg,NW,69,0.0062258065129090125
+quarter,covered_all,80,h60 - h30,iou:forest_veg,NE,72,0.002101883447618243
+quarter,covered_all,80,h60 - h30,iou:forest_veg,SW,57,-0.004721655807918708
+quarter,covered_all,80,h60 - h30,iou:forest_veg,SE,71,0.0040959265652026474
+quarter,covered_all,80,h60 - h30,iou:impervious,NW,69,0.01648019548289229
+quarter,covered_all,80,h60 - h30,iou:impervious,NE,72,0.010723007960298993
+quarter,covered_all,80,h60 - h30,iou:impervious,SW,57,0.007345477681685211
+quarter,covered_all,80,h60 - h30,iou:impervious,SE,71,-0.004490959712561702
+quarter,covered_all,80,h60 - h30,iou:soil,NW,69,-0.004207643695145898
+quarter,covered_all,80,h60 - h30,iou:soil,NE,72,0.001581882854933834
+quarter,covered_all,80,h60 - h30,iou:soil,SW,57,0.0050558710889213425
+quarter,covered_all,80,h60 - h30,iou:soil,SE,71,-0.0016883606804216208
+quarter,covered_all,80,h60 - h30,iou:water,NW,69,0.006413078534163047
+quarter,covered_all,80,h60 - h30,iou:water,NE,72,0.0025379864200393864
+quarter,covered_all,80,h60 - h30,iou:water,SW,57,0.009906962766392892
+quarter,covered_all,80,h60 - h30,iou:water,SE,71,0.018264900878550157
+quarter,covered_all,80,h60 - h30,rate:agriculture_to_forest_veg,NW,69,-0.03027520451660866
+quarter,covered_all,80,h60 - h30,rate:agriculture_to_forest_veg,NE,72,0.02134522845379312
+quarter,covered_all,80,h60 - h30,rate:agriculture_to_forest_veg,SW,57,-0.020845155626061703
+quarter,covered_all,80,h60 - h30,rate:agriculture_to_forest_veg,SE,71,0.011155797627215278
+quarter,covered_all,80,h60 - h30,rate:forest_veg_to_agriculture,NW,69,-0.005646473933906345
+quarter,covered_all,80,h60 - h30,rate:forest_veg_to_agriculture,NE,72,-0.008696331230623265
+quarter,covered_all,80,h60 - h30,rate:forest_veg_to_agriculture,SW,57,0.0286398949546136
+quarter,covered_all,80,h60 - h30,rate:forest_veg_to_agriculture,SE,71,-0.008033569834484866
+quarter,covered_all,80,h90 - h60,miou,NW,69,0.007988978314178026
+quarter,covered_all,80,h90 - h60,miou,NE,72,0.019450412619220498
+quarter,covered_all,80,h90 - h60,miou,SW,57,0.011330503874267931
+quarter,covered_all,80,h90 - h60,miou,SE,71,0.017019134906342135
+quarter,covered_all,80,h90 - h60,iou:agriculture,NW,69,0.008269163854342943
+quarter,covered_all,80,h90 - h60,iou:agriculture,NE,72,0.06331114427317469
+quarter,covered_all,80,h90 - h60,iou:agriculture,SW,57,0.02321449476502725
+quarter,covered_all,80,h90 - h60,iou:agriculture,SE,71,0.030550055385706574
+quarter,covered_all,80,h90 - h60,iou:forest_veg,NW,69,0.00983569655660507
+quarter,covered_all,80,h90 - h60,iou:forest_veg,NE,72,0.009794098515560982
+quarter,covered_all,80,h90 - h60,iou:forest_veg,SW,57,0.01572960391088202
+quarter,covered_all,80,h90 - h60,iou:forest_veg,SE,71,0.019925108909179243
+quarter,covered_all,80,h90 - h60,iou:impervious,NW,69,0.005421380495595695
+quarter,covered_all,80,h90 - h60,iou:impervious,NE,72,0.01097675300870516
+quarter,covered_all,80,h90 - h60,iou:impervious,SW,57,0.0024339697796906855
+quarter,covered_all,80,h90 - h60,iou:impervious,SE,71,0.010763020901599949
+quarter,covered_all,80,h90 - h60,iou:soil,NW,69,0.013611801635758859
+quarter,covered_all,80,h90 - h60,iou:soil,NE,72,0.00599274088488053
+quarter,covered_all,80,h90 - h60,iou:soil,SW,57,-0.00044706404107657053
+quarter,covered_all,80,h90 - h60,iou:soil,SE,71,0.009695731893979685
+quarter,covered_all,80,h90 - h60,iou:water,NW,69,0.002806849028587536
+quarter,covered_all,80,h90 - h60,iou:water,NE,72,0.0071773264137811555
+quarter,covered_all,80,h90 - h60,iou:water,SW,57,0.015721514956816313
+quarter,covered_all,80,h90 - h60,iou:water,SE,71,0.014161757441245261
+quarter,covered_all,80,h90 - h60,rate:agriculture_to_forest_veg,NW,69,0.012452606783152118
+quarter,covered_all,80,h90 - h60,rate:agriculture_to_forest_veg,NE,72,-0.039138081229937664
+quarter,covered_all,80,h90 - h60,rate:agriculture_to_forest_veg,SW,57,-0.01535514296346354
+quarter,covered_all,80,h90 - h60,rate:agriculture_to_forest_veg,SE,71,-0.017564264035934876
+quarter,covered_all,80,h90 - h60,rate:forest_veg_to_agriculture,NW,69,-0.004830531564004985
+quarter,covered_all,80,h90 - h60,rate:forest_veg_to_agriculture,NE,72,-0.0003693405207964354
+quarter,covered_all,80,h90 - h60,rate:forest_veg_to_agriculture,SW,57,-0.031834672221072655
+quarter,covered_all,80,h90 - h60,rate:forest_veg_to_agriculture,SE,71,0.0017026352551432534
+quarter,covered_all,80,baseline,rate:agriculture_to_forest_veg,NW,69,0.27076041420670904
+quarter,covered_all,80,baseline,rate:agriculture_to_forest_veg,NE,72,0.22046861125449657
+quarter,covered_all,80,baseline,rate:agriculture_to_forest_veg,SW,57,0.3389185169874161
+quarter,covered_all,80,baseline,rate:agriculture_to_forest_veg,SE,71,0.1879423902316914
+quarter,covered_all,80,baseline,rate:forest_veg_to_agriculture,NW,69,0.14670496403137834
+quarter,covered_all,80,baseline,rate:forest_veg_to_agriculture,NE,72,0.16984104298707317
+quarter,covered_all,80,baseline,rate:forest_veg_to_agriculture,SW,57,0.10279557612305038
+quarter,covered_all,80,baseline,rate:forest_veg_to_agriculture,SE,71,0.14419434759009783
+quarter,covered_all,80,h30,rate:agriculture_to_forest_veg,NW,69,0.2678258079422174
+quarter,covered_all,80,h30,rate:agriculture_to_forest_veg,NE,72,0.24298667723250653
+quarter,covered_all,80,h30,rate:agriculture_to_forest_veg,SW,57,0.35076458926291976
+quarter,covered_all,80,h30,rate:agriculture_to_forest_veg,SE,71,0.18181740728459025
+quarter,covered_all,80,h30,rate:forest_veg_to_agriculture,NW,69,0.15093948069850804
+quarter,covered_all,80,h30,rate:forest_veg_to_agriculture,NE,72,0.15787685994733838
+quarter,covered_all,80,h30,rate:forest_veg_to_agriculture,SW,57,0.09270996217500342
+quarter,covered_all,80,h30,rate:forest_veg_to_agriculture,SE,71,0.15197480461592067
+quarter,covered_all,80,h60,rate:agriculture_to_forest_veg,NW,69,0.23755060342560866
+quarter,covered_all,80,h60,rate:agriculture_to_forest_veg,NE,72,0.2643319056862997
+quarter,covered_all,80,h60,rate:agriculture_to_forest_veg,SW,57,0.3299194336368579
+quarter,covered_all,80,h60,rate:agriculture_to_forest_veg,SE,71,0.19297320491180558
+quarter,covered_all,80,h60,rate:forest_veg_to_agriculture,NW,69,0.14529300676460177
+quarter,covered_all,80,h60,rate:forest_veg_to_agriculture,NE,72,0.1491805287167151
+quarter,covered_all,80,h60,rate:forest_veg_to_agriculture,SW,57,0.12134985712961695
+quarter,covered_all,80,h60,rate:forest_veg_to_agriculture,SE,71,0.14394123478143586
+quarter,covered_all,80,h90,rate:agriculture_to_forest_veg,NW,69,0.2500032102087608
+quarter,covered_all,80,h90,rate:agriculture_to_forest_veg,NE,72,0.22519382445636196
+quarter,covered_all,80,h90,rate:agriculture_to_forest_veg,SW,57,0.3145642906733944
+quarter,covered_all,80,h90,rate:agriculture_to_forest_veg,SE,71,0.1754089408758707
+quarter,covered_all,80,h90,rate:forest_veg_to_agriculture,NW,69,0.14046247520059676
+quarter,covered_all,80,h90,rate:forest_veg_to_agriculture,NE,72,0.1488111881959187
+quarter,covered_all,80,h90,rate:forest_veg_to_agriculture,SW,57,0.0895151849085444
+quarter,covered_all,80,h90,rate:forest_veg_to_agriculture,SE,71,0.1456438700365791
+quarter,covered_all,120,h30 - baseline,miou,NW,69,0.010513962377527745
+quarter,covered_all,120,h30 - baseline,miou,NE,72,0.004426562676347247
+quarter,covered_all,120,h30 - baseline,miou,SW,57,0.005393981964076106
+quarter,covered_all,120,h30 - baseline,miou,SE,71,0.0070095337476863044
+quarter,covered_all,120,h30 - baseline,iou:agriculture,NW,69,0.024719463464824124
+quarter,covered_all,120,h30 - baseline,iou:agriculture,NE,72,0.008858308361300306
+quarter,covered_all,120,h30 - baseline,iou:agriculture,SW,57,0.0074092562448201645
+quarter,covered_all,120,h30 - baseline,iou:agriculture,SE,71,0.016022468577319895
+quarter,covered_all,120,h30 - baseline,iou:forest_veg,NW,69,0.00223749369605297
+quarter,covered_all,120,h30 - baseline,iou:forest_veg,NE,72,0.003752968262071598
+quarter,covered_all,120,h30 - baseline,iou:forest_veg,SW,57,0.013567808165105045
+quarter,covered_all,120,h30 - baseline,iou:forest_veg,SE,71,0.0083402881379293
+quarter,covered_all,120,h30 - baseline,iou:impervious,NW,69,0.006663400234281554
+quarter,covered_all,120,h30 - baseline,iou:impervious,NE,72,-0.009477685222211821
+quarter,covered_all,120,h30 - baseline,iou:impervious,SW,57,-0.003035299962249021
+quarter,covered_all,120,h30 - baseline,iou:impervious,SE,71,0.003705039166702173
+quarter,covered_all,120,h30 - baseline,iou:soil,NW,69,0.002636450705381206
+quarter,covered_all,120,h30 - baseline,iou:soil,NE,72,0.013559367039805906
+quarter,covered_all,120,h30 - baseline,iou:soil,SW,57,-0.004623321861256283
+quarter,covered_all,120,h30 - baseline,iou:soil,SE,71,0.01158422698010516
+quarter,covered_all,120,h30 - baseline,iou:water,NW,69,0.016313003787098893
+quarter,covered_all,120,h30 - baseline,iou:water,NE,72,0.005439854940770244
+quarter,covered_all,120,h30 - baseline,iou:water,SW,57,0.013651467233960613
+quarter,covered_all,120,h30 - baseline,iou:water,SE,71,-0.004604354123624995
+quarter,covered_all,120,h30 - baseline,rate:agriculture_to_forest_veg,NW,69,-0.022945380593015163
+quarter,covered_all,120,h30 - baseline,rate:agriculture_to_forest_veg,NE,72,0.008368190817618353
+quarter,covered_all,120,h30 - baseline,rate:agriculture_to_forest_veg,SW,57,-0.00949970207163521
+quarter,covered_all,120,h30 - baseline,rate:agriculture_to_forest_veg,SE,71,-0.003754678016286577
+quarter,covered_all,120,h30 - baseline,rate:forest_veg_to_agriculture,NW,69,0.0056889160433256725
+quarter,covered_all,120,h30 - baseline,rate:forest_veg_to_agriculture,NE,72,-0.009841448549228964
+quarter,covered_all,120,h30 - baseline,rate:forest_veg_to_agriculture,SW,57,-0.027264512517599735
+quarter,covered_all,120,h30 - baseline,rate:forest_veg_to_agriculture,SE,71,-0.008636151825787017
+quarter,covered_all,120,h60 - baseline,miou,NW,69,0.02133421664645309
+quarter,covered_all,120,h60 - baseline,miou,NE,72,0.01973578912647365
+quarter,covered_all,120,h60 - baseline,miou,SW,57,0.01997091880659614
+quarter,covered_all,120,h60 - baseline,miou,SE,71,0.003328879396144254
+quarter,covered_all,120,h60 - baseline,iou:agriculture,NW,69,0.022053945827424908
+quarter,covered_all,120,h60 - baseline,iou:agriculture,NE,72,0.04527937466573343
+quarter,covered_all,120,h60 - baseline,iou:agriculture,SW,57,0.05431975618561147
+quarter,covered_all,120,h60 - baseline,iou:agriculture,SE,71,-0.002445488936408316
+quarter,covered_all,120,h60 - baseline,iou:forest_veg,NW,69,0.01016073503200891
+quarter,covered_all,120,h60 - baseline,iou:forest_veg,NE,72,0.015564015242008492
+quarter,covered_all,120,h60 - baseline,iou:forest_veg,SW,57,0.013371377681992067
+quarter,covered_all,120,h60 - baseline,iou:forest_veg,SE,71,0.01505376299212005
+quarter,covered_all,120,h60 - baseline,iou:impervious,NW,69,0.00988716430558666
+quarter,covered_all,120,h60 - baseline,iou:impervious,NE,72,0.004964494957117633
+quarter,covered_all,120,h60 - baseline,iou:impervious,SW,57,-0.0010680914780851435
+quarter,covered_all,120,h60 - baseline,iou:impervious,SE,71,-0.009109830545406022
+quarter,covered_all,120,h60 - baseline,iou:soil,NW,69,0.011093134503383669
+quarter,covered_all,120,h60 - baseline,iou:soil,NE,72,0.01584976729686334
+quarter,covered_all,120,h60 - baseline,iou:soil,SW,57,0.010463550091795245
+quarter,covered_all,120,h60 - baseline,iou:soil,SE,71,0.008964662187466266
+quarter,covered_all,120,h60 - baseline,iou:water,NW,69,0.053476103563861344
+quarter,covered_all,120,h60 - baseline,iou:water,NE,72,0.017021293470645363
+quarter,covered_all,120,h60 - baseline,iou:water,SW,57,0.02276800155166702
+quarter,covered_all,120,h60 - baseline,iou:water,SE,71,0.00418129128294931
+quarter,covered_all,120,h60 - baseline,rate:agriculture_to_forest_veg,NW,69,-0.029008034375849243
+quarter,covered_all,120,h60 - baseline,rate:agriculture_to_forest_veg,NE,72,-0.010053475541737444
+quarter,covered_all,120,h60 - baseline,rate:agriculture_to_forest_veg,SW,57,-0.047033791004794726
+quarter,covered_all,120,h60 - baseline,rate:agriculture_to_forest_veg,SE,71,-0.004306377447551913
+quarter,covered_all,120,h60 - baseline,rate:forest_veg_to_agriculture,NW,69,0.00840168699534608
+quarter,covered_all,120,h60 - baseline,rate:forest_veg_to_agriculture,NE,72,-0.015361208973145656
+quarter,covered_all,120,h60 - baseline,rate:forest_veg_to_agriculture,SW,57,0.011268140733212325
+quarter,covered_all,120,h60 - baseline,rate:forest_veg_to_agriculture,SE,71,-0.015933098907741906
+quarter,covered_all,120,h90 - baseline,miou,NW,69,0.01357310926647781
+quarter,covered_all,120,h90 - baseline,miou,NE,72,0.02981404546431585
+quarter,covered_all,120,h90 - baseline,miou,SW,57,0.020562960011741765
+quarter,covered_all,120,h90 - baseline,miou,SE,71,0.024767769867098045
+quarter,covered_all,120,h90 - baseline,iou:agriculture,NW,69,0.003877567338092745
+quarter,covered_all,120,h90 - baseline,iou:agriculture,NE,72,0.06751525504047119
+quarter,covered_all,120,h90 - baseline,iou:agriculture,SW,57,0.04854964319133692
+quarter,covered_all,120,h90 - baseline,iou:agriculture,SE,71,0.033214835540149985
+quarter,covered_all,120,h90 - baseline,iou:forest_veg,NW,69,0.00985480446389405
+quarter,covered_all,120,h90 - baseline,iou:forest_veg,NE,72,0.02646894643432883
+quarter,covered_all,120,h90 - baseline,iou:forest_veg,SW,57,0.011081036557872518
+quarter,covered_all,120,h90 - baseline,iou:forest_veg,SE,71,0.030372298061102497
+quarter,covered_all,120,h90 - baseline,iou:impervious,NW,69,0.01664246010837128
+quarter,covered_all,120,h90 - baseline,iou:impervious,NE,72,0.006388112828430141
+quarter,covered_all,120,h90 - baseline,iou:impervious,SW,57,-0.0009808223168226882
+quarter,covered_all,120,h90 - baseline,iou:impervious,SE,71,0.017798878285485906
+quarter,covered_all,120,h90 - baseline,iou:soil,NW,69,0.00845780120094774
+quarter,covered_all,120,h90 - baseline,iou:soil,NE,72,0.021777600913215157
+quarter,covered_all,120,h90 - baseline,iou:soil,SW,57,0.012085598767129972
+quarter,covered_all,120,h90 - baseline,iou:soil,SE,71,0.01579035940044043
+quarter,covered_all,120,h90 - baseline,iou:water,NW,69,0.029032913221083242
+quarter,covered_all,120,h90 - baseline,iou:water,NE,72,0.026920312105133976
+quarter,covered_all,120,h90 - baseline,iou:water,SW,57,0.03207934385919208
+quarter,covered_all,120,h90 - baseline,iou:water,SE,71,0.0266624780483114
+quarter,covered_all,120,h90 - baseline,rate:agriculture_to_forest_veg,NW,69,-0.019819854032563533
+quarter,covered_all,120,h90 - baseline,rate:agriculture_to_forest_veg,NE,72,-0.013420050507781165
+quarter,covered_all,120,h90 - baseline,rate:agriculture_to_forest_veg,SW,57,-0.029513186578881894
+quarter,covered_all,120,h90 - baseline,rate:agriculture_to_forest_veg,SE,71,-0.01658347907352872
+quarter,covered_all,120,h90 - baseline,rate:forest_veg_to_agriculture,NW,69,-0.007328166401081667
+quarter,covered_all,120,h90 - baseline,rate:forest_veg_to_agriculture,NE,72,-0.025262153808600783
+quarter,covered_all,120,h90 - baseline,rate:forest_veg_to_agriculture,SW,57,-0.00455892887861112
+quarter,covered_all,120,h90 - baseline,rate:forest_veg_to_agriculture,SE,71,-0.011894875645447469
+quarter,covered_all,120,h60 - h30,miou,NW,69,0.010820254268925349
+quarter,covered_all,120,h60 - h30,miou,NE,72,0.015309226450126402
+quarter,covered_all,120,h60 - h30,miou,SW,57,0.014576936842520035
+quarter,covered_all,120,h60 - h30,miou,SE,71,-0.003680654351542053
+quarter,covered_all,120,h60 - h30,iou:agriculture,NW,69,-0.0026655176373992146
+quarter,covered_all,120,h60 - h30,iou:agriculture,NE,72,0.03642106630443312
+quarter,covered_all,120,h60 - h30,iou:agriculture,SW,57,0.04691049994079136
+quarter,covered_all,120,h60 - h30,iou:agriculture,SE,71,-0.018467957513728206
+quarter,covered_all,120,h60 - h30,iou:forest_veg,NW,69,0.007923241335955934
+quarter,covered_all,120,h60 - h30,iou:forest_veg,NE,72,0.01181104697993689
+quarter,covered_all,120,h60 - h30,iou:forest_veg,SW,57,-0.00019643048311297523
+quarter,covered_all,120,h60 - h30,iou:forest_veg,SE,71,0.006713474854190749
+quarter,covered_all,120,h60 - h30,iou:impervious,NW,69,0.003223764071305101
+quarter,covered_all,120,h60 - h30,iou:impervious,NE,72,0.014442180179329451
+quarter,covered_all,120,h60 - h30,iou:impervious,SW,57,0.0019672084841638755
+quarter,covered_all,120,h60 - h30,iou:impervious,SE,71,-0.012814869712108193
+quarter,covered_all,120,h60 - h30,iou:soil,NW,69,0.008456683798002462
+quarter,covered_all,120,h60 - h30,iou:soil,NE,72,0.002290400257057435
+quarter,covered_all,120,h60 - h30,iou:soil,SW,57,0.015086871953051533
+quarter,covered_all,120,h60 - h30,iou:soil,SE,71,-0.0026195647926388933
+quarter,covered_all,120,h60 - h30,iou:water,NW,69,0.03716309977676244
+quarter,covered_all,120,h60 - h30,iou:water,NE,72,0.01158143852987512
+quarter,covered_all,120,h60 - h30,iou:water,SW,57,0.00911653431770641
+quarter,covered_all,120,h60 - h30,iou:water,SE,71,0.008785645406574297
+quarter,covered_all,120,h60 - h30,rate:agriculture_to_forest_veg,NW,69,-0.006062653782834078
+quarter,covered_all,120,h60 - h30,rate:agriculture_to_forest_veg,NE,72,-0.018421666359355795
+quarter,covered_all,120,h60 - h30,rate:agriculture_to_forest_veg,SW,57,-0.037534088933159515
+quarter,covered_all,120,h60 - h30,rate:agriculture_to_forest_veg,SE,71,-0.0005516994312653358
+quarter,covered_all,120,h60 - h30,rate:forest_veg_to_agriculture,NW,69,0.002712770952020405
+quarter,covered_all,120,h60 - h30,rate:forest_veg_to_agriculture,NE,72,-0.005519760423916695
+quarter,covered_all,120,h60 - h30,rate:forest_veg_to_agriculture,SW,57,0.03853265325081205
+quarter,covered_all,120,h60 - h30,rate:forest_veg_to_agriculture,SE,71,-0.007296947081954886
+quarter,covered_all,120,h90 - h60,miou,NW,69,-0.00776110737997528
+quarter,covered_all,120,h90 - h60,miou,NE,72,0.010078256337842205
+quarter,covered_all,120,h90 - h60,miou,SW,57,0.0005920412051456242
+quarter,covered_all,120,h90 - h60,miou,SE,71,0.021438890470953792
+quarter,covered_all,120,h90 - h60,iou:agriculture,NW,69,-0.01817637848933216
+quarter,covered_all,120,h90 - h60,iou:agriculture,NE,72,0.022235880374737754
+quarter,covered_all,120,h90 - h60,iou:agriculture,SW,57,-0.005770112994274564
+quarter,covered_all,120,h90 - h60,iou:agriculture,SE,71,0.035660324476558314
+quarter,covered_all,120,h90 - h60,iou:forest_veg,NW,69,-0.00030593056811485805
+quarter,covered_all,120,h90 - h60,iou:forest_veg,NE,72,0.010904931192320333
+quarter,covered_all,120,h90 - h60,iou:forest_veg,SW,57,-0.002290341124119544
+quarter,covered_all,120,h90 - h60,iou:forest_veg,SE,71,0.015318535068982451
+quarter,covered_all,120,h90 - h60,iou:impervious,NW,69,0.0067552958027846215
+quarter,covered_all,120,h90 - h60,iou:impervious,NE,72,0.0014236178713125072
+quarter,covered_all,120,h90 - h60,iou:impervious,SW,57,8.726916126245544e-05
+quarter,covered_all,120,h90 - h60,iou:impervious,SE,71,0.026908708830891935
+quarter,covered_all,120,h90 - h60,iou:soil,NW,69,-0.0026353333024359267
+quarter,covered_all,120,h90 - h60,iou:soil,NE,72,0.005927833616351796
+quarter,covered_all,120,h90 - h60,iou:soil,SW,57,0.0016220486753347272
+quarter,covered_all,120,h90 - h60,iou:soil,SE,71,0.006825697212974165
+quarter,covered_all,120,h90 - h60,iou:water,NW,69,-0.024443190342778087
+quarter,covered_all,120,h90 - h60,iou:water,NE,72,0.009899018634488612
+quarter,covered_all,120,h90 - h60,iou:water,SW,57,0.00931134230752504
+quarter,covered_all,120,h90 - h60,iou:water,SE,71,0.02248118676536211
+quarter,covered_all,120,h90 - h60,rate:agriculture_to_forest_veg,NW,69,0.009188180343285713
+quarter,covered_all,120,h90 - h60,rate:agriculture_to_forest_veg,NE,72,-0.003366574966043721
+quarter,covered_all,120,h90 - h60,rate:agriculture_to_forest_veg,SW,57,0.017520604425912842
+quarter,covered_all,120,h90 - h60,rate:agriculture_to_forest_veg,SE,71,-0.012277101625976799
+quarter,covered_all,120,h90 - h60,rate:forest_veg_to_agriculture,NW,69,-0.01572985339642774
+quarter,covered_all,120,h90 - h60,rate:forest_veg_to_agriculture,NE,72,-0.009900944835455127
+quarter,covered_all,120,h90 - h60,rate:forest_veg_to_agriculture,SW,57,-0.015827069611823445
+quarter,covered_all,120,h90 - h60,rate:forest_veg_to_agriculture,SE,71,0.004038223262294433
+quarter,covered_all,120,baseline,rate:agriculture_to_forest_veg,NW,69,0.29669243154734937
+quarter,covered_all,120,baseline,rate:agriculture_to_forest_veg,NE,72,0.2637579612248194
+quarter,covered_all,120,baseline,rate:agriculture_to_forest_veg,SW,57,0.3575599971749331
+quarter,covered_all,120,baseline,rate:agriculture_to_forest_veg,SE,71,0.22131178672324317
+quarter,covered_all,120,baseline,rate:forest_veg_to_agriculture,NW,69,0.14425304169733788
+quarter,covered_all,120,baseline,rate:forest_veg_to_agriculture,NE,72,0.17505863579966036
+quarter,covered_all,120,baseline,rate:forest_veg_to_agriculture,SW,57,0.08985725613504009
+quarter,covered_all,120,baseline,rate:forest_veg_to_agriculture,SE,71,0.1334571989960685
+quarter,covered_all,120,h30,rate:agriculture_to_forest_veg,NW,69,0.2737470509543344
+quarter,covered_all,120,h30,rate:agriculture_to_forest_veg,NE,72,0.2721261520424379
+quarter,covered_all,120,h30,rate:agriculture_to_forest_veg,SW,57,0.34806029510329783
+quarter,covered_all,120,h30,rate:agriculture_to_forest_veg,SE,71,0.2175571087069566
+quarter,covered_all,120,h30,rate:forest_veg_to_agriculture,NW,69,0.14994195774066352
+quarter,covered_all,120,h30,rate:forest_veg_to_agriculture,NE,72,0.16521718725043139
+quarter,covered_all,120,h30,rate:forest_veg_to_agriculture,SW,57,0.06259274361744038
+quarter,covered_all,120,h30,rate:forest_veg_to_agriculture,SE,71,0.12482104717028152
+quarter,covered_all,120,h60,rate:agriculture_to_forest_veg,NW,69,0.2676843971715002
+quarter,covered_all,120,h60,rate:agriculture_to_forest_veg,NE,72,0.2537044856830819
+quarter,covered_all,120,h60,rate:agriculture_to_forest_veg,SW,57,0.31052620617013826
+quarter,covered_all,120,h60,rate:agriculture_to_forest_veg,SE,71,0.2170054092756913
+quarter,covered_all,120,h60,rate:forest_veg_to_agriculture,NW,69,0.152654728692684
+quarter,covered_all,120,h60,rate:forest_veg_to_agriculture,NE,72,0.15969742682651475
+quarter,covered_all,120,h60,rate:forest_veg_to_agriculture,SW,57,0.1011253968682524
+quarter,covered_all,120,h60,rate:forest_veg_to_agriculture,SE,71,0.11752410008832663
+quarter,covered_all,120,h90,rate:agriculture_to_forest_veg,NW,69,0.276872577514786
+quarter,covered_all,120,h90,rate:agriculture_to_forest_veg,NE,72,0.2503379107170383
+quarter,covered_all,120,h90,rate:agriculture_to_forest_veg,SW,57,0.3280468105960511
+quarter,covered_all,120,h90,rate:agriculture_to_forest_veg,SE,71,0.20472830764971445
+quarter,covered_all,120,h90,rate:forest_veg_to_agriculture,NW,69,0.1369248752962561
+quarter,covered_all,120,h90,rate:forest_veg_to_agriculture,NE,72,0.14979648199105955
+quarter,covered_all,120,h90,rate:forest_veg_to_agriculture,SW,57,0.085298327256429
+quarter,covered_all,120,h90,rate:forest_veg_to_agriculture,SE,71,0.12156232335062106
+pooled,all,20,h30 - baseline,miou,NW,84,0.01084692410541784
+pooled,all,20,h30 - baseline,iou:agriculture,NW,84,-0.006419672000732901
+pooled,all,20,h30 - baseline,iou:forest_veg,NW,84,0.006769228337615951
+pooled,all,20,h30 - baseline,iou:impervious,NW,84,0.016531272072783015
+pooled,all,20,h30 - baseline,iou:soil,NW,84,0.010230768931317876
+pooled,all,20,h30 - baseline,iou:water,NW,84,0.027123023186105193
+pooled,all,20,h30 - baseline,miou,NE,84,0.0017374166763424181
+pooled,all,20,h30 - baseline,iou:agriculture,NE,84,0.008262129231892254
+pooled,all,20,h30 - baseline,iou:forest_veg,NE,84,0.0019797521423985756
+pooled,all,20,h30 - baseline,iou:impervious,NE,84,0.010214912724263494
+pooled,all,20,h30 - baseline,iou:soil,NE,84,0.0029881664476870684
+pooled,all,20,h30 - baseline,iou:water,NE,84,-0.014757877164529512
+pooled,all,20,h30 - baseline,miou,SW,84,0.002566533207360185
+pooled,all,20,h30 - baseline,iou:agriculture,SW,84,-0.0007801116950674943
+pooled,all,20,h30 - baseline,iou:forest_veg,SW,84,-0.002222964647083936
+pooled,all,20,h30 - baseline,iou:impervious,SW,84,0.018115587838627285
+pooled,all,20,h30 - baseline,iou:soil,SW,84,-0.003623693927275018
+pooled,all,20,h30 - baseline,iou:water,SW,84,0.001343848467599995
+pooled,all,20,h30 - baseline,miou,SE,84,0.0019754555359834023
+pooled,all,20,h30 - baseline,iou:agriculture,SE,84,-0.0011361615827603089
+pooled,all,20,h30 - baseline,iou:forest_veg,SE,84,0.00074255091596002
+pooled,all,20,h30 - baseline,iou:impervious,SE,84,0.007677415273822097
+pooled,all,20,h30 - baseline,iou:soil,SE,84,0.002428057892304769
+pooled,all,20,h30 - baseline,iou:water,SE,84,0.0001654151805903966
+pooled,all,20,h60 - baseline,miou,NW,84,0.009019651014605964
+pooled,all,20,h60 - baseline,iou:agriculture,NW,84,0.011625016700687718
+pooled,all,20,h60 - baseline,iou:forest_veg,NW,84,0.012013328932129771
+pooled,all,20,h60 - baseline,iou:impervious,NW,84,0.007345767145810468
+pooled,all,20,h60 - baseline,iou:soil,NW,84,0.009306105117388053
+pooled,all,20,h60 - baseline,iou:water,NW,84,0.004808037177013946
+pooled,all,20,h60 - baseline,miou,NE,84,0.009528085611218096
+pooled,all,20,h60 - baseline,iou:agriculture,NE,84,0.017161561560012917
+pooled,all,20,h60 - baseline,iou:forest_veg,NE,84,0.0036459576429696736
+pooled,all,20,h60 - baseline,iou:impervious,NE,84,0.015990366118905742
+pooled,all,20,h60 - baseline,iou:soil,NE,84,0.008004904093628232
+pooled,all,20,h60 - baseline,iou:water,NE,84,0.0028376386405741436
+pooled,all,20,h60 - baseline,miou,SW,84,-0.006180214628300429
+pooled,all,20,h60 - baseline,iou:agriculture,SW,84,-0.02206015351871878
+pooled,all,20,h60 - baseline,iou:forest_veg,SW,84,-0.014813676216106705
+pooled,all,20,h60 - baseline,iou:impervious,SW,84,-0.003366626274408665
+pooled,all,20,h60 - baseline,iou:soil,SW,84,0.0005512715787413525
+pooled,all,20,h60 - baseline,iou:water,SW,84,0.008788111288990486
+pooled,all,20,h60 - baseline,miou,SE,84,0.015363686830525192
+pooled,all,20,h60 - baseline,iou:agriculture,SE,84,0.02315527743419547
+pooled,all,20,h60 - baseline,iou:forest_veg,SE,84,0.012260878282195168
+pooled,all,20,h60 - baseline,iou:impervious,SE,84,0.02255001204481912
+pooled,all,20,h60 - baseline,iou:soil,SE,84,0.00723206472322685
+pooled,all,20,h60 - baseline,iou:water,SE,84,0.011620201668189464
+pooled,all,20,h90 - baseline,miou,NW,84,0.019437218146841368
+pooled,all,20,h90 - baseline,iou:agriculture,NW,84,0.013295263222823409
+pooled,all,20,h90 - baseline,iou:forest_veg,NW,84,0.01730555028432505
+pooled,all,20,h90 - baseline,iou:impervious,NW,84,0.015806297255798196
+pooled,all,20,h90 - baseline,iou:soil,NW,84,0.011577985002610683
+pooled,all,20,h90 - baseline,iou:water,NW,84,0.03920099496864945
+pooled,all,20,h90 - baseline,miou,NE,84,0.009637246470371194
+pooled,all,20,h90 - baseline,iou:agriculture,NE,84,0.025030782274425123
+pooled,all,20,h90 - baseline,iou:forest_veg,NE,84,0.009929822625406315
+pooled,all,20,h90 - baseline,iou:impervious,NE,84,0.004018138232203437
+pooled,all,20,h90 - baseline,iou:soil,NE,84,0.0073236237134752065
+pooled,all,20,h90 - baseline,iou:water,NE,84,0.0018838655063459682
+pooled,all,20,h90 - baseline,miou,SW,84,0.009185549165362406
+pooled,all,20,h90 - baseline,iou:agriculture,SW,84,0.0031598181150153484
+pooled,all,20,h90 - baseline,iou:forest_veg,SW,84,0.0009747489805091621
+pooled,all,20,h90 - baseline,iou:impervious,SW,84,0.012004772598482963
+pooled,all,20,h90 - baseline,iou:soil,SW,84,0.004701241723390963
+pooled,all,20,h90 - baseline,iou:water,SW,84,0.025087164409413814
+pooled,all,20,h90 - baseline,miou,SE,84,0.023671674551356197
+pooled,all,20,h90 - baseline,iou:agriculture,SE,84,0.04140800828608937
+pooled,all,20,h90 - baseline,iou:forest_veg,SE,84,0.010436546835311108
+pooled,all,20,h90 - baseline,iou:impervious,SE,84,0.03210067846626804
+pooled,all,20,h90 - baseline,iou:soil,SE,84,0.005900591220524905
+pooled,all,20,h90 - baseline,iou:water,SE,84,0.028512547948587912
+pooled,all,20,h60 - h30,miou,NW,84,-0.0018272730908118762
+pooled,all,20,h60 - h30,iou:agriculture,NW,84,0.01804468870142062
+pooled,all,20,h60 - h30,iou:forest_veg,NW,84,0.005244100594513819
+pooled,all,20,h60 - h30,iou:impervious,NW,84,-0.009185504926972546
+pooled,all,20,h60 - h30,iou:soil,NW,84,-0.0009246638139298232
+pooled,all,20,h60 - h30,iou:water,NW,84,-0.022314986009091247
+pooled,all,20,h60 - h30,miou,NE,84,0.0077906689348756775
+pooled,all,20,h60 - h30,iou:agriculture,NE,84,0.008899432328120663
+pooled,all,20,h60 - h30,iou:forest_veg,NE,84,0.0016662055005710978
+pooled,all,20,h60 - h30,iou:impervious,NE,84,0.005775453394642249
+pooled,all,20,h60 - h30,iou:soil,NE,84,0.0050167376459411646
+pooled,all,20,h60 - h30,iou:water,NE,84,0.017595515805103656
+pooled,all,20,h60 - h30,miou,SW,84,-0.008746747835660615
+pooled,all,20,h60 - h30,iou:agriculture,SW,84,-0.021280041823651286
+pooled,all,20,h60 - h30,iou:forest_veg,SW,84,-0.012590711569022769
+pooled,all,20,h60 - h30,iou:impervious,SW,84,-0.02148221411303595
+pooled,all,20,h60 - h30,iou:soil,SW,84,0.00417496550601637
+pooled,all,20,h60 - h30,iou:water,SW,84,0.0074442628213904904
+pooled,all,20,h60 - h30,miou,SE,84,0.013388231294541789
+pooled,all,20,h60 - h30,iou:agriculture,SE,84,0.02429143901695578
+pooled,all,20,h60 - h30,iou:forest_veg,SE,84,0.011518327366235148
+pooled,all,20,h60 - h30,iou:impervious,SE,84,0.014872596770997023
+pooled,all,20,h60 - h30,iou:soil,SE,84,0.004804006830922081
+pooled,all,20,h60 - h30,iou:water,SE,84,0.011454786487599067
+pooled,all,20,h90 - h60,miou,NW,84,0.010417567132235406
+pooled,all,20,h90 - h60,iou:agriculture,NW,84,0.0016702465221356915
+pooled,all,20,h90 - h60,iou:forest_veg,NW,84,0.005292221352195277
+pooled,all,20,h90 - h60,iou:impervious,NW,84,0.008460530109987726
+pooled,all,20,h90 - h60,iou:soil,NW,84,0.002271879885222631
+pooled,all,20,h90 - h60,iou:water,NW,84,0.0343929577916355
+pooled,all,20,h90 - h60,miou,NE,84,0.00010916085915309755
+pooled,all,20,h90 - h60,iou:agriculture,NE,84,0.007869220714412206
+pooled,all,20,h90 - h60,iou:forest_veg,NE,84,0.006283864982436642
+pooled,all,20,h90 - h60,iou:impervious,NE,84,-0.011972227886702306
+pooled,all,20,h90 - h60,iou:soil,NE,84,-0.0006812803801530265
+pooled,all,20,h90 - h60,iou:water,NE,84,-0.0009537731342281752
+pooled,all,20,h90 - h60,miou,SW,84,0.015365763793662834
+pooled,all,20,h90 - h60,iou:agriculture,SW,84,0.02521997163373413
+pooled,all,20,h90 - h60,iou:forest_veg,SW,84,0.015788425196615868
+pooled,all,20,h90 - h60,iou:impervious,SW,84,0.015371398872891628
+pooled,all,20,h90 - h60,iou:soil,SW,84,0.00414997014464961
+pooled,all,20,h90 - h60,iou:water,SW,84,0.01629905312042333
+pooled,all,20,h90 - h60,miou,SE,84,0.008307987720831004
+pooled,all,20,h90 - h60,iou:agriculture,SE,84,0.0182527308518939
+pooled,all,20,h90 - h60,iou:forest_veg,SE,84,-0.0018243314468840606
+pooled,all,20,h90 - h60,iou:impervious,SE,84,0.009550666421448917
+pooled,all,20,h90 - h60,iou:soil,SE,84,-0.0013314735027019446
+pooled,all,20,h90 - h60,iou:water,SE,84,0.016892346280398447
+pooled,all,40,h30 - baseline,miou,NW,84,0.005340901390654129
+pooled,all,40,h30 - baseline,iou:agriculture,NW,84,0.006974959223085775
+pooled,all,40,h30 - baseline,iou:forest_veg,NW,84,0.004331761650023802
+pooled,all,40,h30 - baseline,iou:impervious,NW,84,-0.007818057131825132
+pooled,all,40,h30 - baseline,iou:soil,NW,84,0.0054605481118872685
+pooled,all,40,h30 - baseline,iou:water,NW,84,0.017755295100098434
+pooled,all,40,h30 - baseline,miou,NE,84,0.007111535966675168
+pooled,all,40,h30 - baseline,iou:agriculture,NE,84,0.013181779059980045
+pooled,all,40,h30 - baseline,iou:forest_veg,NE,84,0.0038871345108233792
+pooled,all,40,h30 - baseline,iou:impervious,NE,84,0.002307154695818362
+pooled,all,40,h30 - baseline,iou:soil,NE,84,0.005537751417287036
+pooled,all,40,h30 - baseline,iou:water,NE,84,0.01064386014946724
+pooled,all,40,h30 - baseline,miou,SW,84,0.00025177656770081214
+pooled,all,40,h30 - baseline,iou:agriculture,SW,84,-0.006777314824474338
+pooled,all,40,h30 - baseline,iou:forest_veg,SW,84,0.0030246117517720808
+pooled,all,40,h30 - baseline,iou:impervious,SW,84,-0.004286646331787103
+pooled,all,40,h30 - baseline,iou:soil,SW,84,-0.0009742155434309489
+pooled,all,40,h30 - baseline,iou:water,SW,84,0.01027244778642411
+pooled,all,40,h30 - baseline,miou,SE,84,-0.006932347525961058
+pooled,all,40,h30 - baseline,iou:agriculture,SE,84,-0.016157540924007414
+pooled,all,40,h30 - baseline,iou:forest_veg,SE,84,-0.0031924687440462543
+pooled,all,40,h30 - baseline,iou:impervious,SE,84,-0.01172911820771048
+pooled,all,40,h30 - baseline,iou:soil,SE,84,0.0032924523041667855
+pooled,all,40,h30 - baseline,iou:water,SE,84,-0.006875062058207759
+pooled,all,40,h60 - baseline,miou,NW,84,0.0030189166013076343
+pooled,all,40,h60 - baseline,iou:agriculture,NW,84,0.011328208522055294
+pooled,all,40,h60 - baseline,iou:forest_veg,NW,84,0.004874289875304472
+pooled,all,40,h60 - baseline,iou:impervious,NW,84,-0.00887866807306642
+pooled,all,40,h60 - baseline,iou:soil,NW,84,0.001204966011967475
+pooled,all,40,h60 - baseline,iou:water,NW,84,0.006565786670277148
+pooled,all,40,h60 - baseline,miou,NE,84,0.012253765307360184
+pooled,all,40,h60 - baseline,iou:agriculture,NE,84,0.020057950119219625
+pooled,all,40,h60 - baseline,iou:forest_veg,NE,84,0.005548624506800344
+pooled,all,40,h60 - baseline,iou:impervious,NE,84,0.014068309614455562
+pooled,all,40,h60 - baseline,iou:soil,NE,84,0.00968610756834265
+pooled,all,40,h60 - baseline,iou:water,NE,84,0.011907834727983365
+pooled,all,40,h60 - baseline,miou,SW,84,0.0036434972614717656
+pooled,all,40,h60 - baseline,iou:agriculture,SW,84,-0.012478510299362902
+pooled,all,40,h60 - baseline,iou:forest_veg,SW,84,-0.0017529566272916537
+pooled,all,40,h60 - baseline,iou:impervious,SW,84,0.018830042420724502
+pooled,all,40,h60 - baseline,iou:soil,SW,84,-0.004210716791706852
+pooled,all,40,h60 - baseline,iou:water,SW,84,0.01782962760499568
+pooled,all,40,h60 - baseline,miou,SE,84,0.011929675615280596
+pooled,all,40,h60 - baseline,iou:agriculture,SE,84,0.014863284873016358
+pooled,all,40,h60 - baseline,iou:forest_veg,SE,84,0.00792435135194284
+pooled,all,40,h60 - baseline,iou:impervious,SE,84,0.027928478146397335
+pooled,all,40,h60 - baseline,iou:soil,SE,84,-0.004833298289244725
+pooled,all,40,h60 - baseline,iou:water,SE,84,0.01376556199429139
+pooled,all,40,h90 - baseline,miou,NW,84,0.019335554749765154
+pooled,all,40,h90 - baseline,iou:agriculture,NW,84,0.02741785942341261
+pooled,all,40,h90 - baseline,iou:forest_veg,NW,84,0.014439099007864628
+pooled,all,40,h90 - baseline,iou:impervious,NW,84,-0.010605652083227909
+pooled,all,40,h90 - baseline,iou:soil,NW,84,0.020231214825634985
+pooled,all,40,h90 - baseline,iou:water,NW,84,0.04519525257514112
+pooled,all,40,h90 - baseline,miou,NE,84,0.014164747877502363
+pooled,all,40,h90 - baseline,iou:agriculture,NE,84,0.03006160025904318
+pooled,all,40,h90 - baseline,iou:forest_veg,NE,84,0.01196821168745669
+pooled,all,40,h90 - baseline,iou:impervious,NE,84,0.0032425277024758503
+pooled,all,40,h90 - baseline,iou:soil,NE,84,0.009890391128666446
+pooled,all,40,h90 - baseline,iou:water,NE,84,0.01566100860986978
+pooled,all,40,h90 - baseline,miou,SW,84,0.016705385722279493
+pooled,all,40,h90 - baseline,iou:agriculture,SW,84,0.020849455301547026
+pooled,all,40,h90 - baseline,iou:forest_veg,SW,84,0.003132320184414894
+pooled,all,40,h90 - baseline,iou:impervious,SW,84,0.029727757951561278
+pooled,all,40,h90 - baseline,iou:soil,SW,84,0.004495722246651845
+pooled,all,40,h90 - baseline,iou:water,SW,84,0.02532167292722215
+pooled,all,40,h90 - baseline,miou,SE,84,0.023541528701531977
+pooled,all,40,h90 - baseline,iou:agriculture,SE,84,0.05358261969487377
+pooled,all,40,h90 - baseline,iou:forest_veg,SE,84,0.018695966344370946
+pooled,all,40,h90 - baseline,iou:impervious,SE,84,0.0186902015091092
+pooled,all,40,h90 - baseline,iou:soil,SE,84,0.011276778173807548
+pooled,all,40,h90 - baseline,iou:water,SE,84,0.015462077785498166
+pooled,all,40,h60 - h30,miou,NW,84,-0.002321984789346495
+pooled,all,40,h60 - h30,iou:agriculture,NW,84,0.004353249298969519
+pooled,all,40,h60 - h30,iou:forest_veg,NW,84,0.0005425282252806696
+pooled,all,40,h60 - h30,iou:impervious,NW,84,-0.0010606109412412874
+pooled,all,40,h60 - h30,iou:soil,NW,84,-0.004255582099919793
+pooled,all,40,h60 - h30,iou:water,NW,84,-0.011189508429821285
+pooled,all,40,h60 - h30,miou,NE,84,0.005142229340685016
+pooled,all,40,h60 - h30,iou:agriculture,NE,84,0.0068761710592395815
+pooled,all,40,h60 - h30,iou:forest_veg,NE,84,0.0016614899959769651
+pooled,all,40,h60 - h30,iou:impervious,NE,84,0.011761154918637199
+pooled,all,40,h60 - h30,iou:soil,NE,84,0.004148356151055614
+pooled,all,40,h60 - h30,iou:water,NE,84,0.001263974578516125
+pooled,all,40,h60 - h30,miou,SW,84,0.0033917206937709534
+pooled,all,40,h60 - h30,iou:agriculture,SW,84,-0.005701195474888565
+pooled,all,40,h60 - h30,iou:forest_veg,SW,84,-0.004777568379063735
+pooled,all,40,h60 - h30,iou:impervious,SW,84,0.023116688752511605
+pooled,all,40,h60 - h30,iou:soil,SW,84,-0.0032365012482759026
+pooled,all,40,h60 - h30,iou:water,SW,84,0.007557179818571569
+pooled,all,40,h60 - h30,miou,SE,84,0.018862023141241652
+pooled,all,40,h60 - h30,iou:agriculture,SE,84,0.031020825797023772
+pooled,all,40,h60 - h30,iou:forest_veg,SE,84,0.011116820095989096
+pooled,all,40,h60 - h30,iou:impervious,SE,84,0.039657596354107816
+pooled,all,40,h60 - h30,iou:soil,SE,84,-0.00812575059341151
+pooled,all,40,h60 - h30,iou:water,SE,84,0.02064062405249915
+pooled,all,40,h90 - h60,miou,NW,84,0.01631663814845752
+pooled,all,40,h90 - h60,iou:agriculture,NW,84,0.016089650901357316
+pooled,all,40,h90 - h60,iou:forest_veg,NW,84,0.009564809132560156
+pooled,all,40,h90 - h60,iou:impervious,NW,84,-0.0017269840101614882
+pooled,all,40,h90 - h60,iou:soil,NW,84,0.019026248813667507
+pooled,all,40,h90 - h60,iou:water,NW,84,0.03862946590486397
+pooled,all,40,h90 - h60,miou,NE,84,0.0019109825701421797
+pooled,all,40,h90 - h60,iou:agriculture,NE,84,0.010003650139823553
+pooled,all,40,h90 - h60,iou:forest_veg,NE,84,0.006419587180656346
+pooled,all,40,h90 - h60,iou:impervious,NE,84,-0.010825781911979712
+pooled,all,40,h90 - h60,iou:soil,NE,84,0.00020428356032379616
+pooled,all,40,h90 - h60,iou:water,NE,84,0.0037531738818864144
+pooled,all,40,h90 - h60,miou,SW,84,0.013061888460807728
+pooled,all,40,h90 - h60,iou:agriculture,SW,84,0.03332796560090993
+pooled,all,40,h90 - h60,iou:forest_veg,SW,84,0.0048852768117065475
+pooled,all,40,h90 - h60,iou:impervious,SW,84,0.010897715530836774
+pooled,all,40,h90 - h60,iou:soil,SW,84,0.008706439038358696
+pooled,all,40,h90 - h60,iou:water,SW,84,0.0074920453222264705
+pooled,all,40,h90 - h60,miou,SE,84,0.011611853086251381
+pooled,all,40,h90 - h60,iou:agriculture,SE,84,0.03871933482185741
+pooled,all,40,h90 - h60,iou:forest_veg,SE,84,0.010771614992428106
+pooled,all,40,h90 - h60,iou:impervious,SE,84,-0.009238276637288137
+pooled,all,40,h90 - h60,iou:soil,SE,84,0.016110076463052275
+pooled,all,40,h90 - h60,iou:water,SE,84,0.0016965157912067763
+pooled,all,80,h30 - baseline,miou,NW,84,0.012830768276916796
+pooled,all,80,h30 - baseline,iou:agriculture,NW,84,0.02318058517557438
+pooled,all,80,h30 - baseline,iou:forest_veg,NW,84,0.007157811941122009
+pooled,all,80,h30 - baseline,iou:impervious,NW,84,-0.004622686451140594
+pooled,all,80,h30 - baseline,iou:soil,NW,84,0.012511441826132064
+pooled,all,80,h30 - baseline,iou:water,NW,84,0.025926688892896288
+pooled,all,80,h30 - baseline,miou,NE,84,8.507921666108438e-05
+pooled,all,80,h30 - baseline,iou:agriculture,NE,84,-0.011013530134776628
+pooled,all,80,h30 - baseline,iou:forest_veg,NE,84,0.002962170124245785
+pooled,all,80,h30 - baseline,iou:impervious,NE,84,-0.001309611368444874
+pooled,all,80,h30 - baseline,iou:soil,NE,84,0.004455877584965314
+pooled,all,80,h30 - baseline,iou:water,NE,84,0.00533048987731614
+pooled,all,80,h30 - baseline,miou,SW,84,0.0007470437028869551
+pooled,all,80,h30 - baseline,iou:agriculture,SW,84,-0.010217726530183194
+pooled,all,80,h30 - baseline,iou:forest_veg,SW,84,0.0007627809204262906
+pooled,all,80,h30 - baseline,iou:impervious,SW,84,-0.0032784048716293923
+pooled,all,80,h30 - baseline,iou:soil,SW,84,0.0023747979708515312
+pooled,all,80,h30 - baseline,iou:water,SW,84,0.01409377102496954
+pooled,all,80,h30 - baseline,miou,SE,84,0.0037771092782304763
+pooled,all,80,h30 - baseline,iou:agriculture,SE,84,0.013792492971174575
+pooled,all,80,h30 - baseline,iou:forest_veg,SE,84,0.0032814432090702006
+pooled,all,80,h30 - baseline,iou:impervious,SE,84,0.004310261451512827
+pooled,all,80,h30 - baseline,iou:soil,SE,84,0.0094687260997795
+pooled,all,80,h30 - baseline,iou:water,SE,84,-0.01196737734038463
+pooled,all,80,h60 - baseline,miou,NW,84,0.018068132054342212
+pooled,all,80,h60 - baseline,iou:agriculture,NW,84,0.02504088957113944
+pooled,all,80,h60 - baseline,iou:forest_veg,NW,84,0.008518251778700617
+pooled,all,80,h60 - baseline,iou:impervious,NW,84,0.012278080663699583
+pooled,all,80,h60 - baseline,iou:soil,NW,84,0.008909127198774866
+pooled,all,80,h60 - baseline,iou:water,NW,84,0.03559431105939659
+pooled,all,80,h60 - baseline,miou,NE,84,0.004558590587833478
+pooled,all,80,h60 - baseline,iou:agriculture,NE,84,-0.007894601172175256
+pooled,all,80,h60 - baseline,iou:forest_veg,NE,84,0.004220858023106677
+pooled,all,80,h60 - baseline,iou:impervious,NE,84,0.008061289544693817
+pooled,all,80,h60 - baseline,iou:soil,NE,84,0.005863216363309849
+pooled,all,80,h60 - baseline,iou:water,NE,84,0.012542190180232579
+pooled,all,80,h60 - baseline,miou,SW,84,0.013184886242678662
+pooled,all,80,h60 - baseline,iou:agriculture,SW,84,0.02585374253737242
+pooled,all,80,h60 - baseline,iou:forest_veg,SW,84,-0.0015143085414684638
+pooled,all,80,h60 - baseline,iou:impervious,SW,84,0.00500016343937811
+pooled,all,80,h60 - baseline,iou:soil,SW,84,0.010491474907398213
+pooled,all,80,h60 - baseline,iou:water,SW,84,0.02609335887071283
+pooled,all,80,h60 - baseline,miou,SE,84,0.004842413072476496
+pooled,all,80,h60 - baseline,iou:agriculture,SE,84,-0.000638432494653618
+pooled,all,80,h60 - baseline,iou:forest_veg,SE,84,0.0027300891034964434
+pooled,all,80,h60 - baseline,iou:impervious,SE,84,0.010387635907113335
+pooled,all,80,h60 - baseline,iou:soil,SE,84,0.00949029185524064
+pooled,all,80,h60 - baseline,iou:water,SE,84,0.0022424809911856616
+pooled,all,80,h90 - baseline,miou,NW,84,0.030360118518886425
+pooled,all,80,h90 - baseline,iou:agriculture,NW,84,0.044670463980218976
+pooled,all,80,h90 - baseline,iou:forest_veg,NW,84,0.01942454319915406
+pooled,all,80,h90 - baseline,iou:impervious,NW,84,0.0164862846952278
+pooled,all,80,h90 - baseline,iou:soil,NW,84,0.022823596713099453
+pooled,all,80,h90 - baseline,iou:water,NW,84,0.0483957040067318
+pooled,all,80,h90 - baseline,miou,NE,84,0.01767543601516271
+pooled,all,80,h90 - baseline,iou:agriculture,NE,84,0.02958310895222786
+pooled,all,80,h90 - baseline,iou:forest_veg,NE,84,0.013594327308459516
+pooled,all,80,h90 - baseline,iou:impervious,NE,84,0.01821962490191294
+pooled,all,80,h90 - baseline,iou:soil,NE,84,0.007045383455796046
+pooled,all,80,h90 - baseline,iou:water,NE,84,0.01993473545741753
+pooled,all,80,h90 - baseline,miou,SW,84,0.024002690619136475
+pooled,all,80,h90 - baseline,iou:agriculture,SW,84,0.0413381291424049
+pooled,all,80,h90 - baseline,iou:forest_veg,SW,84,0.019264540273976394
+pooled,all,80,h90 - baseline,iou:impervious,SW,84,0.009057156565508059
+pooled,all,80,h90 - baseline,iou:soil,SW,84,0.008041642095717375
+pooled,all,80,h90 - baseline,iou:water,SW,84,0.04231198501807563
+pooled,all,80,h90 - baseline,miou,SE,84,0.020946087437936817
+pooled,all,80,h90 - baseline,iou:agriculture,SE,84,0.042533393701356705
+pooled,all,80,h90 - baseline,iou:forest_veg,SE,84,0.01773485444230627
+pooled,all,80,h90 - baseline,iou:impervious,SE,84,0.011473431183870583
+pooled,all,80,h90 - baseline,iou:soil,SE,84,0.014670262670186174
+pooled,all,80,h90 - baseline,iou:water,SE,84,0.018318495191964417
+pooled,all,80,h60 - h30,miou,NW,84,0.005237363777425415
+pooled,all,80,h60 - h30,iou:agriculture,NW,84,0.00186030439556506
+pooled,all,80,h60 - h30,iou:forest_veg,NW,84,0.0013604398375786086
+pooled,all,80,h60 - h30,iou:impervious,NW,84,0.016900767114840176
+pooled,all,80,h60 - h30,iou:soil,NW,84,-0.0036023146273571984
+pooled,all,80,h60 - h30,iou:water,NW,84,0.0096676221665003
+pooled,all,80,h60 - h30,miou,NE,84,0.0044735113711723935
+pooled,all,80,h60 - h30,iou:agriculture,NE,84,0.0031189289626013714
+pooled,all,80,h60 - h30,iou:forest_veg,NE,84,0.0012586878988608923
+pooled,all,80,h60 - h30,iou:impervious,NE,84,0.009370900913138691
+pooled,all,80,h60 - h30,iou:soil,NE,84,0.0014073387783445357
+pooled,all,80,h60 - h30,iou:water,NE,84,0.007211700302916439
+pooled,all,80,h60 - h30,miou,SW,84,0.012437842539791707
+pooled,all,80,h60 - h30,iou:agriculture,SW,84,0.036071469067555616
+pooled,all,80,h60 - h30,iou:forest_veg,SW,84,-0.0022770894618947546
+pooled,all,80,h60 - h30,iou:impervious,SW,84,0.008278568311007503
+pooled,all,80,h60 - h30,iou:soil,SW,84,0.008116676936546682
+pooled,all,80,h60 - h30,iou:water,SW,84,0.011999587845743287
+pooled,all,80,h60 - h30,miou,SE,84,0.0010653037942460197
+pooled,all,80,h60 - h30,iou:agriculture,SE,84,-0.014430925465828193
+pooled,all,80,h60 - h30,iou:forest_veg,SE,84,-0.0005513541055737573
+pooled,all,80,h60 - h30,iou:impervious,SE,84,0.006077374455600508
+pooled,all,80,h60 - h30,iou:soil,SE,84,2.1565755461139258e-05
+pooled,all,80,h60 - h30,iou:water,SE,84,0.014209858331570291
+pooled,all,80,h90 - h60,miou,NW,84,0.012291986464544213
+pooled,all,80,h90 - h60,iou:agriculture,NW,84,0.01962957440907953
+pooled,all,80,h90 - h60,iou:forest_veg,NW,84,0.010906291420453443
+pooled,all,80,h90 - h60,iou:impervious,NW,84,0.004208204031528218
+pooled,all,80,h90 - h60,iou:soil,NW,84,0.013914469514324587
+pooled,all,80,h90 - h60,iou:water,NW,84,0.012801392947335214
+pooled,all,80,h90 - h60,miou,NE,84,0.013116845427329235
+pooled,all,80,h90 - h60,iou:agriculture,NE,84,0.03747771012440312
+pooled,all,80,h90 - h60,iou:forest_veg,NE,84,0.00937346928535284
+pooled,all,80,h90 - h60,iou:impervious,NE,84,0.010158335357219125
+pooled,all,80,h90 - h60,iou:soil,NE,84,0.0011821670924861971
+pooled,all,80,h90 - h60,iou:water,NE,84,0.007392545277184952
+pooled,all,80,h90 - h60,miou,SW,84,0.010817804376457815
+pooled,all,80,h90 - h60,iou:agriculture,SW,84,0.015484386605032485
+pooled,all,80,h90 - h60,iou:forest_veg,SW,84,0.020778848815444857
+pooled,all,80,h90 - h60,iou:impervious,SW,84,0.0040569931261299486
+pooled,all,80,h90 - h60,iou:soil,SW,84,-0.0024498328116808374
+pooled,all,80,h90 - h60,iou:water,SW,84,0.016218626147362802
+pooled,all,80,h90 - h60,miou,SE,84,0.016103674365460324
+pooled,all,80,h90 - h60,iou:agriculture,SE,84,0.04317182619601032
+pooled,all,80,h90 - h60,iou:forest_veg,SE,84,0.015004765338809825
+pooled,all,80,h90 - h60,iou:impervious,SE,84,0.0010857952767572472
+pooled,all,80,h90 - h60,iou:soil,SE,84,0.005179970814945534
+pooled,all,80,h90 - h60,iou:water,SE,84,0.016076014200778754
+pooled,all,120,h30 - baseline,miou,NW,84,0.008636424588027788
+pooled,all,120,h30 - baseline,iou:agriculture,NW,84,0.011450801002202046
+pooled,all,120,h30 - baseline,iou:forest_veg,NW,84,0.003748863994195347
+pooled,all,120,h30 - baseline,iou:impervious,NW,84,0.0035847777864441155
+pooled,all,120,h30 - baseline,iou:soil,NW,84,0.003665594517076006
+pooled,all,120,h30 - baseline,iou:water,NW,84,0.02073208564022085
+pooled,all,120,h30 - baseline,miou,NE,84,9.921183513742864e-05
+pooled,all,120,h30 - baseline,iou:agriculture,NE,84,-0.007858185820248368
+pooled,all,120,h30 - baseline,iou:forest_veg,NE,84,0.0005698657365151479
+pooled,all,120,h30 - baseline,iou:impervious,NE,84,-0.008483026292190258
+pooled,all,120,h30 - baseline,iou:soil,NE,84,0.00989327375862529
+pooled,all,120,h30 - baseline,iou:water,NE,84,0.006374131792984961
+pooled,all,120,h30 - baseline,miou,SW,84,0.00039903125871813366
+pooled,all,120,h30 - baseline,iou:agriculture,SW,84,-0.006015529470841312
+pooled,all,120,h30 - baseline,iou:forest_veg,SW,84,0.006492410635485187
+pooled,all,120,h30 - baseline,iou:impervious,SW,84,-0.005973157890592329
+pooled,all,120,h30 - baseline,iou:soil,SW,84,-0.00535301612474437
+pooled,all,120,h30 - baseline,iou:water,SW,84,0.012844449144284157
+pooled,all,120,h30 - baseline,miou,SE,84,0.00802705149085616
+pooled,all,120,h30 - baseline,iou:agriculture,SE,84,0.026427622812936296
+pooled,all,120,h30 - baseline,iou:forest_veg,SE,84,0.005690005262071381
+pooled,all,120,h30 - baseline,iou:impervious,SE,84,0.0034890177577468298
+pooled,all,120,h30 - baseline,iou:soil,SE,84,0.008194287221096663
+pooled,all,120,h30 - baseline,iou:water,SE,84,-0.003665675599570317
+pooled,all,120,h60 - baseline,miou,NW,84,0.023087398844823064
+pooled,all,120,h60 - baseline,iou:agriculture,NW,84,0.0124585388185241
+pooled,all,120,h60 - baseline,iou:forest_veg,NW,84,0.011350662492181196
+pooled,all,120,h60 - baseline,iou:impervious,NW,84,0.007098111713412347
+pooled,all,120,h60 - baseline,iou:soil,NW,84,0.009117065341793166
+pooled,all,120,h60 - baseline,iou:water,NW,84,0.07541261585820429
+pooled,all,120,h60 - baseline,miou,NE,84,0.011704455153300689
+pooled,all,120,h60 - baseline,iou:agriculture,NE,84,0.014912407134205885
+pooled,all,120,h60 - baseline,iou:forest_veg,NE,84,0.009481418305983222
+pooled,all,120,h60 - baseline,iou:impervious,NE,84,0.0030002881779557233
+pooled,all,120,h60 - baseline,iou:soil,NE,84,0.01295846539464185
+pooled,all,120,h60 - baseline,iou:water,NE,84,0.018169696753716675
+pooled,all,120,h60 - baseline,miou,SW,84,0.022618948526575904
+pooled,all,120,h60 - baseline,iou:agriculture,SW,84,0.056172361977303055
+pooled,all,120,h60 - baseline,iou:forest_veg,SW,84,0.017856578925783222
+pooled,all,120,h60 - baseline,iou:impervious,SW,84,1.5769469960199196e-05
+pooled,all,120,h60 - baseline,iou:soil,SW,84,0.01041126736490435
+pooled,all,120,h60 - baseline,iou:water,SW,84,0.02863876489492932
+pooled,all,120,h60 - baseline,miou,SE,84,-0.001567774534688889
+pooled,all,120,h60 - baseline,iou:agriculture,SE,84,-0.018374813394538225
+pooled,all,120,h60 - baseline,iou:forest_veg,SE,84,0.006226390168160216
+pooled,all,120,h60 - baseline,iou:impervious,SE,84,-0.009130167107193443
+pooled,all,120,h60 - baseline,iou:soil,SE,84,0.008844085654848935
+pooled,all,120,h60 - baseline,iou:water,SE,84,0.004595632005277943
+pooled,all,120,h90 - baseline,miou,NW,84,0.008549054962228722
+pooled,all,120,h90 - baseline,iou:agriculture,NW,84,-0.03538861194218786
+pooled,all,120,h90 - baseline,iou:forest_veg,NW,84,0.006811035435459208
+pooled,all,120,h90 - baseline,iou:impervious,NW,84,0.011428812872501007
+pooled,all,120,h90 - baseline,iou:soil,NW,84,0.005123077690924201
+pooled,all,120,h90 - baseline,iou:water,NW,84,0.05477096075444684
+pooled,all,120,h90 - baseline,miou,NE,84,0.01829754521577646
+pooled,all,120,h90 - baseline,iou:agriculture,NE,84,0.028512259053809996
+pooled,all,120,h90 - baseline,iou:forest_veg,NE,84,0.01740624777830524
+pooled,all,120,h90 - baseline,iou:impervious,NE,84,0.004625652664285125
+pooled,all,120,h90 - baseline,iou:soil,NE,84,0.013849109308897045
+pooled,all,120,h90 - baseline,iou:water,NE,84,0.027094457273584987
+pooled,all,120,h90 - baseline,miou,SW,84,0.021662650162269242
+pooled,all,120,h90 - baseline,iou:agriculture,SW,84,0.040717929100786865
+pooled,all,120,h90 - baseline,iou:forest_veg,SW,84,0.01413714041084635
+pooled,all,120,h90 - baseline,iou:impervious,SW,84,0.002478199360360663
+pooled,all,120,h90 - baseline,iou:soil,SW,84,0.008969737340707865
+pooled,all,120,h90 - baseline,iou:water,SW,84,0.042010244598644865
+pooled,all,120,h90 - baseline,miou,SE,84,0.023197954600045163
+pooled,all,120,h90 - baseline,iou:agriculture,SE,84,0.03439775528008476
+pooled,all,120,h90 - baseline,iou:forest_veg,SE,84,0.02033040221615486
+pooled,all,120,h90 - baseline,iou:impervious,SE,84,0.021678616312966508
+pooled,all,120,h90 - baseline,iou:soil,SE,84,0.012487547920627914
+pooled,all,120,h90 - baseline,iou:water,SE,84,0.027095451270391775
+pooled,all,120,h60 - h30,miou,NW,84,0.014450974256795276
+pooled,all,120,h60 - h30,iou:agriculture,NW,84,0.0010077378163220556
+pooled,all,120,h60 - h30,iou:forest_veg,NW,84,0.0076017984979858495
+pooled,all,120,h60 - h30,iou:impervious,NW,84,0.0035133339269682318
+pooled,all,120,h60 - h30,iou:soil,NW,84,0.00545147082471716
+pooled,all,120,h60 - h30,iou:water,NW,84,0.054680530217983435
+pooled,all,120,h60 - h30,miou,NE,84,0.01160524331816326
+pooled,all,120,h60 - h30,iou:agriculture,NE,84,0.022770592954454254
+pooled,all,120,h60 - h30,iou:forest_veg,NE,84,0.008911552569468073
+pooled,all,120,h60 - h30,iou:impervious,NE,84,0.01148331447014598
+pooled,all,120,h60 - h30,iou:soil,NE,84,0.0030651916360165585
+pooled,all,120,h60 - h30,iou:water,NE,84,0.011795564960731716
+pooled,all,120,h60 - h30,miou,SW,84,0.02221991726785777
+pooled,all,120,h60 - h30,iou:agriculture,SW,84,0.06218789144814437
+pooled,all,120,h60 - h30,iou:forest_veg,SW,84,0.011364168290298035
+pooled,all,120,h60 - h30,iou:impervious,SW,84,0.005988927360552528
+pooled,all,120,h60 - h30,iou:soil,SW,84,0.015764283489648718
+pooled,all,120,h60 - h30,iou:water,SW,84,0.01579431575064516
+pooled,all,120,h60 - h30,miou,SE,84,-0.009594826025545048
+pooled,all,120,h60 - h30,iou:agriculture,SE,84,-0.04480243620747452
+pooled,all,120,h60 - h30,iou:forest_veg,SE,84,0.0005363849060888345
+pooled,all,120,h60 - h30,iou:impervious,SE,84,-0.012619184864940272
+pooled,all,120,h60 - h30,iou:soil,SE,84,0.0006497984337522725
+pooled,all,120,h60 - h30,iou:water,SE,84,0.008261307604848259
+pooled,all,120,h90 - h60,miou,NW,84,-0.01453834388259434
+pooled,all,120,h90 - h60,iou:agriculture,NW,84,-0.047847150760711964
+pooled,all,120,h90 - h60,iou:forest_veg,NW,84,-0.004539627056721988
+pooled,all,120,h90 - h60,iou:impervious,NW,84,0.004330701159088661
+pooled,all,120,h90 - h60,iou:soil,NW,84,-0.003993987650868965
+pooled,all,120,h90 - h60,iou:water,NW,84,-0.020641655103757445
+pooled,all,120,h90 - h60,miou,NE,84,0.0065930900624757705
+pooled,all,120,h90 - h60,iou:agriculture,NE,84,0.013599851919604111
+pooled,all,120,h90 - h60,iou:forest_veg,NE,84,0.007924829472322018
+pooled,all,120,h90 - h60,iou:impervious,NE,84,0.0016253644863294021
+pooled,all,120,h90 - h60,iou:soil,NE,84,0.0008906439142551958
+pooled,all,120,h90 - h60,iou:water,NE,84,0.00892476051986831
+pooled,all,120,h90 - h60,miou,SW,84,-0.0009562983643066625
+pooled,all,120,h90 - h60,iou:agriculture,SW,84,-0.015454432876516192
+pooled,all,120,h90 - h60,iou:forest_veg,SW,84,-0.0037194385149368716
+pooled,all,120,h90 - h60,iou:impervious,SW,84,0.002462429890400464
+pooled,all,120,h90 - h60,iou:soil,SW,84,-0.001441530024196484
+pooled,all,120,h90 - h60,iou:water,SW,84,0.01337147970371555
+pooled,all,120,h90 - h60,miou,SE,84,0.024765729134734054
+pooled,all,120,h90 - h60,iou:agriculture,SE,84,0.05277256867462299
+pooled,all,120,h90 - h60,iou:forest_veg,SE,84,0.014104012047994644
+pooled,all,120,h90 - h60,iou:impervious,SE,84,0.03080878342015995
+pooled,all,120,h90 - h60,iou:soil,SE,84,0.0036434622657789775
+pooled,all,120,h90 - h60,iou:water,SE,84,0.022499819265113834
+status:fully_actual,all,120,h30 - baseline,miou,pooled,60,0.005433775148720183
+status:entirely_filled,all,120,h30 - baseline,miou,pooled,211,0.005327875610627297
+status:other,all,120,h30 - baseline,miou,pooled,65,0.009630557891784996
+status:fully_actual,all,120,h30 - baseline,iou:agriculture,pooled,60,0.011497810237001242
+status:entirely_filled,all,120,h30 - baseline,iou:agriculture,pooled,211,0.013747402571326566
+status:other,all,120,h30 - baseline,iou:agriculture,pooled,65,0.023071463876268676
+status:fully_actual,all,120,h30 - baseline,iou:forest_veg,pooled,60,0.004645028538841459
+status:entirely_filled,all,120,h30 - baseline,iou:forest_veg,pooled,211,0.005251577559949039
+status:other,all,120,h30 - baseline,iou:forest_veg,pooled,65,0.00435886972204364
+status:fully_actual,all,120,h30 - baseline,iou:impervious,pooled,60,3.801515600602076e-05
+status:entirely_filled,all,120,h30 - baseline,iou:impervious,pooled,211,-0.003980245003967567
+status:other,all,120,h30 - baseline,iou:impervious,pooled,65,0.004899550127887149
+status:fully_actual,all,120,h30 - baseline,iou:soil,pooled,60,0.0054456375537304
+status:entirely_filled,all,120,h30 - baseline,iou:soil,pooled,211,0.004857416209737321
+status:other,all,120,h30 - baseline,iou:soil,pooled,65,0.008530552084128389
+status:fully_actual,all,120,h30 - baseline,iou:water,pooled,60,0.005542384258021796
+status:entirely_filled,all,120,h30 - baseline,iou:water,pooled,211,0.006763226716091125
+status:other,all,120,h30 - baseline,iou:water,pooled,65,0.007292353648597134
+status:fully_actual,all,120,h60 - baseline,miou,pooled,60,0.012879587277148429
+status:entirely_filled,all,120,h60 - baseline,miou,pooled,211,0.014590176301997175
+status:other,all,120,h60 - baseline,miou,pooled,65,0.01826249871975948
+status:fully_actual,all,120,h60 - baseline,iou:agriculture,pooled,60,0.026421358383905504
+status:entirely_filled,all,120,h60 - baseline,iou:agriculture,pooled,211,0.03105222813881116
+status:other,all,120,h60 - baseline,iou:agriculture,pooled,65,0.03424514433839789
+status:fully_actual,all,120,h60 - baseline,iou:forest_veg,pooled,60,0.009593519981212707
+status:entirely_filled,all,120,h60 - baseline,iou:forest_veg,pooled,211,0.013820848757511005
+status:other,all,120,h60 - baseline,iou:forest_veg,pooled,65,0.0077549540884857505
+status:fully_actual,all,120,h60 - baseline,iou:impervious,pooled,60,-0.0012334201914401485
+status:entirely_filled,all,120,h60 - baseline,iou:impervious,pooled,211,-0.0018207453532269697
+status:other,all,120,h60 - baseline,iou:impervious,pooled,65,0.0038820734491146936
+status:fully_actual,all,120,h60 - baseline,iou:soil,pooled,60,0.00994215504706541
+status:entirely_filled,all,120,h60 - baseline,iou:soil,pooled,211,0.011011455513519449
+status:other,all,120,h60 - baseline,iou:soil,pooled,65,0.011214784313649803
+status:fully_actual,all,120,h60 - baseline,iou:water,pooled,60,0.019674323164998654
+status:entirely_filled,all,120,h60 - baseline,iou:water,pooled,211,0.01888709445337122
+status:other,all,120,h60 - baseline,iou:water,pooled,65,0.034215537409149226
+status:fully_actual,all,120,h90 - baseline,miou,pooled,60,0.021102271593839376
+status:entirely_filled,all,120,h90 - baseline,miou,pooled,211,0.02077900342276613
+status:other,all,120,h90 - baseline,miou,pooled,65,0.023031098732717418
+status:fully_actual,all,120,h90 - baseline,iou:agriculture,pooled,60,0.03688151620929943
+status:entirely_filled,all,120,h90 - baseline,iou:agriculture,pooled,211,0.03828025835517042
+status:other,all,120,h90 - baseline,iou:agriculture,pooled,65,0.0379692028559731
+status:fully_actual,all,120,h90 - baseline,iou:forest_veg,pooled,60,0.01890204835378332
+status:entirely_filled,all,120,h90 - baseline,iou:forest_veg,pooled,211,0.02079754725610938
+status:other,all,120,h90 - baseline,iou:forest_veg,pooled,65,0.012800221531868262
+status:fully_actual,all,120,h90 - baseline,iou:impervious,pooled,60,0.010716129995786989
+status:entirely_filled,all,120,h90 - baseline,iou:impervious,pooled,211,0.007509071782872287
+status:other,all,120,h90 - baseline,iou:impervious,pooled,65,0.012541556530799284
+status:fully_actual,all,120,h90 - baseline,iou:soil,pooled,60,0.015180840546132425
+status:entirely_filled,all,120,h90 - baseline,iou:soil,pooled,211,0.01412782109853269
+status:other,all,120,h90 - baseline,iou:soil,pooled,65,0.014824630083546808
+status:fully_actual,all,120,h90 - baseline,iou:water,pooled,60,0.02383082286419471
+status:entirely_filled,all,120,h90 - baseline,iou:water,pooled,211,0.023180318621145894
+status:other,all,120,h90 - baseline,iou:water,pooled,65,0.03701988266139963
+status:fully_actual,all,120,h60 - h30,miou,pooled,60,0.007445812128428242
+status:entirely_filled,all,120,h60 - h30,miou,pooled,211,0.00926230069136987
+status:other,all,120,h60 - h30,miou,pooled,65,0.00863194082797448
+status:fully_actual,all,120,h60 - h30,iou:agriculture,pooled,60,0.014923548146904268
+status:entirely_filled,all,120,h60 - h30,iou:agriculture,pooled,211,0.017304825567484576
+status:other,all,120,h60 - h30,iou:agriculture,pooled,65,0.011173680462129226
+status:fully_actual,all,120,h60 - h30,iou:forest_veg,pooled,60,0.004948491442371246
+status:entirely_filled,all,120,h60 - h30,iou:forest_veg,pooled,211,0.008569271197561975
+status:other,all,120,h60 - h30,iou:forest_veg,pooled,65,0.003396084366442112
+status:fully_actual,all,120,h60 - h30,iou:impervious,pooled,60,-0.0012714353474461708
+status:entirely_filled,all,120,h60 - h30,iou:impervious,pooled,211,0.0021594996507405986
+status:other,all,120,h60 - h30,iou:impervious,pooled,65,-0.0010174766787724538
+status:fully_actual,all,120,h60 - h30,iou:soil,pooled,60,0.004496517493335012
+status:entirely_filled,all,120,h60 - h30,iou:soil,pooled,211,0.006154039303782127
+status:other,all,120,h60 - h30,iou:soil,pooled,65,0.002684232229521414
+status:fully_actual,all,120,h60 - h30,iou:water,pooled,60,0.01413193890697686
+status:entirely_filled,all,120,h60 - h30,iou:water,pooled,211,0.01212386773728009
+status:other,all,120,h60 - h30,iou:water,pooled,65,0.02692318376055209
+status:fully_actual,all,120,h90 - h60,miou,pooled,60,0.00822268431669095
+status:entirely_filled,all,120,h90 - h60,miou,pooled,211,0.00618882712076896
+status:other,all,120,h90 - h60,miou,pooled,65,0.004768600012957938
+status:fully_actual,all,120,h90 - h60,iou:agriculture,pooled,60,0.010460157825393937
+status:entirely_filled,all,120,h90 - h60,iou:agriculture,pooled,211,0.007228030216359274
+status:other,all,120,h90 - h60,iou:agriculture,pooled,65,0.0037240585175751986
+status:fully_actual,all,120,h90 - h60,iou:forest_veg,pooled,60,0.009308528372570606
+status:entirely_filled,all,120,h90 - h60,iou:forest_veg,pooled,211,0.006976698498598378
+status:other,all,120,h90 - h60,iou:forest_veg,pooled,65,0.005045267443382509
+status:fully_actual,all,120,h90 - h60,iou:impervious,pooled,60,0.011949550187227138
+status:entirely_filled,all,120,h90 - h60,iou:impervious,pooled,211,0.009329817136099256
+status:other,all,120,h90 - h60,iou:impervious,pooled,65,0.008659483081684582
+status:fully_actual,all,120,h90 - h60,iou:soil,pooled,60,0.005238685499067017
+status:entirely_filled,all,120,h90 - h60,iou:soil,pooled,211,0.0031163655850132348
+status:other,all,120,h90 - h60,iou:soil,pooled,65,0.0036098457698970072
+status:fully_actual,all,120,h90 - h60,iou:water,pooled,60,0.004156499699196051
+status:entirely_filled,all,120,h90 - h60,iou:water,pooled,211,0.004293224167774672
+status:other,all,120,h90 - h60,iou:water,pooled,65,0.002804345252250392

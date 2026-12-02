@@ -1,0 +1,60 @@
+{
+ "code": {
+  "commit": "88358f308a9c5627236893a0a464797f34ce3010",
+  "clean": true,
+  "files": {
+   "posts/2026-12-real-days/scripts/real_days_figures.py": "b73e63ed97720f9bc7f5d6a1d996830168cfae32724401091cb5112cc00eef19",
+   "posts/2026-12-real-days/scripts/real_days_build.py": "4252286385e0834d4cdc3e4b60f953f86f0fecd6c67edccf3ed130e1f0cb9dcf",
+   "posts/2026-12-real-days/scripts/real_days_design.py": "d9e71f955b2cec72dcaf6a37536580edd180000b3059ebfa4d9f50f468c6bddf"
+  }
+ },
+ "inputs": {
+  "posts/2026-12-real-days/runs/cell_level.csv": "5aac56f56c973dd289831db2422e561f01c5de629a0fe5108ebdae1cf99b7ca1",
+  "posts/2026-12-real-days/runs/fold_level.csv": "cc20bf0f53a8accd97563ea018ff999a9915d93443f6212f69664f386d6be46a",
+  "posts/2026-12-real-days/runs/analysis.txt": "9b55f848389b31b8b0ececb4131c91762a0c6b9ec68ce6c39e117db3c108a698",
+  "posts/2026-12-real-days/runs/seed_spread.json": "d30aac432893554d5afa60df78720ec6fb66a186d8d884bbc0065bd6b8ea7ee8",
+  "posts/2026-12-real-days/runs/composites.sha256": "9ffe10035f72d3bd78299e9b61ead1a713c8da9161fea0482ef7f3956f8b70fd",
+  "posts/2026-11-gap-filling/runs/windows.csv": "8cd64ef97f06c7c9bb53262e85450ef5cc8397a3e9d65ac3089e945556634765",
+  "posts/2026-11-gap-filling/runs/block_coverage.csv": "25b74b5022e28750ae525f2ec6fe56920d948d99a4196205a1847cec4032868b",
+  "posts/2026-11-gap-filling/runs/label_cells.csv": "a113af7adad386f55944e83d5959018ab20f48ae63ca2b4d316e371226313a4c"
+ },
+ "frame": {
+  "file": "6466_3380_13_2019-12-01.npz",
+  "sha256": "7c51a58ce327d448287e2efdd75e702307a068baaf5bfb5d22cc7c02d186403e",
+  "rule": "most pixels not covered in days 1-30 before the label date, by windows.csv",
+  "pixels_not_covered": {
+   "block_1_30": 793099,
+   "block_31_60": 0,
+   "block_61_90": 0
+  }
+ },
+ "printed": {
+  "h30 - baseline": "+0.006",
+  "h60 - baseline": "+0.015",
+  "h90 - baseline": "+0.021",
+  "h60 - h30": "+0.009",
+  "h90 - h60": "+0.006",
+  "iou:agriculture": "+0.038",
+  "iou:forest_veg": "+0.019",
+  "iou:impervious": "+0.009",
+  "iou:soil": "+0.014",
+  "iou:water": "+0.026",
+  "threshold": "+0.020",
+  "frame": "Renshou, 2019-12-01",
+  "covered:block_1_30": "24%",
+  "covered:block_31_60": "100%",
+  "covered:block_61_90": "100%",
+  "status": "entirely filled in all four quarters"
+ },
+ "outputs": {
+  "01_inputs.png": "fcd8a9f3ab22cbbe9a7355bd0f01ab6e6f9e46de2e89dc8303d3cfce8b8cc915",
+  "02_contrasts.png": "fb3df5c1154abaaad867f82c621d0e918f689b83d67e1e39dc7410d80298007d",
+  "03_classes.png": "b4eede471076b8cbfe477e94c04d2ecac94ef80a5f909b0ce3fe0eea68d4f97a",
+  "04_epochs.png": "b373a22f7217102bf4040d727e8f9cec8d1084c18bf3dd05784a704a19fc91cc"
+ },
+ "software": {
+  "python": "3.11.16",
+  "numpy": "1.26.4",
+  "matplotlib": "3.11.2"
+ }
+}

@@ -1,0 +1,49 @@
+{
+ "expectations": [
+  {
+   "id": "EX1",
+   "statement": "Adding history improves on the baseline: the \u0394mIoU over the baseline is positive for each of H30, H60 and H90.",
+   "met": true,
+   "values": {
+    "h30 - baseline": 0.0061791503742011766,
+    "h60 - baseline": 0.014995133491472247,
+    "h90 - baseline": 0.021272403081728123
+   },
+   "judged": "each > 0",
+   "folds_holding": 4
+  },
+  {
+   "id": "EX2",
+   "statement": "H90's \u0394mIoU over the baseline is at least +0.020.",
+   "met": true,
+   "values": {
+    "h90 - baseline": 0.021272403081728123
+   },
+   "judged": ">= 0.02",
+   "folds_holding": 3
+  },
+  {
+   "id": "EX3",
+   "statement": "The increments diminish as older blocks are added: the first increment is larger than the second, and the second is larger than the third.",
+   "met": false,
+   "values": {
+    "first": 0.0061791503742011766,
+    "second": 0.008815983117271067,
+    "third": 0.0062772695902558765
+   },
+   "judged": "first > second > third",
+   "folds_holding": 0
+  },
+  {
+   "id": "EX4",
+   "statement": "Agriculture and forest_veg each gain at least +0.020 IoU from H90 over the baseline.",
+   "met": false,
+   "values": {
+    "iou:agriculture": 0.037970308545051124,
+    "iou:forest_veg": 0.01891196360665927
+   },
+   "judged": "each >= 0.02",
+   "folds_holding": 2
+  }
+ ]
+}

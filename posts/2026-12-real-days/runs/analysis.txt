@@ -1,0 +1,183 @@
+Post 3: what real days add
+
+84 frames, 336 test quarters; contrasts within each test quarter, averaged over seeds 0, 1 and 2; quarters equal within a fold; the headline is the mean of the four fold values. * marks a contrast of IoU or mIoU whose mean, unrounded, is at least 0.02 in size.
+
+PRIMARY: H90 - Baseline, epoch 120, all test quarters
+contrast          measure                       mean      min     max      sd  positive  NW NE SW SE
+h90 - baseline    miou                        +0.021*  +0.011  +0.028   0.007  4/4      +0.011 +0.028 +0.022 +0.024
+h90 - baseline    iou:agriculture             +0.038*  +0.004  +0.065   0.027  4/4      +0.004 +0.065 +0.052 +0.031
+h90 - baseline    iou:forest_veg              +0.019   +0.009  +0.029   0.009  4/4      +0.009 +0.025 +0.013 +0.029
+h90 - baseline    iou:impervious              +0.009   +0.002  +0.016   0.007  4/4      +0.013 +0.005 +0.002 +0.016
+h90 - baseline    iou:soil                    +0.014   +0.009  +0.021   0.005  4/4      +0.009 +0.021 +0.012 +0.016
+h90 - baseline    iou:water                   +0.026*  +0.022  +0.031   0.004  4/4      +0.022 +0.025 +0.031 +0.027
+
+SECONDARY: every contrast, epoch 120, all test quarters
+contrast          measure                       mean      min     max      sd  positive  NW NE SW SE
+h30 - baseline    miou                        +0.006   +0.005  +0.009   0.002  4/4      +0.009 +0.005 +0.005 +0.006
+h30 - baseline    iou:agriculture             +0.015   +0.011  +0.023   0.006  4/4      +0.023 +0.011 +0.013 +0.013
+h30 - baseline    iou:forest_veg              +0.005   +0.002  +0.010   0.004  4/4      +0.002 +0.003 +0.010 +0.006
+h30 - baseline    iou:impervious              -0.002   -0.010  +0.005   0.006  2/4      +0.005 -0.010 -0.003 +0.002
+h30 - baseline    iou:soil                    +0.006   -0.004  +0.014   0.008  3/4      +0.002 +0.014 -0.004 +0.011
+h30 - baseline    iou:water                   +0.007   -0.002  +0.013   0.007  3/4      +0.013 +0.005 +0.011 -0.002
+h60 - baseline    miou                        +0.015   +0.002  +0.020   0.009  4/4      +0.019 +0.019 +0.020 +0.002
+h60 - baseline    iou:agriculture             +0.031*  -0.005  +0.060   0.028  3/4      +0.024 +0.044 +0.060 -0.005
+h60 - baseline    iou:forest_veg              +0.012   +0.008  +0.015   0.003  4/4      +0.008 +0.014 +0.015 +0.011
+h60 - baseline    iou:impervious              -0.001   -0.009  +0.008   0.008  2/4      +0.008 +0.003 -0.004 -0.009
+h60 - baseline    iou:soil                    +0.011   +0.008  +0.016   0.003  4/4      +0.009 +0.016 +0.010 +0.008
+h60 - baseline    iou:water                   +0.022*  +0.005  +0.047   0.018  4/4      +0.047 +0.016 +0.019 +0.005
+h90 - baseline    miou                        +0.021*  +0.011  +0.028   0.007  4/4      +0.011 +0.028 +0.022 +0.024
+h90 - baseline    iou:agriculture             +0.038*  +0.004  +0.065   0.027  4/4      +0.004 +0.065 +0.052 +0.031
+h90 - baseline    iou:forest_veg              +0.019   +0.009  +0.029   0.009  4/4      +0.009 +0.025 +0.013 +0.029
+h90 - baseline    iou:impervious              +0.009   +0.002  +0.016   0.007  4/4      +0.013 +0.005 +0.002 +0.016
+h90 - baseline    iou:soil                    +0.014   +0.009  +0.021   0.005  4/4      +0.009 +0.021 +0.012 +0.016
+h90 - baseline    iou:water                   +0.026*  +0.022  +0.031   0.004  4/4      +0.022 +0.025 +0.031 +0.027
+h60 - h30         miou                        +0.009   -0.004  +0.015   0.009  3/4      +0.010 +0.014 +0.015 -0.004
+h60 - h30         iou:agriculture             +0.016   -0.018  +0.047   0.030  3/4      +0.001 +0.033 +0.047 -0.018
+h60 - h30         iou:forest_veg              +0.007   +0.005  +0.011   0.003  4/4      +0.006 +0.011 +0.005 +0.005
+h60 - h30         iou:impervious              +0.001   -0.012  +0.013   0.010  2/4      +0.004 +0.013 -0.001 -0.012
+h60 - h30         iou:soil                    +0.005   -0.003  +0.015   0.008  3/4      +0.007 +0.002 +0.015 -0.003
+h60 - h30         iou:water                   +0.015   +0.007  +0.035   0.013  4/4      +0.035 +0.011 +0.008 +0.007
+h90 - h60         miou                        +0.006   -0.008  +0.021   0.012  3/4      -0.008 +0.010 +0.002 +0.021
+h90 - h60         iou:agriculture             +0.007   -0.020  +0.035   0.026  2/4      -0.020 +0.022 -0.008 +0.035
+h90 - h60         iou:forest_veg              +0.007   -0.001  +0.018   0.009  3/4      +0.001 +0.011 -0.001 +0.018
+h90 - h60         iou:impervious              +0.010   +0.002  +0.025   0.011  4/4      +0.005 +0.002 +0.006 +0.025
+h90 - h60         iou:soil                    +0.004   -0.000  +0.008   0.004  3/4      -0.000 +0.005 +0.002 +0.008
+h90 - h60         iou:water                   +0.004   -0.026  +0.021   0.021  3/4      -0.026 +0.009 +0.011 +0.021
+
+Confusion rates by arm and their differences, epoch 120
+contrast          measure                       mean      min     max      sd  positive  NW NE SW SE
+baseline          rate:agriculture_to_forest_veg  +0.321   +0.233  +0.419   0.078  4/4      +0.338 +0.294 +0.419 +0.233
+baseline          rate:forest_veg_to_agriculture  +0.123   +0.068  +0.154   0.038  4/4      +0.141 +0.154 +0.068 +0.128
+h30               rate:agriculture_to_forest_veg  +0.312   +0.233  +0.396   0.067  4/4      +0.317 +0.304 +0.396 +0.233
+h30               rate:forest_veg_to_agriculture  +0.116   +0.052  +0.146   0.044  4/4      +0.146 +0.146 +0.052 +0.121
+h60               rate:agriculture_to_forest_veg  +0.296   +0.229  +0.365   0.056  4/4      +0.305 +0.286 +0.365 +0.229
+h60               rate:forest_veg_to_agriculture  +0.121   +0.080  +0.149   0.031  4/4      +0.149 +0.141 +0.080 +0.114
+h90               rate:agriculture_to_forest_veg  +0.301   +0.216  +0.392   0.074  4/4      +0.319 +0.279 +0.392 +0.216
+h90               rate:forest_veg_to_agriculture  +0.112   +0.066  +0.133   0.031  4/4      +0.132 +0.133 +0.066 +0.118
+h30 - baseline    rate:agriculture_to_forest_veg  -0.009   -0.022  +0.010   0.016  2/4      -0.022 +0.010 -0.022 +0.000
+h30 - baseline    rate:forest_veg_to_agriculture  -0.007   -0.016  +0.005   0.009  1/4      +0.005 -0.008 -0.016 -0.008
+h60 - baseline    rate:agriculture_to_forest_veg  -0.025   -0.054  -0.004   0.024  0/4      -0.033 -0.008 -0.054 -0.004
+h60 - baseline    rate:forest_veg_to_agriculture  -0.002   -0.014  +0.012   0.014  2/4      +0.008 -0.014 +0.012 -0.014
+h90 - baseline    rate:agriculture_to_forest_veg  -0.019   -0.027  -0.015   0.005  0/4      -0.020 -0.015 -0.027 -0.016
+h90 - baseline    rate:forest_veg_to_agriculture  -0.011   -0.022  -0.002   0.008  0/4      -0.009 -0.022 -0.002 -0.010
+h60 - h30         rate:agriculture_to_forest_veg  -0.016   -0.032  -0.004   0.012  0/4      -0.011 -0.018 -0.032 -0.004
+h60 - h30         rate:forest_veg_to_agriculture  +0.005   -0.006  +0.028   0.016  2/4      +0.002 -0.006 +0.028 -0.006
+h90 - h60         rate:agriculture_to_forest_veg  +0.005   -0.013  +0.027   0.019  2/4      +0.013 -0.008 +0.027 -0.013
+h90 - h60         rate:forest_veg_to_agriculture  -0.009   -0.016  +0.004   0.009  1/4      -0.016 -0.008 -0.014 +0.004
+
+SENSITIVITY: epoch 20, all test quarters
+contrast          measure                       mean      min     max      sd  positive  NW NE SW SE
+h30 - baseline    miou                        +0.002   -0.002  +0.007   0.004  3/4      +0.007 -0.002 +0.002 +0.002
+h60 - baseline    miou                        +0.006   -0.005  +0.014   0.008  3/4      +0.008 +0.009 -0.005 +0.014
+h90 - baseline    miou                        +0.016   +0.008  +0.026   0.008  4/4      +0.017 +0.013 +0.008 +0.026
+h60 - h30         miou                        +0.004   -0.008  +0.012   0.009  3/4      +0.001 +0.011 -0.008 +0.012
+h90 - h60         miou                        +0.010   +0.004  +0.013   0.004  4/4      +0.009 +0.004 +0.013 +0.012
+
+SENSITIVITY: epoch 40, all test quarters
+contrast          measure                       mean      min     max      sd  positive  NW NE SW SE
+h30 - baseline    miou                        +0.003   -0.007  +0.008   0.007  3/4      +0.004 +0.008 +0.006 -0.007
+h60 - baseline    miou                        +0.010   +0.004  +0.013   0.004  4/4      +0.004 +0.013 +0.008 +0.013
+h90 - baseline    miou                        +0.018   +0.015  +0.027   0.006  4/4      +0.016 +0.015 +0.015 +0.027
+h60 - h30         miou                        +0.007   -0.000  +0.020   0.009  3/4      -0.000 +0.005 +0.003 +0.020
+h90 - h60         miou                        +0.009   +0.002  +0.014   0.006  4/4      +0.013 +0.002 +0.006 +0.014
+
+SENSITIVITY: epoch 80, all test quarters
+contrast          measure                       mean      min     max      sd  positive  NW NE SW SE
+h30 - baseline    miou                        +0.005   +0.002  +0.010   0.004  4/4      +0.010 +0.002 +0.004 +0.002
+h60 - baseline    miou                        +0.010   +0.004  +0.018   0.007  4/4      +0.018 +0.004 +0.014 +0.004
+h90 - baseline    miou                        +0.024*  +0.022  +0.025   0.001  4/4      +0.025 +0.023 +0.024 +0.022
+h60 - h30         miou                        +0.005   +0.002  +0.010   0.004  4/4      +0.007 +0.002 +0.010 +0.002
+h90 - h60         miou                        +0.014   +0.007  +0.019   0.006  4/4      +0.007 +0.019 +0.010 +0.018
+
+SENSITIVITY: the 269 test quarters covered in all three blocks, epoch 120
+contrast          measure                       mean      min     max      sd  positive  NW NE SW SE
+h30 - baseline    miou                        +0.007   +0.004  +0.011   0.003  4/4      +0.011 +0.004 +0.005 +0.007
+h30 - baseline    iou:agriculture             +0.014   +0.007  +0.025   0.008  4/4      +0.025 +0.009 +0.007 +0.016
+h30 - baseline    iou:forest_veg              +0.007   +0.002  +0.014   0.005  4/4      +0.002 +0.004 +0.014 +0.008
+h30 - baseline    iou:impervious              -0.001   -0.009  +0.007   0.007  2/4      +0.007 -0.009 -0.003 +0.004
+h30 - baseline    iou:soil                    +0.006   -0.005  +0.014   0.008  3/4      +0.003 +0.014 -0.005 +0.012
+h30 - baseline    iou:water                   +0.008   -0.005  +0.016   0.009  3/4      +0.016 +0.005 +0.014 -0.005
+h60 - baseline    miou                        +0.016   +0.003  +0.021   0.009  4/4      +0.021 +0.020 +0.020 +0.003
+h60 - baseline    iou:agriculture             +0.030*  -0.002  +0.054   0.025  3/4      +0.022 +0.045 +0.054 -0.002
+h60 - baseline    iou:forest_veg              +0.014   +0.010  +0.016   0.002  4/4      +0.010 +0.016 +0.013 +0.015
+h60 - baseline    iou:impervious              +0.001   -0.009  +0.010   0.008  2/4      +0.010 +0.005 -0.001 -0.009
+h60 - baseline    iou:soil                    +0.012   +0.009  +0.016   0.003  4/4      +0.011 +0.016 +0.010 +0.009
+h60 - baseline    iou:water                   +0.024*  +0.004  +0.053   0.021  4/4      +0.053 +0.017 +0.023 +0.004
+h90 - baseline    miou                        +0.022*  +0.014  +0.030   0.007  4/4      +0.014 +0.030 +0.021 +0.025
+h90 - baseline    iou:agriculture             +0.038*  +0.004  +0.068   0.027  4/4      +0.004 +0.068 +0.049 +0.033
+h90 - baseline    iou:forest_veg              +0.019   +0.010  +0.030   0.010  4/4      +0.010 +0.026 +0.011 +0.030
+h90 - baseline    iou:impervious              +0.010   -0.001  +0.018   0.009  3/4      +0.017 +0.006 -0.001 +0.018
+h90 - baseline    iou:soil                    +0.015   +0.008  +0.022   0.006  4/4      +0.008 +0.022 +0.012 +0.016
+h90 - baseline    iou:water                   +0.029*  +0.027  +0.032   0.003  4/4      +0.029 +0.027 +0.032 +0.027
+h60 - h30         miou                        +0.009   -0.004  +0.015   0.009  3/4      +0.011 +0.015 +0.015 -0.004
+h60 - h30         iou:agriculture             +0.016   -0.018  +0.047   0.031  2/4      -0.003 +0.036 +0.047 -0.018
+h60 - h30         iou:forest_veg              +0.007   -0.000  +0.012   0.005  3/4      +0.008 +0.012 -0.000 +0.007
+h60 - h30         iou:impervious              +0.002   -0.013  +0.014   0.011  3/4      +0.003 +0.014 +0.002 -0.013
+h60 - h30         iou:soil                    +0.006   -0.003  +0.015   0.008  3/4      +0.008 +0.002 +0.015 -0.003
+h60 - h30         iou:water                   +0.017   +0.009  +0.037   0.014  4/4      +0.037 +0.012 +0.009 +0.009
+h90 - h60         miou                        +0.006   -0.008  +0.021   0.013  3/4      -0.008 +0.010 +0.001 +0.021
+h90 - h60         iou:agriculture             +0.008   -0.018  +0.036   0.025  2/4      -0.018 +0.022 -0.006 +0.036
+h90 - h60         iou:forest_veg              +0.006   -0.002  +0.015   0.009  2/4      -0.000 +0.011 -0.002 +0.015
+h90 - h60         iou:impervious              +0.009   +0.000  +0.027   0.012  4/4      +0.007 +0.001 +0.000 +0.027
+h90 - h60         iou:soil                    +0.003   -0.003  +0.007   0.004  3/4      -0.003 +0.006 +0.002 +0.007
+h90 - h60         iou:water                   +0.004   -0.024  +0.022   0.020  3/4      -0.024 +0.010 +0.009 +0.022
+
+quarters covered in all three blocks by fold: {'NW': 69, 'NE': 72, 'SW': 57, 'SE': 71}
+
+SENSITIVITY: pooled confusion, epoch 120
+h30 - baseline    miou                      mean +0.004  folds +0.009 +0.000 +0.000 +0.008
+h30 - baseline    iou:agriculture           mean +0.006  folds +0.011 -0.008 -0.006 +0.026
+h30 - baseline    iou:forest_veg            mean +0.004  folds +0.004 +0.001 +0.006 +0.006
+h30 - baseline    iou:impervious            mean -0.002  folds +0.004 -0.008 -0.006 +0.003
+h30 - baseline    iou:soil                  mean +0.004  folds +0.004 +0.010 -0.005 +0.008
+h30 - baseline    iou:water                 mean +0.009  folds +0.021 +0.006 +0.013 -0.004
+h60 - baseline    miou                      mean +0.014  folds +0.023 +0.012 +0.023 -0.002
+h60 - baseline    iou:agriculture           mean +0.016  folds +0.012 +0.015 +0.056 -0.018
+h60 - baseline    iou:forest_veg            mean +0.011  folds +0.011 +0.009 +0.018 +0.006
+h60 - baseline    iou:impervious            mean +0.000  folds +0.007 +0.003 +0.000 -0.009
+h60 - baseline    iou:soil                  mean +0.010  folds +0.009 +0.013 +0.010 +0.009
+h60 - baseline    iou:water                 mean +0.032  folds +0.075 +0.018 +0.029 +0.005
+h90 - baseline    miou                      mean +0.018  folds +0.009 +0.018 +0.022 +0.023
+h90 - baseline    iou:agriculture           mean +0.017  folds -0.035 +0.029 +0.041 +0.034
+h90 - baseline    iou:forest_veg            mean +0.015  folds +0.007 +0.017 +0.014 +0.020
+h90 - baseline    iou:impervious            mean +0.010  folds +0.011 +0.005 +0.002 +0.022
+h90 - baseline    iou:soil                  mean +0.010  folds +0.005 +0.014 +0.009 +0.012
+h90 - baseline    iou:water                 mean +0.038  folds +0.055 +0.027 +0.042 +0.027
+h60 - h30         miou                      mean +0.010  folds +0.014 +0.012 +0.022 -0.010
+h60 - h30         iou:agriculture           mean +0.010  folds +0.001 +0.023 +0.062 -0.045
+h60 - h30         iou:forest_veg            mean +0.007  folds +0.008 +0.009 +0.011 +0.001
+h60 - h30         iou:impervious            mean +0.002  folds +0.004 +0.011 +0.006 -0.013
+h60 - h30         iou:soil                  mean +0.006  folds +0.005 +0.003 +0.016 +0.001
+h60 - h30         iou:water                 mean +0.023  folds +0.055 +0.012 +0.016 +0.008
+h90 - h60         miou                      mean +0.004  folds -0.015 +0.007 -0.001 +0.025
+h90 - h60         iou:agriculture           mean +0.001  folds -0.048 +0.014 -0.015 +0.053
+h90 - h60         iou:forest_veg            mean +0.003  folds -0.005 +0.008 -0.004 +0.014
+h90 - h60         iou:impervious            mean +0.010  folds +0.004 +0.002 +0.002 +0.031
+h90 - h60         iou:soil                  mean -0.000  folds -0.004 +0.001 -0.001 +0.004
+h90 - h60         iou:water                 mean +0.006  folds -0.021 +0.009 +0.013 +0.022
+
+DESCRIPTIVE: by label-date status, epoch 120, pooled across folds
+h30 - baseline    fully_actual       +0.005  n  60  by fold {'NW': 13, 'NE': 17, 'SW': 15, 'SE': 15}  by place {'Renshou': 8, 'Fengcheng': 19, 'Yangzhou': 13, 'Andong': 20}
+h30 - baseline    entirely_filled    +0.005  n 211  by fold {'NW': 53, 'NE': 53, 'SW': 51, 'SE': 54}  by place {'Renshou': 64, 'Fengcheng': 55, 'Yangzhou': 58, 'Andong': 34}
+h30 - baseline    other              +0.010  n  65  by fold {'NW': 18, 'NE': 14, 'SW': 18, 'SE': 15}  by place {'Renshou': 12, 'Fengcheng': 10, 'Yangzhou': 13, 'Andong': 30}
+h60 - baseline    fully_actual       +0.013  n  60  by fold {'NW': 13, 'NE': 17, 'SW': 15, 'SE': 15}  by place {'Renshou': 8, 'Fengcheng': 19, 'Yangzhou': 13, 'Andong': 20}
+h60 - baseline    entirely_filled    +0.015  n 211  by fold {'NW': 53, 'NE': 53, 'SW': 51, 'SE': 54}  by place {'Renshou': 64, 'Fengcheng': 55, 'Yangzhou': 58, 'Andong': 34}
+h60 - baseline    other              +0.018  n  65  by fold {'NW': 18, 'NE': 14, 'SW': 18, 'SE': 15}  by place {'Renshou': 12, 'Fengcheng': 10, 'Yangzhou': 13, 'Andong': 30}
+h90 - baseline    fully_actual       +0.021  n  60  by fold {'NW': 13, 'NE': 17, 'SW': 15, 'SE': 15}  by place {'Renshou': 8, 'Fengcheng': 19, 'Yangzhou': 13, 'Andong': 20}
+h90 - baseline    entirely_filled    +0.021  n 211  by fold {'NW': 53, 'NE': 53, 'SW': 51, 'SE': 54}  by place {'Renshou': 64, 'Fengcheng': 55, 'Yangzhou': 58, 'Andong': 34}
+h90 - baseline    other              +0.023  n  65  by fold {'NW': 18, 'NE': 14, 'SW': 18, 'SE': 15}  by place {'Renshou': 12, 'Fengcheng': 10, 'Yangzhou': 13, 'Andong': 30}
+h60 - h30         fully_actual       +0.007  n  60  by fold {'NW': 13, 'NE': 17, 'SW': 15, 'SE': 15}  by place {'Renshou': 8, 'Fengcheng': 19, 'Yangzhou': 13, 'Andong': 20}
+h60 - h30         entirely_filled    +0.009  n 211  by fold {'NW': 53, 'NE': 53, 'SW': 51, 'SE': 54}  by place {'Renshou': 64, 'Fengcheng': 55, 'Yangzhou': 58, 'Andong': 34}
+h60 - h30         other              +0.009  n  65  by fold {'NW': 18, 'NE': 14, 'SW': 18, 'SE': 15}  by place {'Renshou': 12, 'Fengcheng': 10, 'Yangzhou': 13, 'Andong': 30}
+h90 - h60         fully_actual       +0.008  n  60  by fold {'NW': 13, 'NE': 17, 'SW': 15, 'SE': 15}  by place {'Renshou': 8, 'Fengcheng': 19, 'Yangzhou': 13, 'Andong': 20}
+h90 - h60         entirely_filled    +0.006  n 211  by fold {'NW': 53, 'NE': 53, 'SW': 51, 'SE': 54}  by place {'Renshou': 64, 'Fengcheng': 55, 'Yangzhou': 58, 'Andong': 34}
+h90 - h60         other              +0.005  n  65  by fold {'NW': 18, 'NE': 14, 'SW': 18, 'SE': 15}  by place {'Renshou': 12, 'Fengcheng': 10, 'Yangzhou': 13, 'Andong': 30}
+
+EXPECTATIONS, epoch 120, judged on unrounded fold means
+EX1: met (h30 - baseline 0.0061791503742011766, h60 - baseline 0.014995133491472247, h90 - baseline 0.021272403081728123; each > 0; holds in 4 of 4 folds)
+EX2: met (h90 - baseline 0.021272403081728123; >= 0.02; holds in 3 of 4 folds)
+EX3: not met (first 0.0061791503742011766, second 0.008815983117271067, third 0.0062772695902558765; first > second > third; holds in 0 of 4 folds)
+EX4: not met (iou:agriculture 0.037970308545051124, iou:forest_veg 0.01891196360665927; each >= 0.02; holds in 2 of 4 folds)
+
+increments against H90 - Baseline: largest difference 1.1e-16
+checks: R10 passed, R11 passed, R12 passed

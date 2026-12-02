@@ -1,0 +1,19 @@
+# The environment the post's build, runs and figures used (as runs/composite_audit.json, the
+# run records runs/*_s*.json and figures/figures.json record them; torchvision is the release
+# paired with torch 2.4.1). conda env create -f environment.yml, then
+# conda activate geoaiwatch-real-days, then python -m pip install -e ".[test]" from the
+# repository root. The notebook and the README's first two steps use no PyTorch.
+name: geoaiwatch-real-days
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - numpy=1.26.4
+  - rasterio=1.4.4
+  - matplotlib=3.11.2
+  - pip
+  - pip:
+      - --extra-index-url https://download.pytorch.org/whl/cu124
+      - torch==2.4.1
+      - torchvision==0.19.1
+      - segmentation-models-pytorch==0.3.4

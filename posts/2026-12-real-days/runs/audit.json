@@ -1,0 +1,69 @@
+{
+ "plan": {
+  "plan": "d174849880c07a9eb278f3d719960c01d0716db3c3eaf4f702c4f753818c92b0",
+  "amendments": "b1869868efe765002d10f5a0b265cb76435bdc15acd97a11ba0889ad578a2d57"
+ },
+ "code": {
+  "commit": "0728a7a6cf6006880ac0f6dec236e5687207db0f",
+  "clean": true,
+  "files": {
+   "posts/2026-12-real-days/scripts/real_days_analysis.py": "e3a29e279f2edb07840303c8d3bee0947d598d2f153cb6f3da85d73e5c752584",
+   "posts/2026-12-real-days/scripts/real_days_build.py": "4252286385e0834d4cdc3e4b60f953f86f0fecd6c67edccf3ed130e1f0cb9dcf",
+   "posts/2026-12-real-days/scripts/real_days_design.py": "d9e71f955b2cec72dcaf6a37536580edd180000b3059ebfa4d9f50f468c6bddf",
+   "src/geoaiwatch/__init__.py": "0eed6845223eedf2ff8742f9cc95552d915cbbe737db389d659c3809b78c6c1f",
+   "src/geoaiwatch/config.py": "253b1fa247445d33e19d76137d56c1dbdc347714930945f1de66946601625846",
+   "src/geoaiwatch/labels.py": "37b5e4ea9dd6d1922a26d39513e6bf4fa1c42aa65b711d22139eca7782057cf4"
+  }
+ },
+ "commits": {
+  "build": "3de5e7e5544cd520840a584c59d311b0eb3a72bc",
+  "training": "3b9a55e27518c26f0b3033b8d49146d420c3ffa0",
+  "analysis": "0728a7a6cf6006880ac0f6dec236e5687207db0f"
+ },
+ "launcher": "7d95e64969a6c561998637b0f95d3d0e6867c457d0dfb05728077454eead7db7",
+ "software": {
+  "python": "3.11.16",
+  "numpy": "1.26.4",
+  "rasterio": "1.4.4",
+  "gdal": "3.12.3"
+ },
+ "checks": {
+  "R10": "passed",
+  "R11": "passed",
+  "R12": "passed"
+ },
+ "references": {
+  "windows": "8cd64ef97f06c7c9bb53262e85450ef5cc8397a3e9d65ac3089e945556634765",
+  "block_coverage": "25b74b5022e28750ae525f2ec6fe56920d948d99a4196205a1847cec4032868b",
+  "label_cells": "a113af7adad386f55944e83d5959018ab20f48ae63ca2b4d316e371226313a4c",
+  "screen_result": "ccc9bba8be46eb5fb8ce00120e813f7e69cf6a08ba131a6750ed761557c3b66e"
+ },
+ "composites_sha256": "9ffe10035f72d3bd78299e9b61ead1a713c8da9161fea0482ef7f3956f8b70fd",
+ "inputs_sha256": "f38ae65bec3dc005f281a1f0c5fafd381ad68927e8528d059989d89e886446c3",
+ "composite_audit_sha256": "66f99c626c89dadf3cf3424f41b8d4a3a82a8dc8f1ac8dbd96823556a42e6724",
+ "runs": {
+  "NW_s0.json": "50d477ef419597b1a03f72bec2bf92145d90544ecc8aacd5bf4597d7e422db53",
+  "NW_s1.json": "c6eb018d3b6ab2b40e2b65840664d6bd16910ef9817729b3ac0844e9fd617f1a",
+  "NW_s2.json": "905ae7df7b5d1bed8c5d86e1f6bb5180a0d88bc69567b17e8ed8903334c86481",
+  "NE_s0.json": "fd9bea8ba1d72fc3c382b265a76c007d76d90de7d544c741371ff5607bd9683f",
+  "NE_s1.json": "5fbcef66406f984bb30ce049b3a65c0f999c43ada9fef9b9f181f3c41839a778",
+  "NE_s2.json": "0dd41523b0408016214fd63264f8bbe98fc1ab285930be3bc23fe9c0606f2961",
+  "SW_s0.json": "fc8d9c345eaf448fe333bd6573838e6e5f50427ee4015f5e4585f58b89dc8f70",
+  "SW_s1.json": "fe6f8ce17094d8bf1eb9d84fa0caa39388f94e62cd04ce5c1e9e5cb360f4279f",
+  "SW_s2.json": "23d7f32494d15c5e97e8eb10be58cf2a108900613abfe5b51d9087b252240941",
+  "SE_s0.json": "e297ea5e5bf9148231e6e9a7025ff2c58c94130f55c146988a0fa26d70034c75",
+  "SE_s1.json": "d824d68f2487fa07eb73064c043e528b78efe5d385a1e7d340c4cce0787a2620",
+  "SE_s2.json": "33d2f7817e35c343cf6168a3aa76eb9a314bb3c120987b919c9e4217156f55ae"
+ },
+ "gpu": "NVIDIA A100-SXM4-80GB",
+ "training_code": {
+  "posts/2026-12-real-days/scripts/real_days_build.py": "4252286385e0834d4cdc3e4b60f953f86f0fecd6c67edccf3ed130e1f0cb9dcf",
+  "posts/2026-12-real-days/scripts/real_days_design.py": "d9e71f955b2cec72dcaf6a37536580edd180000b3059ebfa4d9f50f468c6bddf",
+  "posts/2026-12-real-days/scripts/real_days_train.py": "f042b75368ca31fa4c535037f8d94b081cd289a36177f810d0bc8aaf9db1b8cd",
+  "src/geoaiwatch/__init__.py": "0eed6845223eedf2ff8742f9cc95552d915cbbe737db389d659c3809b78c6c1f",
+  "src/geoaiwatch/config.py": "253b1fa247445d33e19d76137d56c1dbdc347714930945f1de66946601625846",
+  "src/geoaiwatch/labels.py": "37b5e4ea9dd6d1922a26d39513e6bf4fa1c42aa65b711d22139eca7782057cf4"
+ },
+ "increments_largest_difference": 1.1102230246251565e-16,
+ "seconds": 5.9
+}

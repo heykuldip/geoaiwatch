@@ -1,6 +1,6 @@
 # Back in the days
 
-[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/heykuldip/geoaiwatch/blob/2026-12-real-days/posts/2026-12-real-days/real_days.ipynb)
+[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/heykuldip/geoaiwatch/blob/2026-12-real-days/posts/2026-12-real-days/real_days.ipynb) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24793306.svg)](https://doi.org/10.5281/zenodo.24793306)
 
 Code and results for the [GeoAI Watch post](https://www.geoaiwatch.com/p/back-in-the-days) of December 2026. At the four places of the [near-infrared post](../2026-11-near-infrared), it asks whether a history of real observations improves that post's land-cover model beyond the image of the label date, and how the gain changes as older months are added. Four models train from the same batches: the label-date image alone, and with monthly composites of the fully-actual days, as the [gap-filling post](../2026-11-gap-filling) counted them, from one, two or three 30-day blocks before it. [`METHOD.md`](METHOD.md) has the full method, what was fixed in advance and in what order, the expectations and how each fared, and where each number in the post comes from.
 
@@ -89,6 +89,6 @@ From the repository root:
 
 `environment.yml` pins the versions the build, the runs and the figures used.
 
-To cite this post's code and results: Atwal, K. S. (2026). *geoaiwatch: code and results for the GeoAI Watch posts* (version 2026-12-real-days). Zenodo.
+To cite this post's code and results: Atwal, K. S. (2026). *geoaiwatch: code and results for the GeoAI Watch posts* (version 2026-12-real-days). Zenodo. https://doi.org/10.5281/zenodo.24793306
 
 Computing resources were provided by the Office of Research Computing at George Mason University (https://orc.gmu.edu).

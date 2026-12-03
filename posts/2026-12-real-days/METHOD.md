@@ -31,7 +31,7 @@ One network takes 19 channels: the label date's red, green, blue and NIR, then, 
 | H60 | [1, 30], [31, 60] | 14 |
 | H90 | [1, 30], [31, 60], [61, 90] | 19 |
 
-A model's unused channels are 0 in every pixel after normalization, so each model's input is H90's with the channels after its own set to 0. Where a pixel isn't covered in a block, the composite's bands are 0 after normalization and its mask 0: masked, not filled. Every model takes the label date's PF-SR as the benchmark gives it, gap-filled pixels included. Of the labeled pixels of the 84 frames, 3% have no fully-actual day in block [1, 30], 2% in [31, 60] and 1% in [61, 90]; by class, from 1% to 3% in the first block (`runs/coverage_by_class.csv`).
+A model's unused channels are 0 in every pixel after normalization, so each model's input is H90's with the channels after its own set to 0. Where a pixel isn't covered in a block, the composite's bands are 0 after normalization and its mask 0: masked, not filled. Every model takes the label date's PF-SR as the benchmark gives it, gap-filled pixels included. The label date is the date a label describes, not a cutoff for the information in the inputs: fully actual means not gap-filled by the test above, not raw, and only the history is limited to days before the label date, which reduces look-ahead without removing it (*Limits*). Of the labeled pixels of the 84 frames, 3% have no fully-actual day in block [1, 30], 2% in [31, 60] and 1% in [61, 90]; by class, from 1% to 3% in the first block (`runs/coverage_by_class.csv`).
 
 ## The models and their training
 
@@ -122,7 +122,7 @@ Figure 1 shows one frame's inputs: the label-date image and the three composites
 
 | Number or statement in the post | Where |
 |---|---|
-| 211 of 336 test tiles entirely filled; 60 fully actual, 65 the rest | `runs/cell_level.csv`, `status`; `analysis.txt`, *DESCRIPTIVE* |
+| 211 of 336 test tiles entirely filled; 60 fully actual, 65 the rest | `runs/cell_level.csv`, `status`; `analysis.txt`, descriptive |
 | 3% and 1% of labeled pixels with no fully-actual day | `runs/coverage_by_class.csv`, summed over classes in each block |
 | 84 images, 21 a place; 12 runs | `runs/audit.json`; the 12 `runs/<fold>_s<seed>.json` |
 | Figure 1: Renshou 2019-12-01, 24% covered in the most recent month, all in the two before, entirely filled | `figures/figures.json`, `frame` and `printed`; the gap-filling post's `runs/windows.csv` and `label_cells.csv` |
@@ -131,10 +131,10 @@ Figure 1 shows one frame's inputs: the label-date image and the three composites
 | +0.022 in 269 quarters; +0.018 pooled | `runs/analysis.txt`, sensitivities |
 | A standard deviation of 0.018; −0.010; 11 of 12 | `runs/seed_spread.json` |
 | +0.006, +0.009, +0.006; no fold in the expected order; the oldest month negative in all three NW seeds | `runs/analysis.txt`; `expectations.json`, EX3; `seed_spread.json` |
-| +0.038, +0.026, +0.019, +0.014, +0.009; +0.017 and −0.035 pooled | `runs/analysis.txt`; `fold_level.csv` |
+| Pooled: +0.038, +0.017, +0.015, +0.010, +0.010, positive in every fold but agriculture's NW (−0.035); by the tile average: +0.038, +0.026, +0.019, +0.014, +0.009 | `runs/analysis.txt`; `fold_level.csv` |
 | 32% to 30%; 12% to 11% | `runs/analysis.txt`, confusion rates |
 | +0.016, +0.018, +0.024; +0.010, +0.009, +0.014; +0.002 to +0.005 | `runs/analysis.txt`, sensitivities by epoch |
-| +0.021, +0.021, +0.023; 60, 211, 65; 64 and 34 of 84 | `runs/analysis.txt`, *DESCRIPTIVE* |
+| +0.021, +0.021, +0.023; 60, 211, 65; 64 and 34 of 84 | `runs/analysis.txt`, descriptive |
 | What the specification says | [*Planet Fusion Monitoring Technical Specification*](https://web.archive.org/web/20220111190640/https://assets.planet.com/docs/Planet_fusion_specification_March_2021.pdf), version 1.0.0-beta.3, March 2021: Table 3, Table 5, §3.2, §4.3, §4.4, §4.5 and §4.7 |
 
 ## Licences

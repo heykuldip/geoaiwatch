@@ -1,6 +1,6 @@
 # geoaiwatch
 
-[![checks](https://github.com/heykuldip/geoaiwatch/actions/workflows/ci.yml/badge.svg)](https://github.com/heykuldip/geoaiwatch/actions/workflows/ci.yml) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24179266.svg)](https://doi.org/10.5281/zenodo.24179266) [![Latest post](https://img.shields.io/badge/latest%20post-Filling%20in%20the%20days-blue)](https://www.geoaiwatch.com/p/filling-in-the-days)
+[![checks](https://github.com/heykuldip/geoaiwatch/actions/workflows/ci.yml/badge.svg)](https://github.com/heykuldip/geoaiwatch/actions/workflows/ci.yml) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24179266.svg)](https://doi.org/10.5281/zenodo.24179266) [![Latest post](https://img.shields.io/badge/latest%20post-Back%20in%20the%20days-blue)](https://www.geoaiwatch.com/p/back-in-the-days)
 
 Code and results behind the posts on [GeoAI Watch](https://www.geoaiwatch.com), a blog about what satellite imagery and AI can and can't tell us. Each post has its own folder and a tag from the day it went out, so every number in a post can be traced to the code and results it came from.
 
@@ -8,6 +8,7 @@ Code and results behind the posts on [GeoAI Watch](https://www.geoaiwatch.com), 
 |---|---|
 | [A colorful illusion: the invisible color that finds water](https://www.geoaiwatch.com/p/a-colorful-illusion-the-invisible) (November 2026) | [`posts/2026-11-near-infrared`](posts/2026-11-near-infrared) |
 | [Filling in the days: one pixel at a time](https://www.geoaiwatch.com/p/filling-in-the-days) (November 2026) | [`posts/2026-11-gap-filling`](posts/2026-11-gap-filling) |
+| [Back in the days: what satellite history adds to land-cover mapping](https://www.geoaiwatch.com/p/back-in-the-days) (December 2026) | [`posts/2026-12-real-days`](posts/2026-12-real-days) |
 
 ## Layout
 

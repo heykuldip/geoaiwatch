@@ -8,6 +8,7 @@ as whole percentages. Folds run NW, NE, SW, SE, and places Renshou, Fengcheng, Y
 """
 import hashlib
 import json
+import re
 from pathlib import Path
 
 import pandas as pd
@@ -154,6 +155,39 @@ def test_history_against_the_baseline(cells, folds, expectations):
     assert d3(ex2["values"]["h90 - baseline"]) == "+0.021"
 
 
+def test_the_baseline_level(cells):
+    """The post's scale for the gain: the baseline's and H90's mIoU at epoch 120, each quarter's
+    three seeds averaged, quarters weighted equally within a fold, then the four folds' mean."""
+    d = cells[cells.epoch == 120]
+    level = d.groupby(QUARTER + ["arm"]).miou.mean().groupby(["fold", "arm"]).mean().unstack()
+    level = level.loc[FOLDS]
+    assert (f"{level.baseline.mean():.3f}", f"{level.h90.mean():.3f}") == ("0.464", "0.485")
+    gain = fold_values(cells, "h90", "baseline", "miou", 120).mean()
+    assert abs((level.h90 - level.baseline).mean() - gain) < 1e-12
+
+
+def test_tables_md_worked_filter(folds):
+    """TABLES.md's example: the primary's four fold rows in fold_level.csv and their mean."""
+    r = recorded(folds, "h90 - baseline", "miou", 120)
+    assert len(r) == 4 and f"{r.mean():.5f}" == "0.02127" and d3(r.mean()) == "+0.021"
+
+
+@pytest.mark.skipif(not (POST / "TABLES.md").exists(), reason="TABLES.md is in the public tree")
+def test_tables_md_names_each_tables_columns(cells, folds):
+    """Every column a bullet of TABLES.md names, before its first colon, is in that table."""
+    text = (POST / "TABLES.md").read_text(encoding="utf-8")
+    for table, frame in (("cell_level.csv", cells), ("fold_level.csv", folds)):
+        section = text.split(f"## `{table}`")[1].split("\n## ")[0]
+        named = set()
+        for line in section.splitlines():
+            if line.startswith("- "):
+                lead = line[2:].split(": ")[0]
+                for name in re.findall(r"`([a-z_0-9<>]+)`", lead):
+                    named |= {name.replace("<class>", c) for c in CLASSES} \
+                        if "<class>" in name else {name}
+        assert named and named <= set(frame.columns), (table, sorted(named - set(frame.columns)))
+
+
 def test_the_sensitivities(cells, folds):
     by_epoch = [checked(cells, folds, "h90", "baseline", "miou", ep) for ep in (20, 40, 80)]
     assert [d3(v.mean()) for v in by_epoch] == ["+0.016", "+0.018", "+0.024"]
@@ -207,6 +241,7 @@ def test_by_class(cells, folds, expectations):
     assert [d3(p[c].mean()) for c in CLASSES] == ["+0.017", "+0.015", "+0.010", "+0.010",
                                                    "+0.038"]
     assert [d3(x) for x in p["agriculture"]] == [f"{MINUS}0.035", "+0.029", "+0.041", "+0.034"]
+    assert [int((p[c] > 0).sum()) for c in CLASSES] == [3, 4, 4, 4, 4]   # the post leads with these
     rows = cells.covered_all.astype(str).str.lower() == "true"
     covered = [checked(cells, folds, "h90", "baseline", f"iou_{c}", 120, rows,
                        "covered_all").mean() for c in CLASSES]

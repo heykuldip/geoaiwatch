@@ -1,0 +1,133 @@
+{
+ "step": "count",
+ "code": {
+  "commit": "da4383d4f02d89fe51343c9a9721ad57cf929828",
+  "clean": true,
+  "files": {
+   "posts/2026-12-pixels-or-colors/scripts/s2_availability.py": "5e40182e099c6bf4e9eae3f9ba7d0be8c184c8f7d2791ad6beb5155a7086ff59",
+   "src/geoaiwatch/__init__.py": "0eed6845223eedf2ff8742f9cc95552d915cbbe737db389d659c3809b78c6c1f",
+   "src/geoaiwatch/config.py": "253b1fa247445d33e19d76137d56c1dbdc347714930945f1de66946601625846"
+  }
+ },
+ "software": {
+  "python": "3.11.16",
+  "numpy": "1.26.4",
+  "rasterio": "1.4.4",
+  "gdal": "3.12.3"
+ },
+ "rule": {
+  "strict": [
+   4,
+   5,
+   6
+  ],
+  "broad": [
+   2,
+   4,
+   5,
+   6,
+   7,
+   11
+  ],
+  "windows_days": [
+   30,
+   60,
+   90
+  ],
+  "map_dates": [
+   "2018-01-01",
+   "2019-12-01"
+  ],
+  "window": "map_date - n <= day < map_date",
+  "pixel": "the 20 m pixel containing the Fusion pixel's centre, exact in whole millimetres, a centre on an edge taking the pixel east and south of it; class 0 outside the window"
+ },
+ "inputs": {
+  "items_csv_sha256": "4679724a5843be033fcce837d6277c36b6885be242d2fd63864c7c8e501a6337",
+  "fetch_audit_sha256": "cc911d8aff9e02a237c4f767fa2f9c9b5bd6c3c93f7eafd6a45d9ef244c33059"
+ },
+ "places": {
+  "6466_3380_13": {
+   "acquisitions": 146,
+   "outside_window_pixels": 0,
+   "classes": {
+    "0": 0,
+    "1": 0,
+    "2": 42805,
+    "3": 1118470,
+    "4": 11574333,
+    "5": 22859871,
+    "6": 4170,
+    "7": 634827,
+    "8": 18744030,
+    "9": 94571202,
+    "10": 3542388,
+    "11": 0
+   },
+   "first_day": "2017-10-04",
+   "last_day": "2019-11-28"
+  },
+  "6730_3430_13": {
+   "acquisitions": 296,
+   "outside_window_pixels": 0,
+   "classes": {
+    "0": 0,
+    "1": 0,
+    "2": 27039,
+    "3": 2432334,
+    "4": 45261424,
+    "5": 51589428,
+    "6": 89081,
+    "7": 3562376,
+    "8": 47026134,
+    "9": 150218924,
+    "10": 10171756,
+    "11": 0
+   },
+   "first_day": "2017-10-04",
+   "last_day": "2019-11-28"
+  },
+  "6813_3313_13": {
+   "acquisitions": 296,
+   "outside_window_pixels": 0,
+   "classes": {
+    "0": 0,
+    "1": 0,
+    "2": 14582,
+    "3": 3500472,
+    "4": 29011245,
+    "5": 80746621,
+    "6": 85591,
+    "7": 2814020,
+    "8": 49135190,
+    "9": 124012896,
+    "10": 17968080,
+    "11": 3089799
+   },
+   "first_day": "2017-10-04",
+   "last_day": "2019-11-30"
+  },
+  "7026_3201_13": {
+   "acquisitions": 147,
+   "outside_window_pixels": 0,
+   "classes": {
+    "0": 0,
+    "1": 0,
+    "2": 1287508,
+    "3": 4250473,
+    "4": 33109254,
+    "5": 42574869,
+    "6": 1599183,
+    "7": 2104432,
+    "8": 25765558,
+    "9": 33133337,
+    "10": 9567073,
+    "11": 748985
+   },
+   "first_day": "2017-10-07",
+   "last_day": "2019-11-26"
+  }
+ },
+ "windows_csv_sha256": "dfa460c623685a77ca6d9644cd58407211f43bc9993b33371afbd3a15b9dfcbc",
+ "counts_sha256_sha256": "262cb4f6fe1e9d9825b54b41639d157e233e42ea94637674467b1c86ad139e2f",
+ "seconds": 25.0
+}

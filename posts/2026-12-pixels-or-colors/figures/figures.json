@@ -1,0 +1,58 @@
+{
+ "code": {
+  "commit": "0c0cba3ef74147d28bca74aa31a0ff23289211d8",
+  "clean": true,
+  "files": {
+   "posts/2026-12-pixels-or-colors/scripts/pixels_or_colors_figures.py": "3171b75b104a0e7454d7954db95699e74e13006f4783ef06158fb2b7c29f95f1",
+   "posts/2026-12-pixels-or-colors/scripts/pixels_or_colors_design.py": "67794a278a7fe0d69372ae80794cf738768c2a2b59fb3a830cf469aa7ed3179d"
+  }
+ },
+ "inputs": {
+  "posts/2026-12-pixels-or-colors/runs/cell_level.csv": "d94dec871d890685fad81899e853a668034a67411640d73c31bebd7f01ca74d7",
+  "posts/2026-12-pixels-or-colors/runs/fold_level.csv": "003cb5ec7cb554539ce4ec191192d21e57dc63b17fb641e48e138311c27e3869",
+  "posts/2026-12-pixels-or-colors/runs/analysis.txt": "0e8c02a371e1c2dd7007ac8aba82f67c2a9b7a933c70321d89f5aae2d241e7df",
+  "posts/2026-12-pixels-or-colors/runs/frames.sha256": "26875a9d44ca33c1c2f2eb71d3bdc55f8d67d49eca74cd98e047eb95eb1c6a69",
+  "posts/2026-12-pixels-or-colors/runs/build_audit.json": "3facce04e3050a57098e886b972846637a81493fb04882f1b8af8e0e0452f149",
+  "posts/2026-12-pixels-or-colors/artifacts/availability/windows.csv": "dfa460c623685a77ca6d9644cd58407211f43bc9993b33371afbd3a15b9dfcbc"
+ },
+ "frame": {
+  "file": "frames/6813_3313_13_2018-04-01.npz",
+  "sha256": "261e6b5113714bd59da95b0ccda1cd616003ee859b9978ca0c83c51f2c79872b",
+  "quarter": "NW",
+  "pixels_from_30_days": 258487,
+  "pixels": 262144,
+  "windows": [
+   30,
+   60
+  ],
+  "items_used": 11,
+  "rule": "the near-infrared post's example frame and quarter"
+ },
+ "printed": {
+  "primary": "+0.005",
+  "pixels": "+0.014",
+  "pixels with S4": "+0.008",
+  "pixels with S10": "+0.007",
+  "colors at 3 m": "+0.012",
+  "colors at 10 m": "+0.013",
+  "colors by pixel size": "-0.001",
+  "the composite's four at 3 m": "+0.011",
+  "the composite's four at 10 m": "+0.017",
+  "the four bands by pixel size": "+0.006",
+  "threshold": "+0.020",
+  "frame": "Yangzhou, 2018-04-01, NW quarter",
+  "covered_30": "99%",
+  "year": "2018"
+ },
+ "outputs": {
+  "01_inputs.png": "6d58b7b1ade3c728708102cf57496108910d31ffd6b52c40dd0b75cf9ffef3c5",
+  "02_contrasts.png": "a56a371b706faa1302da34ba97d404d0812deccb3e3aac39ecfa3705d81ea73e",
+  "03_classes.png": "2b153505cc96a0308ea3e9a36707eed4df472dbcb2b5850c992c86b5b1e31082",
+  "04_epochs.png": "49e2de3f594ba350fdaec4c2c76148342a07db15239a8802f4df0343f179f016"
+ },
+ "software": {
+  "python": "3.11.16",
+  "numpy": "1.26.4",
+  "matplotlib": "3.11.2"
+ }
+}

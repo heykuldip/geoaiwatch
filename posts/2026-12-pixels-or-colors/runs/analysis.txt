@@ -1,0 +1,165 @@
+Post 4: R12 passed, R13 passed, R14 passed
+Identities: largest difference 8.3e-17 (tolerance 1e-12)
+Threshold of practical interest: ±0.020; a contrast's value marked * reaches it in size
+Operations without a deterministic implementation the runs reported: ["nll_loss2d_forward_out_cuda_template does not have a deterministic implementation, but you set 'torch.use_deterministic_algorithms(True, warn_only=True)'. You can file an issue at https://github.com/pytorch/pytorch/issues to help us prioritize adding deterministic support for this operation. (Triggered internally at ../aten/src/ATen/Context.cpp:83.)"]
+
+Epoch 120, all 384 test quarters, ΔmIoU:
+  primary: +0.005 (folds NW +0.002 NE +0.001 SW +0.008 SE +0.009; min +0.001, max +0.009, sd 0.004; 4 positive, 0 negative, 0 zero; quarters by fold {'NW': 96, 'NE': 96, 'SW': 96, 'SE': 96})
+  colors at 10 m: +0.013 (folds NW +0.010 NE +0.011 SW +0.010 SE +0.0197; min +0.010, max +0.0197, sd 0.005; 4 positive, 0 negative, 0 zero; quarters by fold {'NW': 96, 'NE': 96, 'SW': 96, 'SE': 96})
+  pixels with S4: +0.008 (folds NW +0.008 NE +0.011 SW +0.002 SE +0.010; min +0.002, max +0.011, sd 0.004; 4 positive, 0 negative, 0 zero; quarters by fold {'NW': 96, 'NE': 96, 'SW': 96, 'SE': 96})
+  pixels: +0.014 (folds NW +0.009 NE +0.014 SW +0.019 SE +0.011; min +0.009, max +0.019, sd 0.004; 4 positive, 0 negative, 0 zero; quarters by fold {'NW': 96, 'NE': 96, 'SW': 96, 'SE': 96})
+  pixels with S10: +0.007 (folds NW +0.009 NE +0.003 SW +0.011 SE +0.004; min +0.003, max +0.011, sd 0.004; 4 positive, 0 negative, 0 zero; quarters by fold {'NW': 96, 'NE': 96, 'SW': 96, 'SE': 96})
+  colors at 3 m: +0.012 (folds NW +0.010 NE +0.004 SW +0.019 SE +0.013; min +0.004, max +0.019, sd 0.006; 4 positive, 0 negative, 0 zero; quarters by fold {'NW': 96, 'NE': 96, 'SW': 96, 'SE': 96})
+  colors by pixel size: -0.001 (folds NW +0.0001 NE -0.008 SW +0.009 SE -0.007; min -0.008, max +0.009, sd 0.008; 2 positive, 2 negative, 0 zero; quarters by fold {'NW': 96, 'NE': 96, 'SW': 96, 'SE': 96})
+  the composite's four at 3 m: +0.011 (folds NW +0.017 NE +0.011 SW -0.004 SE +0.021*; min -0.004, max +0.021, sd 0.011; 3 positive, 1 negative, 0 zero; quarters by fold {'NW': 96, 'NE': 96, 'SW': 96, 'SE': 96})
+  the composite's four at 10 m: +0.017 (folds NW +0.018 NE +0.015 SW +0.014 SE +0.022*; min +0.014, max +0.022, sd 0.003; 4 positive, 0 negative, 0 zero; quarters by fold {'NW': 96, 'NE': 96, 'SW': 96, 'SE': 96})
+  the four bands by pixel size: +0.006 (folds NW +0.001 NE +0.004 SW +0.018 SE +0.001; min +0.001, max +0.018, sd 0.008; 4 positive, 0 negative, 0 zero; quarters by fold {'NW': 96, 'NE': 96, 'SW': 96, 'SE': 96})
+Each arm's mIoU, for scale:
+  arm F3: +0.463 (folds NW +0.481 NE +0.478 SW +0.469 SE +0.423; min +0.423, max +0.481, sd 0.027; 4 positive, 0 negative, 0 zero; quarters by fold {'NW': 96, 'NE': 96, 'SW': 96, 'SE': 96})
+  arm F10: +0.449 (folds NW +0.471 NE +0.463 SW +0.450 SE +0.411; min +0.411, max +0.471, sd 0.027; 4 positive, 0 negative, 0 zero; quarters by fold {'NW': 96, 'NE': 96, 'SW': 96, 'SE': 96})
+  arm F3+S4: +0.474 (folds NW +0.498 NE +0.489 SW +0.465 SE +0.443; min +0.443, max +0.498, sd 0.025; 4 positive, 0 negative, 0 zero; quarters by fold {'NW': 96, 'NE': 96, 'SW': 96, 'SE': 96})
+  arm F10+S4: +0.466 (folds NW +0.490 NE +0.478 SW +0.464 SE +0.433; min +0.433, max +0.490, sd 0.025; 4 positive, 0 negative, 0 zero; quarters by fold {'NW': 96, 'NE': 96, 'SW': 96, 'SE': 96})
+  arm F3+S10: +0.485 (folds NW +0.508 NE +0.492 SW +0.484 SE +0.456; min +0.456, max +0.508, sd 0.022; 4 positive, 0 negative, 0 zero; quarters by fold {'NW': 96, 'NE': 96, 'SW': 96, 'SE': 96})
+  arm F10+S10: +0.479 (folds NW +0.500 NE +0.489 SW +0.474 SE +0.453; min +0.453, max +0.500, sd 0.020; 4 positive, 0 negative, 0 zero; quarters by fold {'NW': 96, 'NE': 96, 'SW': 96, 'SE': 96})
+Per-class ΔIoU (mean of the four folds):
+  primary: agriculture +0.028*, forest_veg +0.007, impervious -0.011, soil +0.002, water -0.001
+  pixels: agriculture +0.018, forest_veg +0.008, impervious +0.033*, soil +0.002, water +0.006
+  pixels with S4: agriculture +0.007, forest_veg +0.005, impervious +0.018, soil +0.002, water +0.008
+  pixels with S10: agriculture -0.003, forest_veg +0.005, impervious +0.012, soil +0.007, water +0.012
+  colors at 3 m: agriculture +0.025*, forest_veg +0.012, impervious +0.001, soil +0.008, water +0.011
+  colors at 10 m: agriculture +0.035*, forest_veg +0.012, impervious +0.007, soil +0.003, water +0.007
+  colors by pixel size: agriculture -0.009, forest_veg -0.0001, impervious -0.006, soil +0.005, water +0.004
+  the composite's four at 3 m: agriculture +0.004, forest_veg +0.007, impervious +0.004, soil +0.005, water +0.037*
+  the composite's four at 10 m: agriculture +0.015, forest_veg +0.010, impervious +0.019, soil +0.006, water +0.035*
+  the four bands by pixel size: agriculture +0.011, forest_veg +0.003, impervious +0.015, soil +0.001, water -0.001
+Regional gain (boundary share's contrast less the interior share's), and each region's own share difference:
+  primary: -0.012; boundary -0.002, interior +0.010; quarters used by fold {'NW': 96, 'NE': 96, 'SW': 96, 'SE': 96}
+  pixels: +0.003; boundary +0.009, interior +0.006; quarters used by fold {'NW': 96, 'NE': 96, 'SW': 96, 'SE': 96}
+  pixels with S4: +0.008; boundary +0.005, interior -0.002; quarters used by fold {'NW': 96, 'NE': 96, 'SW': 96, 'SE': 96}
+  pixels with S10: +0.006; boundary +0.008, interior +0.002; quarters used by fold {'NW': 96, 'NE': 96, 'SW': 96, 'SE': 96}
+  colors at 3 m: -0.006; boundary +0.007, interior +0.012; quarters used by fold {'NW': 96, 'NE': 96, 'SW': 96, 'SE': 96}
+  colors at 10 m: -0.004; boundary +0.004, interior +0.008; quarters used by fold {'NW': 96, 'NE': 96, 'SW': 96, 'SE': 96}
+  colors by pixel size: -0.002; boundary +0.003, interior +0.004; quarters used by fold {'NW': 96, 'NE': 96, 'SW': 96, 'SE': 96}
+  the composite's four at 3 m: +0.004; boundary +0.007, interior +0.003; quarters used by fold {'NW': 96, 'NE': 96, 'SW': 96, 'SE': 96}
+  the composite's four at 10 m: -0.001; boundary +0.010, interior +0.011; quarters used by fold {'NW': 96, 'NE': 96, 'SW': 96, 'SE': 96}
+  the four bands by pixel size: -0.005; boundary +0.004, interior +0.008; quarters used by fold {'NW': 96, 'NE': 96, 'SW': 96, 'SE': 96}
+Heterogeneity halves, ΔmIoU: more, other, difference (mean of the folds):
+  primary: -0.004, +0.014, -0.017; folds NW -0.023* NE -0.005 SW -0.023* SE -0.0199; quarters used, more / other, by fold NW 48/48 NE 48/48 SW 48/48 SE 48/48
+  pixels: +0.016, +0.011, +0.005; folds NW +0.019 NE +0.0001 SW +0.011 SE -0.009; quarters used, more / other, by fold NW 48/48 NE 48/48 SW 48/48 SE 48/48
+  pixels with S4: +0.012, +0.003, +0.009; folds NW +0.015 NE -0.004 SW +0.024* SE +0.002; quarters used, more / other, by fold NW 48/48 NE 48/48 SW 48/48 SE 48/48
+  pixels with S10: +0.009, +0.004, +0.004; folds NW +0.006 NE +0.010 SW +0.001 SE +0.001; quarters used, more / other, by fold NW 48/48 NE 48/48 SW 48/48 SE 48/48
+  colors at 3 m: +0.005, +0.018, -0.013; folds NW -0.017 NE +0.005 SW -0.022* SE -0.019; quarters used, more / other, by fold NW 48/48 NE 48/48 SW 48/48 SE 48/48
+  colors at 10 m: +0.009, +0.017, -0.008; folds NW -0.007 NE -0.008 SW +0.002 SE -0.018; quarters used, more / other, by fold NW 48/48 NE 48/48 SW 48/48 SE 48/48
+  colors by pixel size: -0.004, +0.001, -0.005; folds NW -0.009 NE +0.013 SW -0.023* SE -0.001; quarters used, more / other, by fold NW 48/48 NE 48/48 SW 48/48 SE 48/48
+  the composite's four at 3 m: +0.014, +0.009, +0.005; folds NW -0.007 NE +0.002 SW +0.009 SE +0.016; quarters used, more / other, by fold NW 48/48 NE 48/48 SW 48/48 SE 48/48
+  the composite's four at 10 m: +0.018, +0.017, +0.001; folds NW -0.003 NE +0.005 SW -0.004 SE +0.005; quarters used, more / other, by fold NW 48/48 NE 48/48 SW 48/48 SE 48/48
+  the four bands by pixel size: +0.004, +0.008, -0.004; folds NW +0.004 NE +0.004 SW -0.013 SE -0.011; quarters used, more / other, by fold NW 48/48 NE 48/48 SW 48/48 SE 48/48
+
+Sensitivities, the primary, colors at 10 m and pixels with S4:
+ all, per quarter, epoch 20, quarters by fold {'NW': 96, 'NE': 96, 'SW': 96, 'SE': 96}:
+  primary: -0.001 (folds NW -0.012 NE +0.007 SW +0.0001 SE +0.0001; min -0.012, max +0.007, sd 0.008; 3 positive, 1 negative, 0 zero; quarters by fold {'NW': 96, 'NE': 96, 'SW': 96, 'SE': 96})
+  colors at 10 m: +0.013 (folds NW +0.007 NE +0.015 SW +0.012 SE +0.019; min +0.007, max +0.019, sd 0.005; 4 positive, 0 negative, 0 zero; quarters by fold {'NW': 96, 'NE': 96, 'SW': 96, 'SE': 96})
+  pixels with S4: +0.014 (folds NW +0.019 NE +0.008 SW +0.012 SE +0.019; min +0.008, max +0.019, sd 0.005; 4 positive, 0 negative, 0 zero; quarters by fold {'NW': 96, 'NE': 96, 'SW': 96, 'SE': 96})
+ all, pooled, epoch 20, quarters by fold {'NW': 96, 'NE': 96, 'SW': 96, 'SE': 96}:
+  primary: +0.002 (folds NW -0.004 NE +0.008 SW +0.005 SE -0.001; min -0.004, max +0.008, sd 0.005; 2 positive, 2 negative, 0 zero; quarters by fold {'NW': 96, 'NE': 96, 'SW': 96, 'SE': 96})
+  colors at 10 m: +0.015 (folds NW +0.007 NE +0.015 SW +0.015 SE +0.022*; min +0.007, max +0.022, sd 0.006; 4 positive, 0 negative, 0 zero; quarters by fold {'NW': 96, 'NE': 96, 'SW': 96, 'SE': 96})
+  pixels with S4: +0.013 (folds NW +0.012 NE +0.007 SW +0.010 SE +0.023*; min +0.007, max +0.023, sd 0.007; 4 positive, 0 negative, 0 zero; quarters by fold {'NW': 96, 'NE': 96, 'SW': 96, 'SE': 96})
+ all, per quarter, epoch 40, quarters by fold {'NW': 96, 'NE': 96, 'SW': 96, 'SE': 96}:
+  primary: +0.004 (folds NW +0.003 NE -0.004 SW +0.014 SE +0.003; min -0.004, max +0.014, sd 0.007; 3 positive, 1 negative, 0 zero; quarters by fold {'NW': 96, 'NE': 96, 'SW': 96, 'SE': 96})
+  colors at 10 m: +0.011 (folds NW +0.008 NE +0.008 SW +0.010 SE +0.016; min +0.008, max +0.016, sd 0.004; 4 positive, 0 negative, 0 zero; quarters by fold {'NW': 96, 'NE': 96, 'SW': 96, 'SE': 96})
+  pixels with S4: +0.007 (folds NW +0.006 NE +0.012 SW -0.004 SE +0.013; min -0.004, max +0.013, sd 0.008; 3 positive, 1 negative, 0 zero; quarters by fold {'NW': 96, 'NE': 96, 'SW': 96, 'SE': 96})
+ all, pooled, epoch 40, quarters by fold {'NW': 96, 'NE': 96, 'SW': 96, 'SE': 96}:
+  primary: +0.003 (folds NW -0.001 NE -0.005 SW +0.0201* SE -0.00002; min -0.005, max +0.0201, sd 0.011; 1 positive, 3 negative, 0 zero; quarters by fold {'NW': 96, 'NE': 96, 'SW': 96, 'SE': 96})
+  colors at 10 m: +0.008 (folds NW +0.001 NE +0.004 SW +0.012 SE +0.015; min +0.001, max +0.015, sd 0.007; 4 positive, 0 negative, 0 zero; quarters by fold {'NW': 96, 'NE': 96, 'SW': 96, 'SE': 96})
+  pixels with S4: +0.005 (folds NW +0.002 NE +0.009 SW -0.008 SE +0.015; min -0.008, max +0.015, sd 0.010; 3 positive, 1 negative, 0 zero; quarters by fold {'NW': 96, 'NE': 96, 'SW': 96, 'SE': 96})
+ all, per quarter, epoch 80, quarters by fold {'NW': 96, 'NE': 96, 'SW': 96, 'SE': 96}:
+  primary: +0.002 (folds NW -0.002 NE +0.0003 SW +0.003 SE +0.005; min -0.002, max +0.005, sd 0.003; 3 positive, 1 negative, 0 zero; quarters by fold {'NW': 96, 'NE': 96, 'SW': 96, 'SE': 96})
+  colors at 10 m: +0.011 (folds NW +0.006 NE +0.014 SW +0.009 SE +0.014; min +0.006, max +0.014, sd 0.004; 4 positive, 0 negative, 0 zero; quarters by fold {'NW': 96, 'NE': 96, 'SW': 96, 'SE': 96})
+  pixels with S4: +0.009 (folds NW +0.008 NE +0.014 SW +0.006 SE +0.009; min +0.006, max +0.014, sd 0.003; 4 positive, 0 negative, 0 zero; quarters by fold {'NW': 96, 'NE': 96, 'SW': 96, 'SE': 96})
+ all, pooled, epoch 80, quarters by fold {'NW': 96, 'NE': 96, 'SW': 96, 'SE': 96}:
+  primary: +0.002 (folds NW -0.004 NE -0.003 SW +0.009 SE +0.004; min -0.004, max +0.009, sd 0.007; 2 positive, 2 negative, 0 zero; quarters by fold {'NW': 96, 'NE': 96, 'SW': 96, 'SE': 96})
+  colors at 10 m: +0.007 (folds NW -0.002 NE +0.010 SW +0.009 SE +0.013; min -0.002, max +0.013, sd 0.007; 3 positive, 1 negative, 0 zero; quarters by fold {'NW': 96, 'NE': 96, 'SW': 96, 'SE': 96})
+  pixels with S4: +0.006 (folds NW +0.002 NE +0.013 SW -0.0004 SE +0.009; min -0.0004, max +0.013, sd 0.006; 3 positive, 1 negative, 0 zero; quarters by fold {'NW': 96, 'NE': 96, 'SW': 96, 'SE': 96})
+ all, pooled, epoch 120, quarters by fold {'NW': 96, 'NE': 96, 'SW': 96, 'SE': 96}:
+  primary: +0.005 (folds NW -0.001 NE -0.002 SW +0.013 SE +0.008; min -0.002, max +0.013, sd 0.007; 2 positive, 2 negative, 0 zero; quarters by fold {'NW': 96, 'NE': 96, 'SW': 96, 'SE': 96})
+  colors at 10 m: +0.009 (folds NW +0.002 NE +0.007 SW +0.006 SE +0.02005*; min +0.002, max +0.02005, sd 0.008; 4 positive, 0 negative, 0 zero; quarters by fold {'NW': 96, 'NE': 96, 'SW': 96, 'SE': 96})
+  pixels with S4: +0.004 (folds NW +0.003 NE +0.009 SW -0.007 SE +0.012; min -0.007, max +0.012, sd 0.008; 3 positive, 1 negative, 0 zero; quarters by fold {'NW': 96, 'NE': 96, 'SW': 96, 'SE': 96})
+ covered_30, per quarter, epoch 20, quarters by fold {'NW': 35, 'NE': 40, 'SW': 33, 'SE': 48}:
+  primary: -0.001 (folds NW -0.011 NE +0.007 SW -0.0001 SE +0.0002; min -0.011, max +0.007, sd 0.007; 2 positive, 2 negative, 0 zero; quarters by fold {'NW': 35, 'NE': 40, 'SW': 33, 'SE': 48})
+  colors at 10 m: +0.014 (folds NW +0.005 NE +0.013 SW +0.014 SE +0.023*; min +0.005, max +0.023, sd 0.007; 4 positive, 0 negative, 0 zero; quarters by fold {'NW': 35, 'NE': 40, 'SW': 33, 'SE': 48})
+  pixels with S4: +0.015 (folds NW +0.016 NE +0.007 SW +0.014 SE +0.022*; min +0.007, max +0.022, sd 0.006; 4 positive, 0 negative, 0 zero; quarters by fold {'NW': 35, 'NE': 40, 'SW': 33, 'SE': 48})
+ covered_30, pooled, epoch 20, quarters by fold {'NW': 35, 'NE': 40, 'SW': 33, 'SE': 48}:
+  primary: +0.003 (folds NW -0.002 NE +0.007 SW +0.006 SE +0.002; min -0.002, max +0.007, sd 0.004; 3 positive, 1 negative, 0 zero; quarters by fold {'NW': 35, 'NE': 40, 'SW': 33, 'SE': 48})
+  colors at 10 m: +0.016 (folds NW +0.007 NE +0.013 SW +0.0201* SE +0.026*; min +0.007, max +0.026, sd 0.008; 4 positive, 0 negative, 0 zero; quarters by fold {'NW': 35, 'NE': 40, 'SW': 33, 'SE': 48})
+  pixels with S4: +0.013 (folds NW +0.009 NE +0.006 SW +0.014 SE +0.024*; min +0.006, max +0.024, sd 0.008; 4 positive, 0 negative, 0 zero; quarters by fold {'NW': 35, 'NE': 40, 'SW': 33, 'SE': 48})
+ covered_30, per quarter, epoch 40, quarters by fold {'NW': 35, 'NE': 40, 'SW': 33, 'SE': 48}:
+  primary: +0.005 (folds NW +0.004 NE -0.004 SW +0.014 SE +0.005; min -0.004, max +0.014, sd 0.007; 3 positive, 1 negative, 0 zero; quarters by fold {'NW': 35, 'NE': 40, 'SW': 33, 'SE': 48})
+  colors at 10 m: +0.012 (folds NW +0.008 NE +0.009 SW +0.010 SE +0.019; min +0.008, max +0.019, sd 0.005; 4 positive, 0 negative, 0 zero; quarters by fold {'NW': 35, 'NE': 40, 'SW': 33, 'SE': 48})
+  pixels with S4: +0.007 (folds NW +0.004 NE +0.014 SW -0.003 SE +0.015; min -0.003, max +0.015, sd 0.009; 3 positive, 1 negative, 0 zero; quarters by fold {'NW': 35, 'NE': 40, 'SW': 33, 'SE': 48})
+ covered_30, pooled, epoch 40, quarters by fold {'NW': 35, 'NE': 40, 'SW': 33, 'SE': 48}:
+  primary: +0.003 (folds NW -0.002 NE -0.007 SW +0.017 SE +0.004; min -0.007, max +0.017, sd 0.010; 2 positive, 2 negative, 0 zero; quarters by fold {'NW': 35, 'NE': 40, 'SW': 33, 'SE': 48})
+  colors at 10 m: +0.009 (folds NW +0.001 NE +0.004 SW +0.010 SE +0.0204*; min +0.001, max +0.0204, sd 0.008; 4 positive, 0 negative, 0 zero; quarters by fold {'NW': 35, 'NE': 40, 'SW': 33, 'SE': 48})
+  pixels with S4: +0.006 (folds NW +0.003 NE +0.011 SW -0.007 SE +0.017; min -0.007, max +0.017, sd 0.010; 3 positive, 1 negative, 0 zero; quarters by fold {'NW': 35, 'NE': 40, 'SW': 33, 'SE': 48})
+ covered_30, per quarter, epoch 80, quarters by fold {'NW': 35, 'NE': 40, 'SW': 33, 'SE': 48}:
+  primary: +0.0002 (folds NW -0.002 NE -0.001 SW -0.001 SE +0.005; min -0.002, max +0.005, sd 0.003; 1 positive, 3 negative, 0 zero; quarters by fold {'NW': 35, 'NE': 40, 'SW': 33, 'SE': 48})
+  colors at 10 m: +0.011 (folds NW +0.007 NE +0.012 SW +0.007 SE +0.017; min +0.007, max +0.017, sd 0.005; 4 positive, 0 negative, 0 zero; quarters by fold {'NW': 35, 'NE': 40, 'SW': 33, 'SE': 48})
+  pixels with S4: +0.010 (folds NW +0.009 NE +0.013 SW +0.008 SE +0.012; min +0.008, max +0.013, sd 0.003; 4 positive, 0 negative, 0 zero; quarters by fold {'NW': 35, 'NE': 40, 'SW': 33, 'SE': 48})
+ covered_30, pooled, epoch 80, quarters by fold {'NW': 35, 'NE': 40, 'SW': 33, 'SE': 48}:
+  primary: +0.0000003 (folds NW -0.004 NE -0.006 SW +0.004 SE +0.006; min -0.006, max +0.006, sd 0.006; 2 positive, 2 negative, 0 zero; quarters by fold {'NW': 35, 'NE': 40, 'SW': 33, 'SE': 48})
+  colors at 10 m: +0.007 (folds NW +0.0001 NE +0.007 SW +0.004 SE +0.017; min +0.0001, max +0.017, sd 0.007; 4 positive, 0 negative, 0 zero; quarters by fold {'NW': 35, 'NE': 40, 'SW': 33, 'SE': 48})
+  pixels with S4: +0.007 (folds NW +0.004 NE +0.013 SW +0.0003 SE +0.011; min +0.0003, max +0.013, sd 0.006; 4 positive, 0 negative, 0 zero; quarters by fold {'NW': 35, 'NE': 40, 'SW': 33, 'SE': 48})
+ covered_30, per quarter, epoch 120, quarters by fold {'NW': 35, 'NE': 40, 'SW': 33, 'SE': 48}:
+  primary: +0.004 (folds NW +0.003 NE +0.0004 SW +0.004 SE +0.009; min +0.0004, max +0.009, sd 0.003; 4 positive, 0 negative, 0 zero; quarters by fold {'NW': 35, 'NE': 40, 'SW': 33, 'SE': 48})
+  colors at 10 m: +0.013 (folds NW +0.010 NE +0.011 SW +0.009 SE +0.0203*; min +0.009, max +0.0203, sd 0.005; 4 positive, 0 negative, 0 zero; quarters by fold {'NW': 35, 'NE': 40, 'SW': 33, 'SE': 48})
+  pixels with S4: +0.008 (folds NW +0.007 NE +0.010 SW +0.005 SE +0.012; min +0.005, max +0.012, sd 0.003; 4 positive, 0 negative, 0 zero; quarters by fold {'NW': 35, 'NE': 40, 'SW': 33, 'SE': 48})
+ covered_30, pooled, epoch 120, quarters by fold {'NW': 35, 'NE': 40, 'SW': 33, 'SE': 48}:
+  primary: +0.004 (folds NW +0.0002 NE -0.002 SW +0.008 SE +0.010; min -0.002, max +0.010, sd 0.006; 3 positive, 1 negative, 0 zero; quarters by fold {'NW': 35, 'NE': 40, 'SW': 33, 'SE': 48})
+  colors at 10 m: +0.008 (folds NW +0.001 NE +0.007 SW +0.003 SE +0.023*; min +0.001, max +0.023, sd 0.010; 4 positive, 0 negative, 0 zero; quarters by fold {'NW': 35, 'NE': 40, 'SW': 33, 'SE': 48})
+  pixels with S4: +0.005 (folds NW +0.001 NE +0.009 SW -0.005 SE +0.013; min -0.005, max +0.013, sd 0.008; 3 positive, 1 negative, 0 zero; quarters by fold {'NW': 35, 'NE': 40, 'SW': 33, 'SE': 48})
+
+Expectations (epoch 120, all 384 test quarters):
+  EX1: met
+    (a) F3 - F10, ΔmIoU > 0: +0.014, holds True, in 4 of 4 folds
+    (b) the regional gain of F3 over F10 > 0: +0.003, holds True, in 2 of 4 folds
+    (c) F3 - F10 in the more heterogeneous half less the other half > 0: +0.005, holds True, in 3 of 4 folds
+  EX2: met
+    [(F10+S4) - F10] - [(F3+S4) - F3], ΔmIoU > 0: +0.006, holds True, in 4 of 4 folds
+  EX3: met
+    (a) (F3+S10) - (F3+S4), ΔmIoU > 0: +0.012, holds True, in 4 of 4 folds
+    (a) (F10+S10) - (F10+S4), ΔmIoU > 0: +0.013, holds True, in 4 of 4 folds
+    (b) at 3 m: agriculture, forest_veg, soil over impervious, water > 0: +0.009, holds True, in 4 of 4 folds
+    (b) at 10 m: agriculture, forest_veg, soil over impervious, water > 0: +0.010, holds True, in 3 of 4 folds
+  EX4: met
+    [(F3+S10) - (F3+S4)] - [(F10+S10) - (F10+S4)], ΔmIoU < 0: -0.001, holds True, in 2 of 4 folds
+
+Descriptive:
+  The halves (all 96 quarters a fold), quarters by place, more / other:
+    NW: Renshou 24/0, Fengcheng 0/24, Yangzhou 24/0, Andong 0/24
+        by month: 01 4/4, 02 4/4, 03 4/4, 04 4/4, 05 4/4, 06 4/4, 07 4/4, 08 4/4, 09 4/4, 10 4/4, 11 4/4, 12 4/4
+    NE: Renshou 24/0, Fengcheng 0/24, Yangzhou 24/0, Andong 0/24
+        by month: 01 4/4, 02 4/4, 03 4/4, 04 4/4, 05 4/4, 06 4/4, 07 4/4, 08 4/4, 09 4/4, 10 4/4, 11 4/4, 12 4/4
+    SW: Renshou 20/4, Fengcheng 0/24, Yangzhou 24/0, Andong 4/20
+        by month: 01 5/3, 02 4/4, 03 5/3, 04 6/2, 05 4/4, 06 4/4, 07 3/5, 08 3/5, 09 2/6, 10 4/4, 11 4/4, 12 4/4
+    SE: Renshou 11/13, Fengcheng 0/24, Yangzhou 24/0, Andong 13/11
+        by month: 01 4/4, 02 4/4, 03 4/4, 04 4/4, 05 6/2, 06 5/3, 07 4/4, 08 4/4, 09 3/5, 10 4/4, 11 4/4, 12 2/6
+  F3 - F10, ΔmIoU, in each half by place (mean over quarters, all folds):
+    Renshou more: +0.016 (79 quarters)
+    Renshou other: +0.008 (17 quarters)
+    Fengcheng more: n/a (0 quarters)
+    Fengcheng other: +0.0205 (96 quarters)
+    Yangzhou more: +0.017 (96 quarters)
+    Yangzhou other: n/a (0 quarters)
+    Andong more: +0.011 (17 quarters)
+    Andong other: -0.0002 (79 quarters)
+  Each class's labelled pixels in the boundary band, by place:
+    Renshou: agriculture 60.3%, forest_veg 45.5%, impervious 93.0%, soil 50.6%, water 78.1%
+    Fengcheng: agriculture 22.3%, forest_veg 22.3%, impervious 82.0%, soil 45.4%, water 71.1%
+    Yangzhou: agriculture 37.2%, forest_veg 73.8%, impervious 85.6%, soil 83.9%, water 80.1%
+    Andong: agriculture 44.8%, forest_veg 20.9%, impervious 79.2%, soil 52.2%, water 43.5%
+  Labelled pixels of the 384 test quarters by window (30, 60, 90 days, none): 93085674, 6729471, 488712, 64847 of 100368704
+  The offset per place (east, north in metres: median, smallest, largest):
+    Renshou: 21 frames, east [-0.8, -4.2, 0.7000000000000001], north [1.4000000000000001, -1.3, 6.2]
+    Fengcheng: 14 frames, east [-1.75, -4.4, -0.2], north [5.45, 3.0, 7.0]
+    Yangzhou: 22 frames, east [-1.8499999999999999, -3.1, -0.5], north [7.25, 1.4000000000000001, 9.5]
+    Andong: 12 frames, east [-2.85, -6.699999999999999, -1.1], north [3.0500000000000003, -0.8999999999999999, 8.0]
+  Range counts: PF-SR below 1 and above 10,000 by band [[0, 0], [0, 0], [0, 0], [0, 0]]; Sentinel-2 below 0, above 1 and views, by place and band, in audit.json's build record

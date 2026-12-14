@@ -1,0 +1,21 @@
+# The environment the post's count, fetch, build, runs and figures used (as runs/build_audit.json,
+# the run records runs/*_s*.json and figures/figures.json record them; libgdal-jp2openjpeg reads
+# Sentinel-2's JPEG 2000 files with GDAL 3.12.3; torchvision is the release paired with torch
+# 2.4.1). conda env create -f environment.yml, then conda activate geoaiwatch-pixels-or-colors,
+# then python -m pip install -e ".[test]" from the repository root. The notebook and the README's
+# first step use no PyTorch.
+name: geoaiwatch-pixels-or-colors
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - numpy=1.26.4
+  - rasterio=1.4.4
+  - libgdal-jp2openjpeg=3.12.3
+  - matplotlib=3.11.2
+  - pip
+  - pip:
+      - --extra-index-url https://download.pytorch.org/whl/cu124
+      - torch==2.4.1
+      - torchvision==0.19.1
+      - segmentation-models-pytorch==0.3.4

@@ -1,6 +1,6 @@
 # geoaiwatch
 
-[![checks](https://github.com/heykuldip/geoaiwatch/actions/workflows/ci.yml/badge.svg)](https://github.com/heykuldip/geoaiwatch/actions/workflows/ci.yml) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24179266.svg)](https://doi.org/10.5281/zenodo.24179266) [![Latest post](https://img.shields.io/badge/latest%20post-Back%20in%20the%20days-blue)](https://www.geoaiwatch.com/p/back-in-the-days)
+[![checks](https://github.com/heykuldip/geoaiwatch/actions/workflows/ci.yml/badge.svg)](https://github.com/heykuldip/geoaiwatch/actions/workflows/ci.yml) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24179266.svg)](https://doi.org/10.5281/zenodo.24179266) [![Latest post](https://img.shields.io/badge/latest%20post-A%20colorful%20blur-blue)](https://www.geoaiwatch.com/p/a-colorful-blur)
 
 Code and results behind the posts on [GeoAI Watch](https://www.geoaiwatch.com), a blog about what satellite imagery and AI can and can't tell us. Each post has its own folder and a tag from the day it went out, so every number in a post can be traced to the code and results it came from.
 
@@ -9,6 +9,7 @@ Code and results behind the posts on [GeoAI Watch](https://www.geoaiwatch.com), 
 | [A colorful illusion: the invisible color that finds water](https://www.geoaiwatch.com/p/a-colorful-illusion-the-invisible) (November 2026) | [`posts/2026-11-near-infrared`](posts/2026-11-near-infrared) |
 | [Filling in the days: one pixel at a time](https://www.geoaiwatch.com/p/filling-in-the-days) (November 2026) | [`posts/2026-11-gap-filling`](posts/2026-11-gap-filling) |
 | [Back in the days: what satellite history adds to land-cover mapping](https://www.geoaiwatch.com/p/back-in-the-days) (December 2026) | [`posts/2026-12-real-days`](posts/2026-12-real-days) |
+| [A colorful blur: what extra colors bring to land-cover mapping](https://www.geoaiwatch.com/p/a-colorful-blur) (December 2026) | [`posts/2026-12-pixels-or-colors`](posts/2026-12-pixels-or-colors) |
 
 ## Layout
 
@@ -31,7 +32,7 @@ Scripts run from the repository root, for example `python posts/2026-11-near-inf
 
 ## Data
 
-The posts use [DynamicEarthNet](https://mediatum.ub.tum.de/1650201) (Toker et al., 2022), published by the Technical University of Munich under CC BY-SA 4.0. Download it from that record, by HTTP, FTP or rsync, and set `DEN_HOME` to the folder that holds `planet/`, or put it at `data/DynamicEarthNet` in the repository. Each post's results tables are enough to reproduce its numbers without the imagery.
+The posts use [DynamicEarthNet](https://mediatum.ub.tum.de/1650201) (Toker et al., 2022), published by the Technical University of Munich under CC BY-SA 4.0. Download it from that record, by HTTP, FTP or rsync, and set `DEN_HOME` to the folder that holds `planet/`, or put it at `data/DynamicEarthNet` in the repository. Each post's results tables are enough to reproduce its numbers without the imagery. [`posts/2026-12-pixels-or-colors`](posts/2026-12-pixels-or-colors) also reads Sentinel-2 Level-2A scenes from the [Copernicus Data Space Ecosystem](https://dataspace.copernicus.eu), with a free account; its README says how.
 
 ## Planet imagery
 
@@ -45,7 +46,7 @@ The posts use [DynamicEarthNet](https://mediatum.ub.tum.de/1650201) (Toker et al
 | Figures, results tables and checkpoints | CC BY-SA 4.0 ([`LICENSES/CC-BY-SA-4.0.txt`](LICENSES/CC-BY-SA-4.0.txt)), as adaptations of DynamicEarthNet, which carries the same licence |
 | Writing: the READMEs and method notes | CC BY-NC-ND 4.0 ([`LICENSES/CC-BY-NC-ND-4.0.txt`](LICENSES/CC-BY-NC-ND-4.0.txt)) |
 
-Figures that show imagery carry the line: Planet Fusion © 2021 Planet Labs Inc. / DynamicEarthNet (Toker et al. 2022) · CC BY-SA 4.0 · modified.
+Figures that show imagery carry the line: Planet Fusion © 2021 Planet Labs Inc. / DynamicEarthNet (Toker et al. 2022) · CC BY-SA 4.0 · modified. Figures that also show Sentinel-2 imagery carry "Contains modified Copernicus Sentinel data" with the years of the views they use.
 
 ## Citation
 

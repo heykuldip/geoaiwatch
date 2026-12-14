@@ -1,0 +1,217 @@
+{
+ "expectations": [
+  {
+   "id": "EX1",
+   "status": "met",
+   "parts": [
+    {
+     "part": "(a) F3 - F10, \u0394mIoU",
+     "inequality": "> 0",
+     "value": 0.013558192031359126,
+     "holds": true,
+     "folds": {
+      "NW": 0.009275159001701977,
+      "NE": 0.014358396050807062,
+      "SW": 0.01936964442745651,
+      "SE": 0.011229568645470957
+     },
+     "fold_signs": {
+      "NW": 1,
+      "NE": 1,
+      "SW": 1,
+      "SE": 1
+     },
+     "folds_holding": 4,
+     "threshold": 0.02,
+     "practical": false
+    },
+    {
+     "part": "(b) the regional gain of F3 over F10",
+     "inequality": "> 0",
+     "value": 0.0032693741832683356,
+     "holds": true,
+     "folds": {
+      "NW": 0.004028012444931765,
+      "NE": -0.0004754734874899442,
+      "SW": -0.0008036151349145906,
+      "SE": 0.010328572910546112
+     },
+     "fold_signs": {
+      "NW": 1,
+      "NE": -1,
+      "SW": -1,
+      "SE": 1
+     },
+     "folds_holding": 2,
+     "threshold": 0.02,
+     "practical": false
+    },
+    {
+     "part": "(c) F3 - F10 in the more heterogeneous half less the other half",
+     "inequality": "> 0",
+     "value": 0.005345370904193387,
+     "holds": true,
+     "folds": {
+      "NW": 0.019071133850004553,
+      "NE": 0.00014039193644259547,
+      "SW": 0.010997197568638343,
+      "SE": -0.008827239738311947
+     },
+     "fold_signs": {
+      "NW": 1,
+      "NE": 1,
+      "SW": 1,
+      "SE": -1
+     },
+     "folds_holding": 3,
+     "threshold": 0.02,
+     "practical": false
+    }
+   ]
+  },
+  {
+   "id": "EX2",
+   "status": "met",
+   "parts": [
+    {
+     "part": "[(F10+S4) - F10] - [(F3+S4) - F3], \u0394mIoU",
+     "inequality": "> 0",
+     "value": 0.005795409909971325,
+     "holds": true,
+     "folds": {
+      "NW": 0.000776704996832818,
+      "NE": 0.0038564773499462387,
+      "SW": 0.01767953413823448,
+      "SE": 0.000868923154871764
+     },
+     "fold_signs": {
+      "NW": 1,
+      "NE": 1,
+      "SW": 1,
+      "SE": 1
+     },
+     "folds_holding": 4,
+     "threshold": 0.02,
+     "practical": false
+    }
+   ]
+  },
+  {
+   "id": "EX3",
+   "status": "met",
+   "parts": [
+    {
+     "part": "(a) (F3+S10) - (F3+S4), \u0394mIoU",
+     "inequality": "> 0",
+     "value": 0.011502869224247685,
+     "holds": true,
+     "folds": {
+      "NW": 0.010288562533822654,
+      "NE": 0.0036147320577727773,
+      "SW": 0.018997989984672108,
+      "SE": 0.013110192320723203
+     },
+     "fold_signs": {
+      "NW": 1,
+      "NE": 1,
+      "SW": 1,
+      "SE": 1
+     },
+     "folds_holding": 4,
+     "threshold": 0.02,
+     "practical": false
+    },
+    {
+     "part": "(a) (F10+S10) - (F10+S4), \u0394mIoU",
+     "inequality": "> 0",
+     "value": 0.012728901086995205,
+     "holds": true,
+     "folds": {
+      "NW": 0.01015230570394131,
+      "NE": 0.011125472215744893,
+      "SW": 0.009960975783477611,
+      "SE": 0.019676850644817008
+     },
+     "fold_signs": {
+      "NW": 1,
+      "NE": 1,
+      "SW": 1,
+      "SE": 1
+     },
+     "folds_holding": 4,
+     "threshold": 0.02,
+     "practical": false
+    },
+    {
+     "part": "(b) at 3 m: agriculture, forest_veg, soil over impervious, water",
+     "inequality": "> 0",
+     "value": 0.009004627018669052,
+     "holds": true,
+     "folds": {
+      "NW": 0.0061810918191095255,
+      "NE": 0.010566429113100306,
+      "SW": 0.003650363686049464,
+      "SE": 0.01562062345641691
+     },
+     "fold_signs": {
+      "NW": 1,
+      "NE": 1,
+      "SW": 1,
+      "SE": 1
+     },
+     "folds_holding": 4,
+     "threshold": 0.02,
+     "practical": false
+    },
+    {
+     "part": "(b) at 10 m: agriculture, forest_veg, soil over impervious, water",
+     "inequality": "> 0",
+     "value": 0.009551346471819676,
+     "holds": true,
+     "folds": {
+      "NW": 0.02461375279582002,
+      "NE": 0.012475877283795785,
+      "SW": -0.003908947104105392,
+      "SE": 0.005024702911768288
+     },
+     "fold_signs": {
+      "NW": 1,
+      "NE": 1,
+      "SW": -1,
+      "SE": 1
+     },
+     "folds_holding": 3,
+     "threshold": 0.02,
+     "practical": false
+    }
+   ]
+  },
+  {
+   "id": "EX4",
+   "status": "met",
+   "parts": [
+    {
+     "part": "[(F3+S10) - (F3+S4)] - [(F10+S10) - (F10+S4)], \u0394mIoU",
+     "inequality": "< 0",
+     "value": -0.0012260318627475226,
+     "holds": true,
+     "folds": {
+      "NW": 0.00013625682988134425,
+      "NE": -0.007510740157972124,
+      "SW": 0.009037014201194493,
+      "SE": -0.006566658324093803
+     },
+     "fold_signs": {
+      "NW": 1,
+      "NE": -1,
+      "SW": 1,
+      "SE": -1
+     },
+     "folds_holding": 2,
+     "threshold": 0.02,
+     "practical": false
+    }
+   ]
+  }
+ ]
+}

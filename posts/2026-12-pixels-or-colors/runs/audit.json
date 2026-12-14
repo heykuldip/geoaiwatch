@@ -1,0 +1,336 @@
+{
+ "checks": {
+  "R12": "passed",
+  "R13": "passed",
+  "R14": "passed"
+ },
+ "plan_sha256": {
+  "plan.json": "ff7ad2daf6423015aca9e43ac3fd1fc5155b82798e850632875f25676e73df8c",
+  "plan.md": "173d34da6ac9cfc75fc67da0fa0b4f3f356f335f3b6040ad16a2949b8e062583",
+  "amendments.json": "01b72cdbdeb1417ab86e8dbea11da39c47d03034d8c20a1c0d4f26c88f905207",
+  "amendment_2.json": "d99cc19fbfc8a1673554d1b43d4a799b7aeba764df46805342f53b2a2e46cda6"
+ },
+ "reproduction": false,
+ "code": {
+  "commit": "9a13f843b871f0c3f490dbe24451e036137096b1",
+  "clean": true,
+  "files": {
+   "posts/2026-12-pixels-or-colors/scripts/pixels_or_colors_analysis.py": "cfc612ef6be10491a88a2f32f67b4186f4552da5e11bac3fde18d18228f1ccfa",
+   "posts/2026-12-pixels-or-colors/scripts/pixels_or_colors_build.py": "9cf046c7b85c05d3e739104928dfa41af10a98876633b417bf66dfc540a92f7a",
+   "posts/2026-12-pixels-or-colors/scripts/pixels_or_colors_check.py": "02f5447a1630198b01957c84a0c5619e6dfdcb95827c1488bc499e44ee29718f",
+   "posts/2026-12-pixels-or-colors/scripts/pixels_or_colors_fetch.py": "7e8342ec657bca00f5b79cc130c8e59bff1d0ddf4931458575c7fab2fd1a686e",
+   "posts/2026-12-pixels-or-colors/scripts/pixels_or_colors_design.py": "67794a278a7fe0d69372ae80794cf738768c2a2b59fb3a830cf469aa7ed3179d",
+   "posts/2026-12-pixels-or-colors/scripts/s2_availability.py": "5e40182e099c6bf4e9eae3f9ba7d0be8c184c8f7d2791ad6beb5155a7086ff59",
+   "src/geoaiwatch/__init__.py": "0eed6845223eedf2ff8742f9cc95552d915cbbe737db389d659c3809b78c6c1f",
+   "src/geoaiwatch/config.py": "253b1fa247445d33e19d76137d56c1dbdc347714930945f1de66946601625846",
+   "src/geoaiwatch/labels.py": "37b5e4ea9dd6d1922a26d39513e6bf4fa1c42aa65b711d22139eca7782057cf4"
+  }
+ },
+ "cleared": {
+  "commit": "4f7800f34b1bd630798a294f2b20ab8a95e019cf",
+  "sha256": "7fbbeac1db35ff505972629aa9d4da1065797d1f040ef0371c048497d1c76ed6",
+  "analysis": true,
+  "build": true,
+  "train": true,
+  "descends": true
+ },
+ "nondeterministic_ops": [
+  "nll_loss2d_forward_out_cuda_template does not have a deterministic implementation, but you set 'torch.use_deterministic_algorithms(True, warn_only=True)'. You can file an issue at https://github.com/pytorch/pytorch/issues to help us prioritize adding deterministic support for this operation. (Triggered internally at ../aten/src/ATen/Context.cpp:83.)"
+ ],
+ "commits": {
+  "build": "493731152246c2858ffa11cdda98050db446d6df",
+  "training": "7a228421de96e3056145240ba9ad41880b5fe9ee",
+  "analysis": "9a13f843b871f0c3f490dbe24451e036137096b1"
+ },
+ "code_files": {
+  "build": {
+   "posts/2026-12-pixels-or-colors/scripts/pixels_or_colors_build.py": "9cf046c7b85c05d3e739104928dfa41af10a98876633b417bf66dfc540a92f7a",
+   "posts/2026-12-pixels-or-colors/scripts/pixels_or_colors_check.py": "02f5447a1630198b01957c84a0c5619e6dfdcb95827c1488bc499e44ee29718f",
+   "posts/2026-12-pixels-or-colors/scripts/pixels_or_colors_fetch.py": "7e8342ec657bca00f5b79cc130c8e59bff1d0ddf4931458575c7fab2fd1a686e",
+   "posts/2026-12-pixels-or-colors/scripts/pixels_or_colors_design.py": "67794a278a7fe0d69372ae80794cf738768c2a2b59fb3a830cf469aa7ed3179d",
+   "posts/2026-12-pixels-or-colors/scripts/s2_availability.py": "5e40182e099c6bf4e9eae3f9ba7d0be8c184c8f7d2791ad6beb5155a7086ff59",
+   "src/geoaiwatch/__init__.py": "0eed6845223eedf2ff8742f9cc95552d915cbbe737db389d659c3809b78c6c1f",
+   "src/geoaiwatch/config.py": "253b1fa247445d33e19d76137d56c1dbdc347714930945f1de66946601625846",
+   "src/geoaiwatch/labels.py": "37b5e4ea9dd6d1922a26d39513e6bf4fa1c42aa65b711d22139eca7782057cf4"
+  },
+  "training": {
+   "posts/2026-12-pixels-or-colors/scripts/pixels_or_colors_build.py": "9cf046c7b85c05d3e739104928dfa41af10a98876633b417bf66dfc540a92f7a",
+   "posts/2026-12-pixels-or-colors/scripts/pixels_or_colors_check.py": "02f5447a1630198b01957c84a0c5619e6dfdcb95827c1488bc499e44ee29718f",
+   "posts/2026-12-pixels-or-colors/scripts/pixels_or_colors_design.py": "67794a278a7fe0d69372ae80794cf738768c2a2b59fb3a830cf469aa7ed3179d",
+   "posts/2026-12-pixels-or-colors/scripts/pixels_or_colors_fetch.py": "7e8342ec657bca00f5b79cc130c8e59bff1d0ddf4931458575c7fab2fd1a686e",
+   "posts/2026-12-pixels-or-colors/scripts/pixels_or_colors_train.py": "f786da1fdb0f698e498b67058e37ffdf0987dd0228819471d92b146f6811d48d",
+   "posts/2026-12-pixels-or-colors/scripts/s2_availability.py": "5e40182e099c6bf4e9eae3f9ba7d0be8c184c8f7d2791ad6beb5155a7086ff59",
+   "src/geoaiwatch/__init__.py": "0eed6845223eedf2ff8742f9cc95552d915cbbe737db389d659c3809b78c6c1f",
+   "src/geoaiwatch/config.py": "253b1fa247445d33e19d76137d56c1dbdc347714930945f1de66946601625846",
+   "src/geoaiwatch/labels.py": "37b5e4ea9dd6d1922a26d39513e6bf4fa1c42aa65b711d22139eca7782057cf4"
+  },
+  "analysis": {
+   "posts/2026-12-pixels-or-colors/scripts/pixels_or_colors_analysis.py": "cfc612ef6be10491a88a2f32f67b4186f4552da5e11bac3fde18d18228f1ccfa",
+   "posts/2026-12-pixels-or-colors/scripts/pixels_or_colors_build.py": "9cf046c7b85c05d3e739104928dfa41af10a98876633b417bf66dfc540a92f7a",
+   "posts/2026-12-pixels-or-colors/scripts/pixels_or_colors_check.py": "02f5447a1630198b01957c84a0c5619e6dfdcb95827c1488bc499e44ee29718f",
+   "posts/2026-12-pixels-or-colors/scripts/pixels_or_colors_fetch.py": "7e8342ec657bca00f5b79cc130c8e59bff1d0ddf4931458575c7fab2fd1a686e",
+   "posts/2026-12-pixels-or-colors/scripts/pixels_or_colors_design.py": "67794a278a7fe0d69372ae80794cf738768c2a2b59fb3a830cf469aa7ed3179d",
+   "posts/2026-12-pixels-or-colors/scripts/s2_availability.py": "5e40182e099c6bf4e9eae3f9ba7d0be8c184c8f7d2791ad6beb5155a7086ff59",
+   "src/geoaiwatch/__init__.py": "0eed6845223eedf2ff8742f9cc95552d915cbbe737db389d659c3809b78c6c1f",
+   "src/geoaiwatch/config.py": "253b1fa247445d33e19d76137d56c1dbdc347714930945f1de66946601625846",
+   "src/geoaiwatch/labels.py": "37b5e4ea9dd6d1922a26d39513e6bf4fa1c42aa65b711d22139eca7782057cf4"
+  }
+ },
+ "launcher": "a4e2e42e29136d656d01cfd5fcdc01ad3b38f0a0c9815d9e75eff2bbf6452689",
+ "gpu": "NVIDIA A100-SXM4-80GB",
+ "build_audit_sha256": "3facce04e3050a57098e886b972846637a81493fb04882f1b8af8e0e0452f149",
+ "build_records_sha256": {
+  "inputs.sha256": "0fff860dcbb2ccc5da190ad1df81576999a50a90c12c68f4878e1ecede8df010",
+  "frames.sha256": "26875a9d44ca33c1c2f2eb71d3bdc55f8d67d49eca74cd98e047eb95eb1c6a69",
+  "bands.csv": "3821bcd3f133625058a3fedb5069090afe72fc172b4a01daa7e0ca9e8b835145",
+  "coverage.csv": "1466e52a8a86367b90c44c2455ffe85fbd532a927fcc19aaf49430d8b69ba157",
+  "classification_by_class.csv": "1e87744e27421cd0f38747729333bdffa2f238e21926b5a29be55d9841a0cfe1",
+  "boundary.csv": "8e43586a65e10291ca01d0665bd9164cc251d8c2ce3bee89187947927ec67b64",
+  "offsets.csv": "d87221e326971a6ad246f0f328c7814247ae506f30a895a984adf356ae45acdc"
+ },
+ "windows_sha256": "dfa460c623685a77ca6d9644cd58407211f43bc9993b33371afbd3a15b9dfcbc",
+ "runs_sha256": {
+  "NW_s0.json": "c4d74ed2c2f1864d0b1993db058e235a9fb314aceb07dbf9fb1bc39901acac65",
+  "NW_s1.json": "eb37c26421b3551d137278439e86e053b92c4490a8a2365fc790fd0ff647e701",
+  "NW_s2.json": "736d02c85e5163b248784c44953fb29bde3295ed6e355edc5d3b9d9c1892e680",
+  "NE_s0.json": "37a972d950abba76ee070be2cf563a42b2177e29af9a53787abfd52decdf95ce",
+  "NE_s1.json": "caf29ce4712c4436024b7e657776474e4dc860c46a468c9f879a83362e31e7c1",
+  "NE_s2.json": "ad44be4b33064e74fc7c3a059cfdf5d12608d38db620441a6aa2c94ca95af902",
+  "SW_s0.json": "1ca1f103496f3d1057fc6c5e906ac0b6421a01d02430f2e8afdb1d9fdde675f4",
+  "SW_s1.json": "4d21cd1208b7f503196629aecb15087dd918731853f9bcb862020d489d49eeb9",
+  "SW_s2.json": "166e26f7d568111348de5ff42b6ab34a15dbca029a539c1cbeefccdeef599b7e",
+  "SE_s0.json": "649947359440f0a66a2b4c1ce60e7591a255f0a0335755719f1995a217d345b2",
+  "SE_s1.json": "2f2a9f9997aa9b8b1efe9feff2e0b45accb6080e95b4eb5d0219137741c1743c",
+  "SE_s2.json": "0575bc83f669a245f128fe646298a3f2d70256dba74316e44b2c396bbd6d4ef2"
+ },
+ "range_counts": {
+  "pf_sr_below_1_above_10000": [
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    0
+   ]
+  ],
+  "sentinel2_below_0_above_1_views": {
+   "6466_3380_13 B02": [
+    308,
+    54,
+    45932193
+   ],
+   "6466_3380_13 B03": [
+    0,
+    57,
+    45932225
+   ],
+   "6466_3380_13 B04": [
+    0,
+    206,
+    45932225
+   ],
+   "6466_3380_13 B08": [
+    0,
+    2859,
+    45932225
+   ],
+   "6466_3380_13 B05": [
+    0,
+    779,
+    45932225
+   ],
+   "6466_3380_13 B06": [
+    0,
+    681,
+    45932225
+   ],
+   "6466_3380_13 B07": [
+    0,
+    898,
+    45932225
+   ],
+   "6466_3380_13 B8A": [
+    0,
+    1404,
+    45932225
+   ],
+   "6466_3380_13 B11": [
+    0,
+    1675,
+    45932225
+   ],
+   "6466_3380_13 B12": [
+    0,
+    2821,
+    45932225
+   ],
+   "6730_3430_13 B02": [
+    58986,
+    4088,
+    91157101
+   ],
+   "6730_3430_13 B03": [
+    1171,
+    911,
+    91157310
+   ],
+   "6730_3430_13 B04": [
+    5992,
+    1389,
+    91157294
+   ],
+   "6730_3430_13 B08": [
+    8200,
+    8553,
+    91157277
+   ],
+   "6730_3430_13 B05": [
+    49,
+    1025,
+    91157310
+   ],
+   "6730_3430_13 B06": [
+    7500,
+    1123,
+    91157310
+   ],
+   "6730_3430_13 B07": [
+    5691,
+    4656,
+    91157310
+   ],
+   "6730_3430_13 B8A": [
+    9564,
+    10743,
+    91157310
+   ],
+   "6730_3430_13 B11": [
+    0,
+    26059,
+    91157310
+   ],
+   "6730_3430_13 B12": [
+    0,
+    32098,
+    91157310
+   ],
+   "6813_3313_13 B02": [
+    364137,
+    2977,
+    102728764
+   ],
+   "6813_3313_13 B03": [
+    14871,
+    2615,
+    102729582
+   ],
+   "6813_3313_13 B04": [
+    20209,
+    3256,
+    102729446
+   ],
+   "6813_3313_13 B08": [
+    19967,
+    3770,
+    102729583
+   ],
+   "6813_3313_13 B05": [
+    2103,
+    2974,
+    102729637
+   ],
+   "6813_3313_13 B06": [
+    16278,
+    2714,
+    102729637
+   ],
+   "6813_3313_13 B07": [
+    13554,
+    2875,
+    102729637
+   ],
+   "6813_3313_13 B8A": [
+    14008,
+    3276,
+    102729637
+   ],
+   "6813_3313_13 B11": [
+    0,
+    16536,
+    102729637
+   ],
+   "6813_3313_13 B12": [
+    0,
+    32020,
+    102729637
+   ],
+   "7026_3201_13 B02": [
+    458749,
+    40545,
+    71685181
+   ],
+   "7026_3201_13 B03": [
+    4656,
+    44889,
+    71685559
+   ],
+   "7026_3201_13 B04": [
+    6177,
+    53813,
+    71685546
+   ],
+   "7026_3201_13 B08": [
+    59408,
+    72206,
+    71685396
+   ],
+   "7026_3201_13 B05": [
+    7274,
+    56170,
+    71685580
+   ],
+   "7026_3201_13 B06": [
+    80880,
+    55574,
+    71685580
+   ],
+   "7026_3201_13 B07": [
+    64851,
+    58379,
+    71685580
+   ],
+   "7026_3201_13 B8A": [
+    63358,
+    59785,
+    71685580
+   ],
+   "7026_3201_13 B11": [
+    0,
+    52497,
+    71685580
+   ],
+   "7026_3201_13 B12": [
+    0,
+    39969,
+    71685580
+   ]
+  }
+ },
+ "identities_largest_difference": 8.326672684688674e-17,
+ "software": {
+  "python": "3.11.16",
+  "numpy": "1.26.4",
+  "rasterio": "1.4.4",
+  "gdal": "3.12.3"
+ },
+ "seconds": 6.7
+}

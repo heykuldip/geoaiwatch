@@ -1,0 +1,60 @@
+{
+ "step": "fetch",
+ "git": {
+  "commit": "fbd32c562f0e62d7f4416cb7d847941a033e97a5",
+  "clean": true
+ },
+ "code_sha256": {
+  "posts/2026-12-pixels-or-colors/scripts/pixels_or_colors_fetch.py": "7e8342ec657bca00f5b79cc130c8e59bff1d0ddf4931458575c7fab2fd1a686e",
+  "posts/2026-12-pixels-or-colors/scripts/pixels_or_colors_design.py": "67794a278a7fe0d69372ae80794cf738768c2a2b59fb3a830cf469aa7ed3179d",
+  "posts/2026-12-pixels-or-colors/scripts/s2_availability.py": "5e40182e099c6bf4e9eae3f9ba7d0be8c184c8f7d2791ad6beb5155a7086ff59",
+  "src/geoaiwatch/__init__.py": "0eed6845223eedf2ff8742f9cc95552d915cbbe737db389d659c3809b78c6c1f",
+  "src/geoaiwatch/config.py": "253b1fa247445d33e19d76137d56c1dbdc347714930945f1de66946601625846"
+ },
+ "versions": {
+  "python": "3.11.16",
+  "numpy": "1.26.4",
+  "rasterio": "1.4.4",
+  "gdal": "3.12.3"
+ },
+ "items_csv_sha256": "4679724a5843be033fcce837d6277c36b6885be242d2fd63864c7c8e501a6337",
+ "places": {
+  "6466_3380_13": {
+   "read": 0,
+   "verified": 47,
+   "unread": 99,
+   "failed": 0
+  },
+  "6730_3430_13": {
+   "read": 0,
+   "verified": 127,
+   "unread": 169,
+   "failed": 0
+  },
+  "6813_3313_13": {
+   "read": 0,
+   "verified": 149,
+   "unread": 147,
+   "failed": 0
+  },
+  "7026_3201_13": {
+   "read": 0,
+   "verified": 102,
+   "unread": 45,
+   "failed": 0
+  }
+ },
+ "failures": 0,
+ "bands_csv_sha256": "3821bcd3f133625058a3fedb5069090afe72fc172b4a01daa7e0ca9e8b835145",
+ "gdal_options": {
+  "AWS_S3_ENDPOINT": "eodata.dataspace.copernicus.eu",
+  "AWS_HTTPS": "YES",
+  "AWS_VIRTUAL_HOSTING": "FALSE",
+  "GDAL_DISABLE_READDIR_ON_OPEN": "EMPTY_DIR",
+  "GDAL_HTTP_MAX_RETRY": "5",
+  "GDAL_HTTP_RETRY_DELAY": "3",
+  "GDAL_HTTP_TIMEOUT": "120"
+ },
+ "seconds": 6335.0,
+ "cleared": "not yet: the build checks this code against the code cleared at G1 code"
+}

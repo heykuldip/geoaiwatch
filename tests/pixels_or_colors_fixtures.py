@@ -33,7 +33,7 @@ def CLEAN_GIT():
 GIT = CLEAN_GIT if PLAN_PRESENT else None
 
 
-KEY, SECRET = "TESTKEYabcdefghij0123", "TESTSECRETzyxwvut98765432"
+KEY, SECRET = "testkey" * 3, "testsecret" * 3
 CUBE, AOI, NAME, EPSG, ZONE = "6466_3380_13", "6466_3380_13_48N", "Renshou", 32648, "48N"
 LEFT, TOP = 399_998.5, 3_320_001.5
 X0, Y0 = 397_960.0, 3_322_060.0

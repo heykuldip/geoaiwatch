@@ -23,7 +23,7 @@ from rasterio.transform import Affine  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 SCRIPTS = ROOT / "posts" / "2026-12-pixels-or-colors" / "scripts"
-KEY, SECRET = "TESTKEYabcdefghij0123", "TESTSECRETzyxwvut98765432"
+KEY, SECRET = "testkey" * 3, "testsecret" * 3
 CUBE, EPSG, ZONE = "6466_3380_13", 32648, "48N"
 LEFT, TOP = 399_998.5, 3_320_001.5           # Fusion's origin, on half metres
 X0, Y0 = 397_960.0, 3_322_060.0               # the source files' origin, on 20 m

@@ -31,7 +31,7 @@ from rasterio.transform import Affine  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 SCRIPTS = ROOT / "posts" / "2026-12-pixels-or-colors" / "scripts"
-KEY, SECRET = "TESTKEYabcdefghij0123", "TESTSECRETzyxwvut98765432"
+KEY, SECRET = "testkey" * 3, "testsecret" * 3
 
 # two places: Fusion grids at 3 m, and the source files' 20 m grids around them
 A = dict(cube="6466_3380_13", name="Renshou", epsg=32648, zone="48N",

@@ -9,6 +9,8 @@ What each file holds, column by column. [`METHOD.md`](METHOD.md) says how they w
 - **Models** (`arm`): `F3`, `F10`, `F3+S4`, `F10+S4`, `F3+S10`, `F10+S10`, as the README names them. **Seeds** are 0, 1 and 2; **epochs** 20, 40, 80 and 120.
 - **Classes**, in this order: `agriculture`, `forest_veg`, `impervious`, `soil`, `water`. Scores are strict: a class absent from both the label and the prediction leaves IoU undefined, written `nan`.
 - Numbers are written as Python writes them, unrounded; shares of pixels are fractions from 0 to 1.
+- **Keys.** `cell_level.csv` calls the map date `date`; the build's tables (`boundary.csv`, `coverage.csv`, `offsets.csv`) and the count's `windows.csv` call it `map_date`. A test quarter, `cube`, date and `quarter`, has one row in `boundary.csv`, six in `coverage.csv` (the five classes and `ignored`), three in `windows.csv` (30, 60 and 90 days) and 72 in `cell_level.csv` (three seeds, six models, four epochs).
+- **Denominators.** `cell_level.csv`'s `n_labelled` counts a quarter's labeled pixels of the five scored classes, which `n_boundary` and `n_interior` split. Its `labelled_window_*` columns and `coverage.csv`'s `window_*` count each pixel once, under the shortest window holding a view classified as clear, or `none`. `windows.csv` counts otherwise: its windows are nested, each counting the pixels with a clear view anywhere in its own 30, 60 or 90 days, so the 60-day count includes the 30-day one; and its `n_pixels` is every pixel of the quarter, labeled or not, 262,144, or of the whole frame, 1,048,576, where `quarter` is `all`.
 
 ## `runs/cell_level.csv`
 
@@ -43,6 +45,26 @@ One row per set, method, epoch, contrast and measure.
 | `assessable` | whether all four folds have a value |
 | `threshold`, `practical`, `practical_<fold>` | 0.020, and whether a value reaches it in size |
 | `support`, `left_out` | the pooled method's pixel supports, and quarters left out as undefined, if any |
+
+A blank field means the field doesn't apply to the row, or its value is undefined:
+
+- a fold's column (`NW` to `SE`) is blank where none of that fold's quarters has a defined value; then `mean`, `min`, `max`, `sd` and the three counts are blank too, and `assessable` is `False`;
+- `n_more_<fold>` and `n_other_<fold>` are filled only in the `per quarter` rows of `halves:difference`, and `selected_<fold>` only in those of `halves:more` and `halves:other`, where it counts the half's quarters and `n_<fold>` those of them with a defined value;
+- `threshold` and `practical` are blank in the `arm <model>` rows, which aren't contrasts, and `practical` and `practical_<fold>` wherever the value they judge is blank;
+- `support` is filled only in the `pooled` rows, and `left_out` only where a quarter was left out.
+
+**An example.** The post's +0.005 is one row: `set` `all`, `method` `per quarter`, `epoch` 120, `contrast` `primary`, `measure` `miou`. Its `NW` to `SE` columns hold the four fold values, from +0.001 to +0.009, and `mean` their mean, +0.005 to three decimals. The primary has 16 `miou` rows, two sets by two methods by four epochs, and the first of them in the file is at epoch 20, so a selection needs all five fields. From `cell_level.csv`, the same fold values come from the rows at epoch 120: within each test quarter and seed, the `miou` of `F10+S10` less that of `F3+S4`; then the mean over the three seeds, over each fold's 96 quarters, and over the four folds. From this folder:
+
+```python
+import pandas as pd
+
+c = pd.read_csv("runs/cell_level.csv")
+q = c[c.epoch == 120].pivot_table(index=["fold", "cube", "date", "quarter", "seed"],
+                                  columns="arm", values="miou")
+d = (q["F10+S10"] - q["F3+S4"]).groupby(["fold", "cube", "date", "quarter"]).mean()
+folds = d.groupby("fold").mean()   # the four fold values
+print(folds, folds.mean())         # the mean: +0.005 to three decimals
+```
 
 ## `runs/analysis.txt` and `runs/expectations.json`
 

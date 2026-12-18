@@ -48,7 +48,7 @@ The plan isn't published. Its lines below are quoted from it, and these private 
 | `5596bfe` | the plan, version 1, with the author's expectations, written before any Sentinel-2 reflectance value was examined (two B02 windows had been read on 5 Dec to time the reads, their values not printed) and before any model with these inputs trained |
 | `e532ab7` | version 2, after the first round of an external review of the plan |
 | `146ea91` | version 3, frozen after the second round |
-| `8ac2828` | amendment 1, the code's readings of the plan as clarifications, with the fetch's code, before the fetch read any band window |
+| `8ac2828` | amendment 1, the code's readings of the plan as clarifications, with the fetch's code, before the fetch that counts read any band window |
 | `c194635` | the code's SHA-256 recorded after an external review of the code against the plan (code at `74370c7`) |
 | `d550fce` | the fetch's records, with the code recorded at `c194635`; read again at `d37c0b6` |
 | `fbd32c5` | the code's SHA-256 recorded again (code at `e4c9b96`), after the first build stopped at check R6 with nothing written: the check module read stored transforms as exact, so it found no pixel center on an edge where the rule has them; the fix reads them to the millimeter, as the rule says, and changes no value the build computes |
@@ -60,7 +60,7 @@ The plan isn't published. Its lines below are quoted from it, and these private 
 | `ea3b520` | the analysis's outputs |
 | `765a8d2` | the figures |
 
-**Amendment 2.** The plan held both "DN 0 is no data" and "a view with a DN outside 1 to 32,767 stops the build". At 2,101 views, isolated pixels of the 10 m bands held DN 0 inside cells the 20 m classification gives as clear. The amendment keeps the first rule: such a view is left out of that band's median at that pixel, its other bands unchanged; a covered pixel with no view left in a band holds 0 there (72 pixels in B02 and 45 in B08, all at Andong). The fix to R6 and amendment 2 came after the code's review had closed; both go to the evidence review of this post.
+**Amendment 2.** The plan held both "DN 0 is no data" and "a view with a DN outside 1 to 32,767 stops the build". At 2,101 views, isolated pixels of the 10 m bands held DN 0 inside cells the 20 m classification gives as clear. The amendment keeps the first rule: such a view is left out of that band's median at that pixel, its other bands unchanged; a covered pixel with no view left in a band holds 0 there (72 pixels in B02 and 45 in B08, all at Andong). The fix to R6 and amendment 2 came after the code's review had closed; both went to the evidence review of this post.
 
 ## The expectations, and how each fared
 
@@ -140,10 +140,10 @@ The fetch read the band windows and metadata. The build ran on CPU in 16 min 31 
 | 0.463 | `runs/fold_level.csv`, the F3 model's mIoU |
 | −0.001 at epoch 20; the pooled and 156-quarter values | `runs/fold_level.csv`'s sensitivities |
 | per-class values; boundary −0.002 and interior +0.010 | `runs/fold_level.csv` |
-| the expectations' folds | `runs/expectations.json` |
+| the expectations' folds (this note) | `runs/expectations.json` |
 | 93% | `runs/cell_level.csv`'s labeled pixels by window, one row per test quarter |
 | 79% to 93% | `runs/boundary.csv` |
-| +0.0205, Fengcheng | `runs/cell_level.csv`, F3 − F10 per quarter in the other half |
+| +0.0205, Fengcheng (this note) | `runs/cell_level.csv`, F3 − F10 per quarter in the other half |
 | 69 images; 1.4 to 7.25 m and 9.5 m | `runs/offsets.csv` |
 | impervious −0.011 in the trade; 0.001 | `runs/fold_level.csv` |
 | 99% | `figures/figures.json` |

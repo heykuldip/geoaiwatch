@@ -1,6 +1,6 @@
 # A colorful blur
 
-[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/heykuldip/geoaiwatch/blob/2026-12-pixels-or-colors/posts/2026-12-pixels-or-colors/pixels_or_colors.ipynb)
+[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/heykuldip/geoaiwatch/blob/2026-12-pixels-or-colors/posts/2026-12-pixels-or-colors/pixels_or_colors.ipynb) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25398931.svg)](https://doi.org/10.5281/zenodo.25398931)
 
 Code and results for the [GeoAI Watch post](https://www.geoaiwatch.com/p/a-colorful-blur) of December 2026. At the four places of the [near-infrared post](../2026-11-near-infrared), it asks: when Fusion's 3 m pixels are averaged to Sentinel-2's 10 m, do six other Sentinel-2 bands, three red-edge, the broad near-infrared and two short-wave infrared, make up for the lost detail, and do they add less where Fusion keeps its 3 m pixels? Six models train from the same batches: Fusion's map-date image at 3 m (F3) or averaged over Sentinel-2's 10 m pixels (F10), alone, with Sentinel-2's four bands that match Fusion's (S4), or with those and the six others (S10). [`METHOD.md`](METHOD.md) has the full method, what was fixed in advance and in what order, the expectations and how each fared, and where each number in the post comes from.
 
@@ -76,7 +76,7 @@ From the repository root:
 
    In a copy without git, such as the release archive, add `--without-git` to every step but the figures, which need a git checkout; there are then no commits to make.
 
-To cite this post's code and results: Atwal, K. S. (2026). *geoaiwatch: code and results for the GeoAI Watch posts* (version 2026-12-pixels-or-colors). Zenodo.
+To cite this post's code and results: Atwal, K. S. (2026). *geoaiwatch: code and results for the GeoAI Watch posts* (version 2026-12-pixels-or-colors). Zenodo. https://doi.org/10.5281/zenodo.25398931
 
 Contains modified Copernicus Sentinel data 2017–2019.
 
